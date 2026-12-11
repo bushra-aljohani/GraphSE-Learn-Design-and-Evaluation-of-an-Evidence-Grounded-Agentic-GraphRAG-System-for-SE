@@ -1,0 +1,30 @@
+{
+  "starts": 1,
+  "status_by_arm": {
+    "legacy_baseline | recorded": 1
+  },
+  "status_by_arm_ka_stratum": {
+    "legacy_baseline | KA03 | rich | recorded": 1
+  },
+  "acceptance_by_arm": {
+    "legacy_baseline | legacy_existing": 1
+  },
+  "spec_rule_failures": {},
+  "item_validation_failures": {},
+  "judge_decisions": {},
+  "judge_key_agreement": {},
+  "first_attempt_outcomes": {
+    "item:validated": 1
+  },
+  "usage_by_stage": {
+    "legacy_baseline:item": {
+      "calls": 1,
+      "input_tokens": 236,
+      "output_tokens": 98,
+      "cost_usd": 0.00157,
+      "median_latency_ms": 2097.9
+    }
+  },
+  "known_cost_usd": 0.00157,
+  "all_costs_complete": true
+}

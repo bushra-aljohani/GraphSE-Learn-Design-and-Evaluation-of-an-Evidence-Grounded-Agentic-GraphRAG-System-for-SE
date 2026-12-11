@@ -1,0 +1,4 @@
+Answer,Count,n,Proportion,95% CI
+No (does not support an item),4,37,0.108,"[0.043, 0.247]"
+Yes,33,37,0.892,"[0.753, 0.957]"
+Unsure,0,37,0.000,"[0.0, 0.094]"

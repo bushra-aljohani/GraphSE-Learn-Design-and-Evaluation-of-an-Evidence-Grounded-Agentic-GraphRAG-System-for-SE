@@ -1,0 +1,9 @@
+{
+  "seed": 20261025,
+  "operators": 15,
+  "mutants": 300,
+  "controls": 100,
+  "source_trial_hashes_verified": 300,
+  "source": "eval/system_validation/a2_integrity_challenge/run_challenge.py; a2_trials.jsonl",
+  "materialization": "Exact seeded selections and original mutation functions; passages replaced by references."
+}

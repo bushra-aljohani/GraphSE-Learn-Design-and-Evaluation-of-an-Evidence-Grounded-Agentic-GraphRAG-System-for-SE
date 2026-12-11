@@ -1,0 +1,7 @@
+component,calls,input_tokens,output_tokens,cost_usd,median_latency_ms,latency_recorded_calls,scope,cost_missing_calls,models,source
+Extraction,160,462936,84590,2.003242,,0,Extraction - initial; Extraction - topic additions,,,
+Evidence Judge,1129,195764,34131,0.090415,,0,Evidence Judge - initial plus recovery; Evidence Judge - topic additions,,,
+Tutor evaluation T1,126,176014,25684,0.696878,2428.55,126,,0,gpt-4o-2024-08-06,eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl; event=attempt_logged
+Judge panel T2,288,305005,55053,0.1251166,1576.791,288,,0,anthropic/claude-haiku-5.5; deepseek-flash; google/gemini-2.5-flash,eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl; event=response_received
+MCQ generation,178,113986,20791,0.492878,1450.3,178,MCQ generation - ECD/item; MCQ generation - ECD/spec; MCQ generation - direct/item,,,
+Item judge - ECD/judge,34,68110,9985,0.029375,1888.5,34,,0,deepseek-flash,"assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=judge"

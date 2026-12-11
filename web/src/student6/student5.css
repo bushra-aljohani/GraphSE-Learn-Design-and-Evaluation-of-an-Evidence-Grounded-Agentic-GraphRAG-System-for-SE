@@ -1,0 +1,98 @@
+/* PHASE 5f - student5: Learn/Flashcards/Test as three DEDICATED full-screen
+surfaces instead of tabs stacked on one page. Reuses student3's tokens/card
+styling (imported before this file, see main.jsx) for Home, and student4's
+chat/flashcard-flip/thinking-indicator styling for Learn's chat surface and
+Flashcards' flip card - only the truly new chrome (mode-picker cards, the
+mastered-% badge, self-rate buttons, the explain-this bridge, the test
+score screen) gets its own s5-* rules here. */
+
+.s5-app { min-height: 100vh; display: flex; flex-direction: column; }
+.s5-home { min-height: 100vh; display: flex; flex-direction: column; }
+.s5-home-wrap { max-width: 900px; margin: 0 auto; padding: 24px 20px 56px; width: 100%; flex: 1; }
+
+.s5-summary-line { margin-bottom: 22px; font-size: 14px; }
+.s5-section-label { font-size: 13px; font-weight: 700; margin: 8px 0 12px; color: var(--text-muted); }
+
+.s5-back-link { background: none; border: none; padding: 0; color: var(--accent); font-weight: 700; font-size: 13px; cursor: pointer; }
+
+/* topic detail summary */
+.s5-topic-summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; background: var(--bg-panel); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); padding: 22px 26px; margin: 14px 0 28px; flex-wrap: wrap; }
+.s5-topic-summary-text h2 { margin: 0 0 4px; font-size: 22px; }
+.s5-mastered-badge { background: var(--bg-subtle); border-radius: 14px; padding: 12px 20px; text-align: center; flex: none; }
+.s5-mastered-pct { font-size: 24px; font-weight: 800; color: var(--accent); }
+.s5-mastered-label { font-size: 11px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; margin-top: 2px; }
+
+/* mode picker */
+.s5-mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 6px; }
+@media (max-width: 760px) { .s5-mode-grid { grid-template-columns: 1fr; } }
+.s5-mode-card { position: relative; text-align: left; background: var(--bg-panel); border: 2px solid var(--border); border-radius: 16px; padding: 20px; cursor: pointer; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 4px; }
+.s5-mode-card.recommended { border-color: var(--accent); }
+.s5-mode-ribbon { position: absolute; top: 14px; right: 14px; background: var(--accent); color: var(--accent-contrast); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 8px; }
+.s5-mode-icon { width: 40px; height: 40px; border-radius: 12px; background: var(--bg-subtle); display: flex; align-items: center; justify-content: center; font-size: 18px; margin-bottom: 8px; }
+.s5-mode-title { font-size: 16px; font-weight: 800; }
+.s5-mode-desc { font-size: 13px; color: var(--text-muted); margin: 2px 0 10px; line-height: 1.5; flex: 1; }
+.s5-mode-cta { font-size: 13px; font-weight: 700; color: var(--accent); }
+.s5-mode-cta.good { color: var(--success); }
+.s5-mode-cta.danger { color: var(--danger); }
+.s5-mode-footnote { text-align: center; color: var(--text-muted); font-size: 12px; margin-top: 20px; }
+
+/* shared header for the three dedicated surfaces */
+.s5-learn-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid var(--border); gap: 12px; flex-wrap: wrap; }
+.s5-learn-progress { font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 8px; }
+.s5-graded-tag { background: var(--warn-bg); color: var(--warn); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; padding: 3px 8px; border-radius: 7px; }
+
+/* Learn - conversational check */
+.s5-learn { min-height: 100vh; }
+.s5-check-bubble { background: var(--accent); color: var(--accent-contrast); border-radius: 12px 12px 12px 2px; font-weight: 600; }
+.s5-continue-inline { margin-top: 14px; }
+.s5-notsure-link { display: block; margin-top: 8px; }
+.s5-learn-input { padding: 14px 24px 20px; border-top: 1px solid var(--border); }
+.s5-learn-input .s4-followup-row { margin-top: 0; }
+.s5-scoped-learn { max-width: 720px; margin: 0 auto; width: 100%; }
+.s5-scoped-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); background: var(--bg-subtle); padding: 4px 10px; border-radius: 8px; }
+
+/* explain-this overlay */
+.s5-explain-overlay { position: fixed; inset: 0; background: var(--bg); z-index: 40; display: flex; flex-direction: column; overflow-y: auto; }
+
+/* Flashcards */
+.s5-flash-wrap { min-height: 100vh; display: flex; flex-direction: column; }
+.s5-flash-stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px 20px; }
+.s5-flash-card { width: 100%; max-width: 460px; }
+.s5-flash-card .s4-flashcard-inner { min-height: 260px; }
+.s5-flash-done { max-width: 420px; }
+.s5-rate-row { display: flex; gap: 8px; margin-top: 16px; }
+.s5-rate-btn { flex: 1; padding: 10px 6px; border-radius: 10px; border: none; font-weight: 700; font-size: 13px; cursor: pointer; }
+.s5-rate-btn:disabled { opacity: 0.6; cursor: default; }
+.s5-rate-again { background: var(--danger-bg); color: var(--danger); }
+.s5-rate-hard { background: var(--warn-bg); color: var(--warn); }
+.s5-rate-good { background: var(--accent-soft, var(--bg-subtle)); color: var(--accent); }
+.s5-rate-easy { background: var(--success-bg); color: var(--success); }
+.s5-explain-btn { align-self: flex-start; margin: 10px 0; }
+.s5-explain-btn:disabled { opacity: 0.5; cursor: default; }
+
+/* Test */
+.s5-test-wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
+.s5-test-card { width: 100%; max-width: 560px; margin: 40px auto; }
+.s5-explain-row { display: flex; align-items: center; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.s5-explain-disabled-note { font-size: 12px; color: var(--text-muted); }
+.s5-test-score { max-width: 420px; margin: 60px auto; }
+.s5-test-score h2 { font-size: 40px; margin: 6px 0; }
+
+/* Phase 5g: compact completed turns and restored home navigation. */
+.s5-history-row { border-bottom: 1px solid var(--border); color: var(--text-muted); margin: 0 0 8px; }
+.s5-history-row summary { cursor: pointer; padding: 10px 4px; font-size: 13px; }
+.s5-history-row[open] > .s4-block { margin-top: 10px; color: var(--text); }
+.s5-history-hint { float: right; font-size: 11px; }
+.s5-retry { color: var(--accent); font-size: 14px; font-weight: 600; }
+.s5-nav { display: flex; gap: 6px; }
+.s5-nav button { border: 0; border-radius: 8px; padding: 9px 14px; background: transparent; color: var(--text-muted); cursor: pointer; font-weight: 600; }
+.s5-nav button[aria-current] { background: var(--bg-subtle); color: var(--accent); }
+.s5-session-card { display: flex; flex-direction: column; width: 100%; gap: 8px; text-align: left; color: var(--text); cursor: pointer; }
+.s5-transcript-text { white-space: pre-wrap; }
+.s5-home-wrap > .s3-card { margin-bottom: 22px; }
+.s5-home-wrap .s3-topics { margin-bottom: 24px; }
+.s5-options { display: grid; gap: 10px; margin: 20px 0; }
+.s5-option { display: flex; gap: 12px; align-items: baseline; border: 1px solid var(--border); border-radius: 12px; padding: 14px; background: var(--bg-panel); color: var(--text); text-align: left; cursor: pointer; font: inherit; }
+.s5-option[aria-pressed="true"] { border-color: var(--accent); background: var(--bg-subtle); box-shadow: inset 0 0 0 1px var(--accent); }
+.s5-option:disabled { cursor: default; }
+@media (max-width: 600px) { .s5-home .s4-topbar { flex-wrap: wrap; gap: 12px; } .s5-test-card { width: calc(100% - 32px); } }

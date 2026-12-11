@@ -1,0 +1,38 @@
+{
+  "starts": 76,
+  "status_by_arm": {
+    "legacy_baseline | recorded": 76
+  },
+  "status_by_arm_ka_stratum": {
+    "legacy_baseline | KA03 | expandable | recorded": 7,
+    "legacy_baseline | KA03 | rich | recorded": 15,
+    "legacy_baseline | KA03 | sparse | recorded": 1,
+    "legacy_baseline | KA04 | expandable | recorded": 7,
+    "legacy_baseline | KA04 | rich | recorded": 14,
+    "legacy_baseline | KA04 | sparse | recorded": 2,
+    "legacy_baseline | KA05 | expandable | recorded": 11,
+    "legacy_baseline | KA05 | rich | recorded": 16,
+    "legacy_baseline | KA05 | sparse | recorded": 3
+  },
+  "acceptance_by_arm": {
+    "legacy_baseline | legacy_existing": 76
+  },
+  "spec_rule_failures": {},
+  "item_validation_failures": {},
+  "judge_decisions": {},
+  "judge_key_agreement": {},
+  "first_attempt_outcomes": {
+    "item:validated": 76
+  },
+  "usage_by_stage": {
+    "legacy_baseline:item": {
+      "calls": 76,
+      "input_tokens": 17915,
+      "output_tokens": 7899,
+      "cost_usd": 0.123779,
+      "median_latency_ms": 1370.7
+    }
+  },
+  "known_cost_usd": 0.123779,
+  "all_costs_complete": true
+}

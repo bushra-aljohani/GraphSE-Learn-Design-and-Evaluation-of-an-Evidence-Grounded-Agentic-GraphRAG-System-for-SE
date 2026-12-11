@@ -1,0 +1,238 @@
+{
+  "challenge_version": "a2-integrity-challenge-v1",
+  "seed": 20261025,
+  "trials_per_operator": 20,
+  "operator_results": {
+    "unknown_node_type": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "unknown_relation_type": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "missing_node_name": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "missing_relation_endpoint": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "invalid_support_status": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "noninteger_page": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "batch_unknown_chunk": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "structured_schema": 20
+      }
+    },
+    "confidence_outside_unit_interval": {
+      "trials": 20,
+      "detected": 0,
+      "rate": 0.0,
+      "mechanisms": {
+        "missed": 20
+      }
+    },
+    "empty_node_name": {
+      "trials": 20,
+      "detected": 0,
+      "rate": 0.0,
+      "mechanisms": {
+        "missed": 20
+      }
+    },
+    "gate_unknown_chunk": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    },
+    "empty_source_span": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    },
+    "nonverbatim_source_span": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    },
+    "page_outside_chunk": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    },
+    "unknown_from_endpoint": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    },
+    "unknown_to_endpoint": {
+      "trials": 20,
+      "detected": 20,
+      "rate": 1.0,
+      "mechanisms": {
+        "deterministic_gate": 20
+      }
+    }
+  },
+  "aggregate": {
+    "mutants": 300,
+    "detected": 260,
+    "detection_rate": 0.8666666666666667,
+    "wilson_95_ci": [
+      0.8235282379361116,
+      0.9005335831658879
+    ],
+    "operator_weighting_caveat": "secondary descriptive result; operators were designed, not prevalence-sampled"
+  },
+  "valid_controls": {
+    "records": 100,
+    "false_positives": 0,
+    "false_positive_rate": 0.0
+  },
+  "heading_echo_controls": {
+    "records": 3,
+    "passed": 3
+  },
+  "routing": {
+    "cases": [
+      {
+        "case": "explicit_direct_node",
+        "expected": "approved_for_neo4j",
+        "actual": "approved_for_neo4j",
+        "passed": true
+      },
+      {
+        "case": "inferred_direct_node",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "misconception",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "generated_assessment",
+        "expected": "generated_instructional",
+        "actual": "generated_instructional",
+        "passed": true
+      },
+      {
+        "case": "generated_code",
+        "expected": "generated_artifact",
+        "actual": "generated_artifact",
+        "passed": true
+      },
+      {
+        "case": "explicit_related",
+        "expected": "approved_for_neo4j",
+        "actual": "approved_for_neo4j",
+        "passed": true
+      },
+      {
+        "case": "inferred_related",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "explicit_improves",
+        "expected": "approved_for_neo4j",
+        "actual": "approved_for_neo4j",
+        "passed": true
+      },
+      {
+        "case": "prerequisite",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "contrast",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "assessed_by",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "misconception_about",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      },
+      {
+        "case": "unknown_relation",
+        "expected": "validation_queue",
+        "actual": "validation_queue",
+        "passed": true
+      }
+    ],
+    "passed": 13,
+    "total": 13
+  },
+  "missed_operators": [
+    "confidence_outside_unit_interval",
+    "empty_node_name"
+  ],
+  "interpretation": {
+    "supports": "Specified malformed evidence and high-risk routing paths were tested against existing safeguards.",
+    "does_not_support": "The challenge does not estimate real error prevalence or semantic correctness."
+  }
+}

@@ -1,0 +1,7 @@
+Subset,Arm,Accepted,n,Rate,95% CI
+Original sample (57),ECD,8,8,1.000,"[0.676, 1.0]"
+Original sample (57),Legacy,8,8,1.000,"[0.676, 1.0]"
+Gate-eligible (40),ECD,11,11,1.000,"[0.741, 1.0]"
+Gate-eligible (40),Legacy,14,14,1.000,"[0.785, 1.0]"
+Pooled (77),ECD,11,11,1.000,"[0.741, 1.0]"
+Pooled (77),Legacy,14,14,1.000,"[0.785, 1.0]"

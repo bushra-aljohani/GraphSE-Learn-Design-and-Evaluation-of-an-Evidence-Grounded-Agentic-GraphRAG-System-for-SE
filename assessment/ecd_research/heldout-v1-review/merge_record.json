@@ -1,0 +1,15 @@
+{
+  "runs": [
+    "heldout-v1-ecd-smoke",
+    "heldout-v1-ecd",
+    "heldout-v1-legacy-smoke",
+    "heldout-v1-legacy"
+  ],
+  "deviation": "D-1 (one batch per arm), merged here",
+  "order_seed": "heldout-v1-review-order",
+  "preregistration_sha256": "b29bf06334d8aae05d9fef6a97f1cbdd5f46b268d524fdd3079e698fd01f234c",
+  "rows_in_merged_export": 111,
+  "rated_items": 74,
+  "coverage_only_items": 37,
+  "abstention_rows": 37
+}

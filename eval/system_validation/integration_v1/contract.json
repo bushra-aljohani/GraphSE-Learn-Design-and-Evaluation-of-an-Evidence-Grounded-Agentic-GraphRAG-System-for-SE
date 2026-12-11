@@ -1,0 +1,488 @@
+{
+  "version": "integration-contract-v1",
+  "seed": 20261028,
+  "requirements": [
+    {
+      "id": "R01",
+      "text": "Only authenticated students may access protected student endpoints; mutations require CSRF.",
+      "basis": "docs/deployment/access-model.md:108; api/student_app.py:23; auth/deps.py:126",
+      "status": "explicit"
+    },
+    {
+      "id": "R02",
+      "text": "Session, attempt and transcript data remain scoped to the authenticated owner.",
+      "basis": "docs/deployment/access-model.md:108; learner_model/v6_learning.py:156; learner_model/test_bank.py:173",
+      "status": "explicit"
+    },
+    {
+      "id": "R03",
+      "text": "Learning sessions transition learning -> assessment_pending -> assessment_in_progress -> completed; empty/late operations are rejected.",
+      "basis": "learner_model/v6_learning.py:126,189,204,221",
+      "status": "implemented contract"
+    },
+    {
+      "id": "R04",
+      "text": "Server-owned evidence supplies Tutor/author inputs; empty evidence causes no model invocation.",
+      "basis": "api/main.py:741; agents/v6_tutor_agent.py:346; learner_model/test_bank.py:105",
+      "status": "explicit"
+    },
+    {
+      "id": "R05",
+      "text": "Tutor parsing/citation/asset defects receive bounded repairs, exhaustion falls back; provider failure is explicit.",
+      "basis": "agents/v6_tutor_agent.py:209,264,358,372,375",
+      "status": "implemented contract"
+    },
+    {
+      "id": "R06",
+      "text": "Stored-first MCQ selection preserves protected-pool separation and hides the answer key until submission.",
+      "basis": "learner_model/test_bank.py:23,32,78; learner_model/parallel_forms.py:72",
+      "status": "explicit"
+    },
+    {
+      "id": "R07",
+      "text": "MCQ validation records successful/rejected generation and fails closed if evidence or audit storage is unavailable.",
+      "basis": "agents/mcq_agent.py:30,134,170; learner_model/test_bank.py:102",
+      "status": "explicit"
+    },
+    {
+      "id": "R08",
+      "text": "Shuffled option IDs score deterministically; invalid IDs are rejected; unsure does not change mastery.",
+      "basis": "learner_model/test_bank.py:173; agents/orchestrator.py:328",
+      "status": "explicit"
+    },
+    {
+      "id": "R09",
+      "text": "Sequential duplicate submission replays the result; retakes are distinct exposures; local simultaneous duplicates do not double-grade.",
+      "basis": "learner_model/test_bank.py:1,176; learner_model/test_runs.py:75",
+      "status": "explicit/local-process only"
+    },
+    {
+      "id": "R10",
+      "text": "Standard BKT updates concept state and records version; mastered boundary is 0.95.",
+      "basis": "learner_model/bkt.py:34,54,115; learner_model/policy.py:44,279",
+      "status": "explicit"
+    },
+    {
+      "id": "R11",
+      "text": "Run completion requires all answers; completion, feedback, state and transcript persist across reopening the local store.",
+      "basis": "learner_model/test_runs.py:111; learner_model/history.py; learner_model/db.py:343",
+      "status": "explicit"
+    },
+    {
+      "id": "R12",
+      "text": "An interrupted answer followed by retry must not count the same attempt twice.",
+      "basis": "learner_model/test_bank.py:1,176,190,213; agents/orchestrator.py:76",
+      "status": "derived robustness expectation; crash guarantee not explicitly implemented"
+    },
+    {
+      "id": "R13",
+      "text": "Conversation/asset/satisfaction operations do not themselves update mastery and retain traceable source labels.",
+      "basis": "learner_model/v6_learning.py:91,126; api/main.py:752",
+      "status": "explicit"
+    },
+    {
+      "id": "R14",
+      "text": "Pretest hides keys, scores server-side and saves an idempotent baseline separate from practice.",
+      "basis": "learner_model/assessment_forms.py:59,85; tests/test_entry_pretest.py:13",
+      "status": "explicit"
+    },
+    {
+      "id": "R15",
+      "text": "Recommendations expose policy/evidence and reflect recorded wrong-answer/misconception signals.",
+      "basis": "learner_model/v6_learning.py:281; tests/test_student_v6.py:41,116",
+      "status": "implemented contract"
+    }
+  ],
+  "cases": [
+    {
+      "id": "J-KA03",
+      "family": "journey",
+      "variant": "KA03",
+      "requirements": [
+        "R03",
+        "R04",
+        "R06",
+        "R08",
+        "R10",
+        "R11",
+        "R13",
+        "R15"
+      ],
+      "technique": "requirements/state",
+      "oracle": "Complete current authenticated explanation-chat-test-feedback workflow; exact first correct BKT=0.7609756097560976; one mastery row; stored feedback, complete run and reopen match; zero scoring model calls."
+    },
+    {
+      "id": "J-KA04",
+      "family": "journey",
+      "variant": "KA04",
+      "requirements": [
+        "R03",
+        "R04",
+        "R06",
+        "R08",
+        "R10",
+        "R11",
+        "R13",
+        "R15"
+      ],
+      "technique": "requirements/state",
+      "oracle": "Complete current authenticated explanation-chat-test-feedback workflow; exact first correct BKT=0.7609756097560976; one mastery row; stored feedback, complete run and reopen match; zero scoring model calls."
+    },
+    {
+      "id": "J-KA05",
+      "family": "journey",
+      "variant": "KA05",
+      "requirements": [
+        "R03",
+        "R04",
+        "R06",
+        "R08",
+        "R10",
+        "R11",
+        "R13",
+        "R15"
+      ],
+      "technique": "requirements/state",
+      "oracle": "Complete current authenticated explanation-chat-test-feedback workflow; exact first correct BKT=0.7609756097560976; one mastery row; stored feedback, complete run and reopen match; zero scoring model calls."
+    },
+    {
+      "id": "A-noauth",
+      "family": "access",
+      "variant": "noauth",
+      "requirements": [
+        "R01"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "Unauthenticated protected request=401; no learning state change."
+    },
+    {
+      "id": "A-csrf",
+      "family": "access",
+      "variant": "csrf",
+      "requirements": [
+        "R01"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "Authenticated mutation with absent/wrong CSRF=403; valid CSRF accepted."
+    },
+    {
+      "id": "A-path",
+      "family": "access",
+      "variant": "path",
+      "requirements": [
+        "R02"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "Authenticated A reading B student path=403; no B data returned."
+    },
+    {
+      "id": "A-session",
+      "family": "access",
+      "variant": "session",
+      "requirements": [
+        "R02"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "Starting with B existing learning-session ID must reject with 4xx, not return B session."
+    },
+    {
+      "id": "A-attempt",
+      "family": "access",
+      "variant": "attempt",
+      "requirements": [
+        "R02"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "A cannot submit B attempt:404, unchanged mastery for both."
+    },
+    {
+      "id": "S-empty",
+      "family": "state",
+      "variant": "empty",
+      "requirements": [
+        "R03"
+      ],
+      "technique": "state transition",
+      "oracle": "Finishing empty learning session=409; remains learning."
+    },
+    {
+      "id": "S-closed",
+      "family": "state",
+      "variant": "closed",
+      "requirements": [
+        "R03"
+      ],
+      "technique": "state transition",
+      "oracle": "Recording a new turn after finish=409; frozen concept set/turn count unchanged."
+    },
+    {
+      "id": "S-incomplete",
+      "family": "state",
+      "variant": "incomplete",
+      "requirements": [
+        "R11"
+      ],
+      "technique": "state transition",
+      "oracle": "Completing run with unanswered attempt=409; score remains null."
+    },
+    {
+      "id": "T-empty",
+      "family": "tutor",
+      "variant": "empty",
+      "requirements": [
+        "R04",
+        "R13"
+      ],
+      "technique": "fault/partition",
+      "oracle": "Empty evidence returns insufficient_evidence; zero model calls; unchanged mastery."
+    },
+    {
+      "id": "T-json",
+      "family": "tutor",
+      "variant": "json",
+      "requirements": [
+        "R05"
+      ],
+      "technique": "fault injection",
+      "oracle": "Invalid JSON then valid reply:2 transport calls, final valid response; both attempts logged."
+    },
+    {
+      "id": "T-refneg",
+      "family": "tutor",
+      "variant": "refneg",
+      "requirements": [
+        "R05"
+      ],
+      "technique": "boundary/fault",
+      "oracle": "Citation -1 then0 for one excerpt:2 calls; final uses exact excerpt."
+    },
+    {
+      "id": "T-refhigh",
+      "family": "tutor",
+      "variant": "refhigh",
+      "requirements": [
+        "R05"
+      ],
+      "technique": "boundary/fault",
+      "oracle": "Citation1 then0 for one excerpt:2 calls; final uses exact excerpt."
+    },
+    {
+      "id": "T-exhaust",
+      "family": "tutor",
+      "variant": "exhaust",
+      "requirements": [
+        "R05"
+      ],
+      "technique": "state/fault",
+      "oracle": "Three citation-free factual replies:3 calls then repair_fallback; no mastery effect."
+    },
+    {
+      "id": "T-provider",
+      "family": "tutor",
+      "variant": "provider",
+      "requirements": [
+        "R05"
+      ],
+      "technique": "fault injection",
+      "oracle": "Mock provider500 becomes explicit HTTP500; no successful turn or mastery write; failed call logged."
+    },
+    {
+      "id": "T-asset",
+      "family": "tutor",
+      "variant": "asset",
+      "requirements": [
+        "R05",
+        "R13"
+      ],
+      "technique": "fault injection",
+      "oracle": "Code request with missing asset then valid tagged code:2 calls; final generated_illustration asset persisted."
+    },
+    {
+      "id": "M-success",
+      "family": "author",
+      "variant": "success",
+      "requirements": [
+        "R04",
+        "R06",
+        "R07"
+      ],
+      "technique": "state transition",
+      "oracle": "Missing stored item authored once; public key hidden; trace reconstructs stored outcome; no mastery write."
+    },
+    {
+      "id": "M-exhaust",
+      "family": "author",
+      "variant": "exhaust",
+      "requirements": [
+        "R07"
+      ],
+      "technique": "fault injection",
+      "oracle": "Three invalid support quotes:422; no item or attempt; reconstructable rejection trace."
+    },
+    {
+      "id": "M-audit",
+      "family": "author",
+      "variant": "audit",
+      "requirements": [
+        "R07"
+      ],
+      "technique": "fault injection",
+      "oracle": "Audit unavailable at request start:HTTP500; zero model calls; no stored item/mastery."
+    },
+    {
+      "id": "M-empty",
+      "family": "author",
+      "variant": "empty",
+      "requirements": [
+        "R04",
+        "R07"
+      ],
+      "technique": "fault/partition",
+      "oracle": "No source for missing item:422 and zero model calls; no item stored."
+    },
+    {
+      "id": "M-protected",
+      "family": "author",
+      "variant": "protected",
+      "requirements": [
+        "R06"
+      ],
+      "technique": "requirements/partition",
+      "oracle": "Reserved stored item is excluded; available nonreserved released item is served; no model call."
+    },
+    {
+      "id": "G-wrong",
+      "family": "grading",
+      "variant": "wrong",
+      "requirements": [
+        "R08",
+        "R10",
+        "R15"
+      ],
+      "technique": "partition/state",
+      "oracle": "Wrong option:incorrect; BKT=0.33559322033898303 from0.3; stored explanation; misconception signal and recommendation."
+    },
+    {
+      "id": "G-unsure",
+      "family": "grading",
+      "variant": "unsure",
+      "requirements": [
+        "R08"
+      ],
+      "technique": "partition/state",
+      "oracle": "Unsure label; prior0.3 remains; no mastery row; no misconception; score outcome recorded."
+    },
+    {
+      "id": "G-low",
+      "family": "grading",
+      "variant": "low",
+      "requirements": [
+        "R08"
+      ],
+      "technique": "boundary value",
+      "oracle": "Option -1 with3 options rejected422; no mastery/result."
+    },
+    {
+      "id": "G-high",
+      "family": "grading",
+      "variant": "high",
+      "requirements": [
+        "R08"
+      ],
+      "technique": "boundary value",
+      "oracle": "Option3 with3 options rejected422; no mastery/result."
+    },
+    {
+      "id": "G-reopen",
+      "family": "grading",
+      "variant": "reopen",
+      "requirements": [
+        "R09",
+        "R11"
+      ],
+      "technique": "state transition",
+      "oracle": "Correct response, reopen database, resubmit same attempt:identical result and one mastery row."
+    },
+    {
+      "id": "G-crash",
+      "family": "grading",
+      "variant": "crash",
+      "requirements": [
+        "R12"
+      ],
+      "technique": "fault injection",
+      "oracle": "Inject failure persisting attempt.result after grading; reopen and retry; total mastery/graded rows must equal1. Report robustness gap if2."
+    },
+    {
+      "id": "G-retake",
+      "family": "grading",
+      "variant": "retake",
+      "requirements": [
+        "R09"
+      ],
+      "technique": "state transition",
+      "oracle": "Completed run retaken:distinct run/attempt, second scored exposure, two mastery rows; no regeneration."
+    },
+    {
+      "id": "G-concurrent",
+      "family": "grading",
+      "variant": "concurrent",
+      "requirements": [
+        "R09"
+      ],
+      "technique": "fault/concurrency",
+      "oracle": "Two simultaneous calls to same attempt in one process:one mastery row and equivalent responses."
+    },
+    {
+      "id": "P-baseline",
+      "family": "pretest",
+      "variant": "baseline",
+      "requirements": [
+        "R14"
+      ],
+      "technique": "state transition",
+      "oracle": "Locked fixture pretest hides key, scores correct, repeated submit replays; baseline persists, no practice mastery row."
+    },
+    {
+      "id": "B-0.9499",
+      "family": "boundary",
+      "variant": "0.9499",
+      "requirements": [
+        "R10"
+      ],
+      "technique": "boundary value",
+      "oracle": "With one concept/no predecessors:eligible below.95; mastered at/above.95. Verify API policy against independent threshold oracle."
+    },
+    {
+      "id": "B-0.9500",
+      "family": "boundary",
+      "variant": "0.9500",
+      "requirements": [
+        "R10"
+      ],
+      "technique": "boundary value",
+      "oracle": "With one concept/no predecessors:eligible below.95; mastered at/above.95. Verify API policy against independent threshold oracle."
+    },
+    {
+      "id": "B-0.9501",
+      "family": "boundary",
+      "variant": "0.9501",
+      "requirements": [
+        "R10"
+      ],
+      "technique": "boundary value",
+      "oracle": "With one concept/no predecessors:eligible below.95; mastered at/above.95. Verify API policy against independent threshold oracle."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "U01",
+      "text": "Recommendation .60 cutoffs and near-threshold wording differ from .95 mastery policy. No unique intended oracle established; document observed discrepancy separately, no fabricated requirement failure."
+    }
+  ],
+  "limits": [
+    "SQLite and mocked graph/model transports only; no PostgreSQL/RLS or real Neo4j validation",
+    "No semantic accuracy, psychometric validity or learning-effectiveness inference",
+    "Crash robustness is a derived expectation, reported separately from explicit requirements"
+  ]
+}

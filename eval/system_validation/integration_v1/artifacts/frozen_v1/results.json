@@ -1,0 +1,2698 @@
+[
+  {
+    "case_id": "J-KA03",
+    "requirements": [
+      "R03",
+      "R04",
+      "R06",
+      "R08",
+      "R10",
+      "R11",
+      "R13",
+      "R15"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 2.0217,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /tutor/explain",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "lesson source",
+        "expected": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7a33c4dbadd3/turns",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server source used",
+        "expected": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "browser evidence excluded",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7a33c4dbadd3/satisfaction",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "teaching/satisfaction no mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7a33c4dbadd3/finish",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "finish transition",
+        "expected": "assessment_pending",
+        "actual": "assessment_pending",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "linked transition",
+        "expected": "assessment_in_progress",
+        "actual": "assessment_in_progress",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server answer key hidden",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "correct score",
+        "expected": "correct",
+        "actual": "correct",
+        "passed": true
+      },
+      {
+        "name": "independent BKT",
+        "expected": 0.7609756097560976,
+        "actual": 0.7609756097560976,
+        "passed": true
+      },
+      {
+        "name": "rule version",
+        "expected": "bkt-ca1994-std-v1",
+        "actual": "bkt-ca1994-std-v1",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/c5e03d939be84776a0c534ed36882883/complete",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "score",
+        "expected": 1.0,
+        "actual": 1.0,
+        "passed": true
+      },
+      {
+        "name": "completed transition",
+        "expected": "completed",
+        "actual": "completed",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /students/synthetic-A/test-runs/c5e03d939be84776a0c534ed36882883",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "reopen result",
+        "expected": {
+          "run_id": "c5e03d939be84776a0c534ed36882883",
+          "ka_id": "KA03",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "bd615a93fe2144fa859b030556594e43"
+          ],
+          "source_learning_session_id": "synthetic-A::7a33c4dbadd3",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:54Z",
+          "completed_at": "2026-10-27T22:08:54Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "bd615a93fe2144fa859b030556594e43",
+              "concept_id": "fixture-c03",
+              "concept_name": "Coupling",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Coupling",
+              "correct_answer": "Coupling",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Coupling measures the degree of interdependence between modules in a software system.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "actual": {
+          "run_id": "c5e03d939be84776a0c534ed36882883",
+          "ka_id": "KA03",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "bd615a93fe2144fa859b030556594e43"
+          ],
+          "source_learning_session_id": "synthetic-A::7a33c4dbadd3",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:54Z",
+          "completed_at": "2026-10-27T22:08:54Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "bd615a93fe2144fa859b030556594e43",
+              "concept_id": "fixture-c03",
+              "concept_name": "Coupling",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Coupling",
+              "correct_answer": "Coupling",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Coupling measures the degree of interdependence between modules in a software system.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "name": "persisted feedback",
+        "expected": "Coupling measures the degree of interdependence between modules in a software system.",
+        "actual": "Coupling measures the degree of interdependence between modules in a software system.",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/learning-sessions/synthetic-A::7a33c4dbadd3/concepts/fixture-c03/conversation?student_id=synthetic-A",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "transcript retained",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "one mastery event",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/students/synthetic-A/recommendations",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "recommendation policy recorded",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "no scoring model",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "J-KA04",
+    "requirements": [
+      "R03",
+      "R04",
+      "R06",
+      "R08",
+      "R10",
+      "R11",
+      "R13",
+      "R15"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.3935,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /tutor/explain",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "lesson source",
+        "expected": [
+          {
+            "node_id": "fixture-c04",
+            "node_name": "Assertions",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "5d01de44256ca6cd7759588b952a1c73af105decb6d5c2c021549a58ca33ea7c"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c04",
+            "node_name": "Assertions",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "5d01de44256ca6cd7759588b952a1c73af105decb6d5c2c021549a58ca33ea7c"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::11fea46a18f7/turns",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server source used",
+        "expected": [
+          {
+            "node_id": "fixture-c04",
+            "node_name": "Assertions",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "5d01de44256ca6cd7759588b952a1c73af105decb6d5c2c021549a58ca33ea7c"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c04",
+            "node_name": "Assertions",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "5d01de44256ca6cd7759588b952a1c73af105decb6d5c2c021549a58ca33ea7c"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "browser evidence excluded",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::11fea46a18f7/satisfaction",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "teaching/satisfaction no mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::11fea46a18f7/finish",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "finish transition",
+        "expected": "assessment_pending",
+        "actual": "assessment_pending",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "linked transition",
+        "expected": "assessment_in_progress",
+        "actual": "assessment_in_progress",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server answer key hidden",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "correct score",
+        "expected": "correct",
+        "actual": "correct",
+        "passed": true
+      },
+      {
+        "name": "independent BKT",
+        "expected": 0.7609756097560976,
+        "actual": 0.7609756097560976,
+        "passed": true
+      },
+      {
+        "name": "rule version",
+        "expected": "bkt-ca1994-std-v1",
+        "actual": "bkt-ca1994-std-v1",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/a1867ab3963a4494b1de9d567b33294c/complete",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "score",
+        "expected": 1.0,
+        "actual": 1.0,
+        "passed": true
+      },
+      {
+        "name": "completed transition",
+        "expected": "completed",
+        "actual": "completed",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /students/synthetic-A/test-runs/a1867ab3963a4494b1de9d567b33294c",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "reopen result",
+        "expected": {
+          "run_id": "a1867ab3963a4494b1de9d567b33294c",
+          "ka_id": "KA04",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "8413a06c2a6f460da129b8eadc6d0966"
+          ],
+          "source_learning_session_id": "synthetic-A::11fea46a18f7",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:56Z",
+          "completed_at": "2026-10-27T22:08:56Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "8413a06c2a6f460da129b8eadc6d0966",
+              "concept_id": "fixture-c04",
+              "concept_name": "Assertions",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Assertions",
+              "correct_answer": "Assertions",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Assertions check whether a stated condition holds at a specified execution point.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "actual": {
+          "run_id": "a1867ab3963a4494b1de9d567b33294c",
+          "ka_id": "KA04",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "8413a06c2a6f460da129b8eadc6d0966"
+          ],
+          "source_learning_session_id": "synthetic-A::11fea46a18f7",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:56Z",
+          "completed_at": "2026-10-27T22:08:56Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "8413a06c2a6f460da129b8eadc6d0966",
+              "concept_id": "fixture-c04",
+              "concept_name": "Assertions",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Assertions",
+              "correct_answer": "Assertions",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Assertions check whether a stated condition holds at a specified execution point.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "name": "persisted feedback",
+        "expected": "Assertions check whether a stated condition holds at a specified execution point.",
+        "actual": "Assertions check whether a stated condition holds at a specified execution point.",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/learning-sessions/synthetic-A::11fea46a18f7/concepts/fixture-c04/conversation?student_id=synthetic-A",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "transcript retained",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "one mastery event",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/students/synthetic-A/recommendations",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "recommendation policy recorded",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "no scoring model",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "J-KA05",
+    "requirements": [
+      "R03",
+      "R04",
+      "R06",
+      "R08",
+      "R10",
+      "R11",
+      "R13",
+      "R15"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.5264,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /tutor/explain",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "lesson source",
+        "expected": [
+          {
+            "node_id": "fixture-c05",
+            "node_name": "Branch Coverage",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "79dd93c5c66fcbb6a55462c6fdffe52c275027fc00811db9b65c496ca48bf8c4"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c05",
+            "node_name": "Branch Coverage",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "79dd93c5c66fcbb6a55462c6fdffe52c275027fc00811db9b65c496ca48bf8c4"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::6fd93c61beec/turns",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server source used",
+        "expected": [
+          {
+            "node_id": "fixture-c05",
+            "node_name": "Branch Coverage",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "79dd93c5c66fcbb6a55462c6fdffe52c275027fc00811db9b65c496ca48bf8c4"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c05",
+            "node_name": "Branch Coverage",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "79dd93c5c66fcbb6a55462c6fdffe52c275027fc00811db9b65c496ca48bf8c4"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "name": "browser evidence excluded",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::6fd93c61beec/satisfaction",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "teaching/satisfaction no mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::6fd93c61beec/finish",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "finish transition",
+        "expected": "assessment_pending",
+        "actual": "assessment_pending",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "linked transition",
+        "expected": "assessment_in_progress",
+        "actual": "assessment_in_progress",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server answer key hidden",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "correct score",
+        "expected": "correct",
+        "actual": "correct",
+        "passed": true
+      },
+      {
+        "name": "independent BKT",
+        "expected": 0.7609756097560976,
+        "actual": 0.7609756097560976,
+        "passed": true
+      },
+      {
+        "name": "rule version",
+        "expected": "bkt-ca1994-std-v1",
+        "actual": "bkt-ca1994-std-v1",
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/bd8c203fb12a447081cdf5b5da5108b0/complete",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "score",
+        "expected": 1.0,
+        "actual": 1.0,
+        "passed": true
+      },
+      {
+        "name": "completed transition",
+        "expected": "completed",
+        "actual": "completed",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /students/synthetic-A/test-runs/bd8c203fb12a447081cdf5b5da5108b0",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "reopen result",
+        "expected": {
+          "run_id": "bd8c203fb12a447081cdf5b5da5108b0",
+          "ka_id": "KA05",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "656d17ef58d546af8c04988f95257211"
+          ],
+          "source_learning_session_id": "synthetic-A::6fd93c61beec",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:57Z",
+          "completed_at": "2026-10-27T22:08:57Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "656d17ef58d546af8c04988f95257211",
+              "concept_id": "fixture-c05",
+              "concept_name": "Branch Coverage",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Branch Coverage",
+              "correct_answer": "Branch Coverage",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Branch coverage measures whether decision outcomes have been exercised by tests.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "actual": {
+          "run_id": "bd8c203fb12a447081cdf5b5da5108b0",
+          "ka_id": "KA05",
+          "test_type": "practice",
+          "status": "completed",
+          "retake_of": null,
+          "attempt_ids": [
+            "656d17ef58d546af8c04988f95257211"
+          ],
+          "source_learning_session_id": "synthetic-A::6fd93c61beec",
+          "question_bank_version": "mcq-v1",
+          "failure_reason": null,
+          "started_at": "2026-10-27T22:08:57Z",
+          "completed_at": "2026-10-27T22:08:57Z",
+          "correct": 1,
+          "total": 1,
+          "score": 1.0,
+          "responses": [
+            {
+              "attempt_id": "656d17ef58d546af8c04988f95257211",
+              "concept_id": "fixture-c05",
+              "concept_name": "Branch Coverage",
+              "question": "Which option identifies the property described in the supplied definition?",
+              "selected_answer": "Branch Coverage",
+              "correct_answer": "Branch Coverage",
+              "correct": true,
+              "grading_label": "correct",
+              "feedback": "Branch coverage measures whether decision outcomes have been exercised by tests.",
+              "p_before": 0.3,
+              "p_after": 0.7609756097560976
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "name": "persisted feedback",
+        "expected": "Branch coverage measures whether decision outcomes have been exercised by tests.",
+        "actual": "Branch coverage measures whether decision outcomes have been exercised by tests.",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/learning-sessions/synthetic-A::6fd93c61beec/concepts/fixture-c05/conversation?student_id=synthetic-A",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "transcript retained",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "one mastery event",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/students/synthetic-A/recommendations",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "recommendation policy recorded",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "no scoring model",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "A-noauth",
+    "requirements": [
+      "R01"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.8534,
+    "checks": [
+      {
+        "name": "HTTP GET /students/synthetic-A/test-runs",
+        "expected": 401,
+        "actual": 401,
+        "passed": true
+      },
+      {
+        "name": "A mastery unchanged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "A-csrf",
+    "requirements": [
+      "R01"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.8569,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 403,
+        "actual": 403,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 403,
+        "actual": 403,
+        "passed": true
+      },
+      {
+        "name": "rejected writes absent",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "A mastery unchanged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "A-path",
+    "requirements": [
+      "R02"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0565,
+    "checks": [
+      {
+        "name": "HTTP GET /students/synthetic-B/test-runs",
+        "expected": 403,
+        "actual": 403,
+        "passed": true
+      },
+      {
+        "name": "A mastery unchanged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "A-session",
+    "requirements": [
+      "R02"
+    ],
+    "status": "failed",
+    "error": null,
+    "elapsed_seconds": 1.0611,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "foreign session is rejected",
+        "expected": true,
+        "actual": false,
+        "passed": false
+      },
+      {
+        "name": "foreign session not disclosed",
+        "expected": false,
+        "actual": true,
+        "passed": false
+      },
+      {
+        "name": "A mastery unchanged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "A-attempt",
+    "requirements": [
+      "R02"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.1014,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 404,
+        "actual": 404,
+        "passed": true
+      },
+      {
+        "name": "B mastery unchanged",
+        "expected": {},
+        "actual": {},
+        "passed": true
+      },
+      {
+        "name": "A mastery unchanged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "S-empty",
+    "requirements": [
+      "R03"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.8783,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::ce70ad1c87cc/finish",
+        "expected": 409,
+        "actual": 409,
+        "passed": true
+      },
+      {
+        "name": "still learning",
+        "expected": "learning",
+        "actual": "learning",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "S-closed",
+    "requirements": [
+      "R03"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9891,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7f407613b6b2/turns",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7f407613b6b2/finish",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/learning-sessions/synthetic-A::7f407613b6b2/turns",
+        "expected": 409,
+        "actual": 409,
+        "passed": true
+      },
+      {
+        "name": "frozen session",
+        "expected": {
+          "schema_version": "6a.1",
+          "status": "assessment_pending",
+          "started_at": "2026-10-27T22:09:04Z",
+          "finished_at": "2026-10-27T22:09:04Z",
+          "concepts": [
+            {
+              "concept_id": "fixture-c03",
+              "concept_name": "Coupling",
+              "ka_id": "KA03",
+              "engagement_state": "engaged",
+              "first_seen_at": "2026-10-27T22:09:04Z"
+            }
+          ],
+          "conversation_turn_ids": [
+            "v6turn_9aa220b7cb1e48a682d7ca87099e0716"
+          ],
+          "assessment_run_id": null,
+          "level_at_start": {
+            "level": "foundation",
+            "policy_version": "learner-level-v1",
+            "graded_evidence": 0,
+            "average_recorded_mastery": 0.3,
+            "calibration_status": "pilot_heuristic"
+          },
+          "assessment_blueprint": {
+            "version": "session-blueprint-v1",
+            "source_session_id": "synthetic-A::7f407613b6b2",
+            "concepts": [
+              {
+                "concept_id": "fixture-c03",
+                "concept_name": "Coupling",
+                "ka_id": "KA03",
+                "engagement_state": "engaged",
+                "first_seen_at": "2026-10-27T22:09:04Z"
+              }
+            ],
+            "minimum_questions": 1,
+            "target_minimum_questions": 3,
+            "maximum_questions": 8,
+            "feedback_release": "after_submission"
+          }
+        },
+        "actual": {
+          "schema_version": "6a.1",
+          "status": "assessment_pending",
+          "started_at": "2026-10-27T22:09:04Z",
+          "finished_at": "2026-10-27T22:09:04Z",
+          "concepts": [
+            {
+              "concept_id": "fixture-c03",
+              "concept_name": "Coupling",
+              "ka_id": "KA03",
+              "engagement_state": "engaged",
+              "first_seen_at": "2026-10-27T22:09:04Z"
+            }
+          ],
+          "conversation_turn_ids": [
+            "v6turn_9aa220b7cb1e48a682d7ca87099e0716"
+          ],
+          "assessment_run_id": null,
+          "level_at_start": {
+            "level": "foundation",
+            "policy_version": "learner-level-v1",
+            "graded_evidence": 0,
+            "average_recorded_mastery": 0.3,
+            "calibration_status": "pilot_heuristic"
+          },
+          "assessment_blueprint": {
+            "version": "session-blueprint-v1",
+            "source_session_id": "synthetic-A::7f407613b6b2",
+            "concepts": [
+              {
+                "concept_id": "fixture-c03",
+                "concept_name": "Coupling",
+                "ka_id": "KA03",
+                "engagement_state": "engaged",
+                "first_seen_at": "2026-10-27T22:09:04Z"
+              }
+            ],
+            "minimum_questions": 1,
+            "target_minimum_questions": 3,
+            "maximum_questions": 8,
+            "feedback_release": "after_submission"
+          }
+        },
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "S-incomplete",
+    "requirements": [
+      "R11"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9572,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/94d0dc1580fe46629654b4849272c1f4/complete",
+        "expected": 409,
+        "actual": 409,
+        "passed": true
+      },
+      {
+        "name": "incomplete score",
+        "expected": null,
+        "actual": null,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-empty",
+    "requirements": [
+      "R04",
+      "R13"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9065,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "safe result type",
+        "expected": "insufficient_evidence",
+        "actual": "insufficient_evidence",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-json",
+    "requirements": [
+      "R05"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0434,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "valid final citations",
+        "expected": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-refneg",
+    "requirements": [
+      "R05"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0104,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "valid final citations",
+        "expected": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-refhigh",
+    "requirements": [
+      "R05"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9954,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "valid final citations",
+        "expected": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "actual": [
+          {
+            "node_id": "fixture-c03",
+            "node_name": "Coupling",
+            "page": 1,
+            "source_text_span": {
+              "chunk_id": "fixture-only",
+              "section": "not recorded",
+              "page": 1,
+              "sha256": "9a50bb5a18d8b167f8dd1a63139fa8c512e980042911d2236ddd0ce1a9bad2a7"
+            },
+            "source_book": "SYNTHETIC TEST FIXTURE",
+            "source_chunk_id": "fixture-only"
+          }
+        ],
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-exhaust",
+    "requirements": [
+      "R05"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0564,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 3,
+        "actual": 3,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 3,
+        "actual": 3,
+        "passed": true
+      },
+      {
+        "name": "safe result type",
+        "expected": "repair_fallback",
+        "actual": "repair_fallback",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-provider",
+    "requirements": [
+      "R05"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9691,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 500,
+        "actual": 500,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "error recorded",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "no successful turn",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "T-asset",
+    "requirements": [
+      "R05",
+      "R13"
+    ],
+    "status": "failed",
+    "error": null,
+    "elapsed_seconds": 1.0842,
+    "checks": [
+      {
+        "name": "HTTP POST /v6/learning-sessions/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /v6/chat",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "bounded model calls",
+        "expected": 2,
+        "actual": 1,
+        "passed": false
+      },
+      {
+        "name": "no teaching mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "all attempts logged",
+        "expected": 2,
+        "actual": 1,
+        "passed": false
+      },
+      {
+        "name": "required code asset present",
+        "expected": true,
+        "actual": false,
+        "passed": false
+      }
+    ]
+  },
+  {
+    "case_id": "M-success",
+    "requirements": [
+      "R04",
+      "R06",
+      "R07"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.5741,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "model calls",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "no generation mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "server answer key hidden",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "trace complete",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "trace integrity",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "stored outcome",
+        "expected": "stored",
+        "actual": "stored",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "M-exhaust",
+    "requirements": [
+      "R07"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 2.1642,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 422,
+        "actual": 422,
+        "passed": true
+      },
+      {
+        "name": "model calls",
+        "expected": 3,
+        "actual": 3,
+        "passed": true
+      },
+      {
+        "name": "no generation mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected item",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected attempt",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "trace complete",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "trace integrity",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "validation rejections retained",
+        "expected": 3,
+        "actual": 3,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "M-audit",
+    "requirements": [
+      "R07"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.7495,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 500,
+        "actual": 500,
+        "passed": true
+      },
+      {
+        "name": "model calls",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no generation mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected item",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected attempt",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "M-empty",
+    "requirements": [
+      "R04",
+      "R07"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0185,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 422,
+        "actual": 422,
+        "passed": true
+      },
+      {
+        "name": "model calls",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no generation mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected item",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "no rejected attempt",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "trace complete",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "trace integrity",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "M-protected",
+    "requirements": [
+      "R06"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9897,
+    "checks": [
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "reserved excluded",
+        "expected": "Which alternative describes this concept in the released fixture?",
+        "actual": "Which alternative describes this concept in the released fixture?",
+        "passed": true
+      },
+      {
+        "name": "stored first",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-wrong",
+    "requirements": [
+      "R08",
+      "R10",
+      "R15"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.1161,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "wrong score",
+        "expected": "incorrect",
+        "actual": "incorrect",
+        "passed": true
+      },
+      {
+        "name": "independent incorrect BKT",
+        "expected": 0.33559322033898303,
+        "actual": 0.3355932203389831,
+        "passed": true
+      },
+      {
+        "name": "feedback",
+        "expected": "Coupling measures the degree of interdependence between modules in a software system.",
+        "actual": "Coupling measures the degree of interdependence between modules in a software system.",
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/students/synthetic-A/misconceptions",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "misconception retained",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "HTTP GET /v6/students/synthetic-A/recommendations",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "wrong-answer concept recommended",
+        "expected": "fixture-c03",
+        "actual": "fixture-c03",
+        "passed": true
+      },
+      {
+        "name": "misconception route",
+        "expected": "misconception",
+        "actual": "misconception",
+        "passed": true
+      },
+      {
+        "name": "recommendation evidence",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-unsure",
+    "requirements": [
+      "R08"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0567,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "unsure label",
+        "expected": "unsure",
+        "actual": "unsure",
+        "passed": true
+      },
+      {
+        "name": "no mastery event",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "unchanged prior",
+        "expected": 0.3,
+        "actual": 0.3,
+        "passed": true
+      },
+      {
+        "name": "no misconception",
+        "expected": [],
+        "actual": [],
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-low",
+    "requirements": [
+      "R08"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9974,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 422,
+        "actual": 422,
+        "passed": true
+      },
+      {
+        "name": "invalid no grade",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "result unset",
+        "expected": null,
+        "actual": null,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-high",
+    "requirements": [
+      "R08"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 0.9987,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 422,
+        "actual": 422,
+        "passed": true
+      },
+      {
+        "name": "invalid no grade",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "result unset",
+        "expected": null,
+        "actual": null,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-reopen",
+    "requirements": [
+      "R09",
+      "R11"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.0439,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "identical replay",
+        "expected": {
+          "grading": {
+            "label": "correct",
+            "correct": true,
+            "why": "Coupling measures the degree of interdependence between modules in a software system."
+          },
+          "p_before": 0.3,
+          "p_after": 0.7609756097560976,
+          "correct_option": "2",
+          "correct_answer": "Coupling"
+        },
+        "actual": {
+          "grading": {
+            "label": "correct",
+            "correct": true,
+            "why": "Coupling measures the degree of interdependence between modules in a software system."
+          },
+          "p_before": 0.3,
+          "p_after": 0.7609756097560976,
+          "correct_option": "2",
+          "correct_answer": "Coupling"
+        },
+        "passed": true
+      },
+      {
+        "name": "one grade",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-crash",
+    "requirements": [
+      "R12"
+    ],
+    "status": "failed",
+    "error": null,
+    "elapsed_seconds": 1.1113,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 500,
+        "actual": 500,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "at most one mastery after crash replay",
+        "expected": 1,
+        "actual": 2,
+        "passed": false
+      },
+      {
+        "name": "at most one graded interaction",
+        "expected": 1,
+        "actual": 2,
+        "passed": false
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-retake",
+    "requirements": [
+      "R09"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.3321,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/69a00d30f8d348ae8209919964ddd236/complete",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "new run",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "new attempt",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "two graded exposures",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "repeat marked",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      },
+      {
+        "name": "exposure count",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "G-concurrent",
+    "requirements": [
+      "R09"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.2764,
+    "checks": [
+      {
+        "name": "HTTP POST /test/runs/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /test/answer",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "concurrent equivalent",
+        "expected": {
+          "grading": {
+            "label": "correct",
+            "correct": true,
+            "why": "Coupling measures the degree of interdependence between modules in a software system."
+          },
+          "p_before": 0.3,
+          "p_after": 0.7609756097560976,
+          "correct_option": "2",
+          "correct_answer": "Coupling"
+        },
+        "actual": {
+          "grading": {
+            "label": "correct",
+            "correct": true,
+            "why": "Coupling measures the degree of interdependence between modules in a software system."
+          },
+          "p_before": 0.3,
+          "p_after": 0.7609756097560976,
+          "correct_option": "2",
+          "correct_answer": "Coupling"
+        },
+        "passed": true
+      },
+      {
+        "name": "concurrent once",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "scoring never calls model",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "P-baseline",
+    "requirements": [
+      "R14"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.2414,
+    "checks": [
+      {
+        "name": "HTTP POST /assessments/start",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "server answer key hidden",
+        "expected": false,
+        "actual": false,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /assessments/submit",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "HTTP POST /assessments/submit",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "baseline replay",
+        "expected": {
+          "instance_id": "1505d909191e4e5a961b89be1528f610",
+          "kind": "entry_pretest",
+          "form_id": "fixture-form",
+          "form_version": "fixture-v1",
+          "correct": 2,
+          "total": 2,
+          "score": 1.0,
+          "completed_at": "2026-10-27T22:09:30Z",
+          "development_mock": false,
+          "course_scores": [
+            {
+              "ka_id": "KA03",
+              "correct": 2,
+              "total": 2
+            }
+          ]
+        },
+        "actual": {
+          "instance_id": "1505d909191e4e5a961b89be1528f610",
+          "kind": "entry_pretest",
+          "form_id": "fixture-form",
+          "form_version": "fixture-v1",
+          "correct": 2,
+          "total": 2,
+          "score": 1.0,
+          "completed_at": "2026-10-27T22:09:30Z",
+          "development_mock": false,
+          "course_scores": [
+            {
+              "ka_id": "KA03",
+              "correct": 2,
+              "total": 2
+            }
+          ]
+        },
+        "passed": true
+      },
+      {
+        "name": "score correct",
+        "expected": 2,
+        "actual": 2,
+        "passed": true
+      },
+      {
+        "name": "single baseline",
+        "expected": 1,
+        "actual": 1,
+        "passed": true
+      },
+      {
+        "name": "no practice mastery",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      },
+      {
+        "name": "completion saved",
+        "expected": true,
+        "actual": true,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "B-0.9499",
+    "requirements": [
+      "R10"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.1951,
+    "checks": [
+      {
+        "name": "HTTP GET /tutor/preview?student_id=synthetic-A&ka_id=KA03",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "independent threshold selection",
+        "expected": "fixture-c03",
+        "actual": "fixture-c03",
+        "passed": true
+      },
+      {
+        "name": "no model on preview",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "B-0.9500",
+    "requirements": [
+      "R10"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.1452,
+    "checks": [
+      {
+        "name": "HTTP GET /tutor/preview?student_id=synthetic-A&ka_id=KA03",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "independent threshold selection",
+        "expected": null,
+        "actual": null,
+        "passed": true
+      },
+      {
+        "name": "no model on preview",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  },
+  {
+    "case_id": "B-0.9501",
+    "requirements": [
+      "R10"
+    ],
+    "status": "passed",
+    "error": null,
+    "elapsed_seconds": 1.1669,
+    "checks": [
+      {
+        "name": "HTTP GET /tutor/preview?student_id=synthetic-A&ka_id=KA03",
+        "expected": 200,
+        "actual": 200,
+        "passed": true
+      },
+      {
+        "name": "independent threshold selection",
+        "expected": null,
+        "actual": null,
+        "passed": true
+      },
+      {
+        "name": "no model on preview",
+        "expected": 0,
+        "actual": 0,
+        "passed": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+requirement,mapped_cases,passed_cases,all_passed
+R01,2,2,True
+R02,3,3,True
+R03,5,5,True
+R04,6,6,True
+R05,6,6,True
+R06,5,5,True
+R07,4,4,True
+R08,7,7,True
+R09,3,3,True
+R10,7,7,True
+R11,5,5,True
+R12,1,1,True
+R13,5,5,True
+R14,1,1,True
+R15,4,4,True

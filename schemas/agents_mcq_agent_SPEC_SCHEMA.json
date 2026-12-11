@@ -1,0 +1,85 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "assessment_task_model",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "abstain": {
+          "type": "boolean"
+        },
+        "reason_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "mention_only",
+            null
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "template_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            null
+          ]
+        },
+        "claim_support": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "contrast_concept": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "distractor_targets": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "teaching_points": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "abstain",
+        "reason_code",
+        "reason",
+        "template_id",
+        "claim_support",
+        "contrast_concept",
+        "distractor_targets",
+        "teaching_points"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

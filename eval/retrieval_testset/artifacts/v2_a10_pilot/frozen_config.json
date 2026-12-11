@@ -1,0 +1,122 @@
+{
+  "stage": "A-10",
+  "seed": 20261024,
+  "grid": [
+    {
+      "depth": 20,
+      "k": 10
+    },
+    {
+      "depth": 20,
+      "k": 20
+    },
+    {
+      "depth": 20,
+      "k": 40
+    },
+    {
+      "depth": 20,
+      "k": 60
+    },
+    {
+      "depth": 20,
+      "k": 100
+    },
+    {
+      "depth": 50,
+      "k": 10
+    },
+    {
+      "depth": 50,
+      "k": 20
+    },
+    {
+      "depth": 50,
+      "k": 40
+    },
+    {
+      "depth": 50,
+      "k": 60
+    },
+    {
+      "depth": 50,
+      "k": 100
+    },
+    {
+      "depth": 100,
+      "k": 10
+    },
+    {
+      "depth": 100,
+      "k": 20
+    },
+    {
+      "depth": 100,
+      "k": 40
+    },
+    {
+      "depth": 100,
+      "k": 60
+    },
+    {
+      "depth": 100,
+      "k": 100
+    }
+  ],
+  "query_set_sha256": "f0f7178ca3d8d96d78d0bfeac79b6e4bab578b706748caa00c56f4bd62c3f763",
+  "selected_ids": [
+    "V2-KA03-T1-003",
+    "V2-KA03-T1-006",
+    "V2-KA03-T2-004",
+    "V2-KA03-T2-015",
+    "V2-KA03-T4-011",
+    "V2-KA04-T1-008",
+    "V2-KA04-T1-019",
+    "V2-KA04-T1-023",
+    "V2-KA04-T2-001",
+    "V2-KA04-T2-007",
+    "V2-KA04-T2-024",
+    "V2-KA04-T4-004",
+    "V2-KA04-T4-013",
+    "V2-KA05-T1-017",
+    "V2-KA05-T1-019",
+    "V2-KA05-T1-038",
+    "V2-KA05-T2-004",
+    "V2-KA05-T2-010",
+    "V2-KA05-T2-015",
+    "V2-KA05-T2-026",
+    "V2-KA05-T2-031",
+    "V2-KA05-T4-022",
+    "V2-KA05-T4-025",
+    "V2-KA05-T4-042",
+    "V2-OOS-KA01-01",
+    "V2-OOS-KA13-01",
+    "V2-OOS-KA14-02"
+  ],
+  "selection": "original human pass=yes; no screen/rank-based inclusion",
+  "input_hashes": {
+    "eval\\retrieval_testset\\artifacts\\stage_a_v121_49_replacements_live\\freeze\\queries_internal.jsonl": "979996ec1e2e52efe173bd6989597953f04524cafc07bc8ecea01971423f00ae",
+    "eval\\retrieval_testset\\artifacts\\stage_b_dev_16_live_kimi_20261019\\development_runs_internal.json": "eeb2ab3875b778dfa82d9e2816b759009274804fe12e63ca6dfebcc39992100a",
+    "eval\\retrieval_testset\\artifacts\\stage_c_heldout_33_live_20261021\\heldout_runs_internal.json": "7581539cf44266b6a97c5c7cb384754a5f012597602bac97fbb0fa9d44f86144",
+    "eval\\retrieval_testset\\artifacts\\v2_a8_offline\\review_sample_40_completed.csv": "6ca7a2d6a25d761eb2e2a5b73133da33aa279273601859780ba329dad42709d0"
+  },
+  "developer_source_sha256": "e5ea3c7232d8ed08849c1564b1e17b32dcad50546270288e1dfed4cc5bedc44a",
+  "engine_source_sha256": "1b17672b00c5d3f344bc395afd2bd236efd6bd846712dd06a57fe3e9b1f2d462",
+  "primary": [
+    "mrr",
+    "recall@5"
+  ],
+  "overlap_median": 0.375,
+  "overlap_rule": "sorted overlap/query_id; first 13 low; last 14 high",
+  "cap_usd": {
+    "OpenAI": 0.02
+  },
+  "reranker": false,
+  "panel": false,
+  "human_review": false,
+  "rrf": {
+    "depth": 20,
+    "k": 10
+  },
+  "development_selection_sha256": "acb177bba654f5c8af773da9da2eef2f3c2bf7a49662e1003dde7bbbffe69ba8"
+}

@@ -1,0 +1,365 @@
+{
+  "embedding": {
+    "model": "text-embedding-3-small",
+    "dimensions": 1536,
+    "source": "eval/retrieval_testset/artifacts/v2_a10_pilot/snapshot.json",
+    "limitation": "Snapshot verifies configured query model/dimension; stored vectors lack per-vector model IDs, so original creation model cannot be proven from dimensions alone."
+  },
+  "extraction": {
+    "logged_model": [
+      "gpt-4o-2024-08-06"
+    ],
+    "temperature": "omitted in request; provider default, not explicitly pinned",
+    "response_format": "strict json_schema",
+    "source": "ingestion/extract_concepts.py:157-181"
+  },
+  "evidence_judge": {
+    "logged_model": [
+      "deepseek-chat"
+    ],
+    "temperature": "omitted in request; provider default, not explicitly pinned",
+    "response_format": "json_object",
+    "source": "ingestion/judge_pass.py:60-72"
+  },
+  "graph_retriever": {
+    "top_k": 3,
+    "min_score": 0.4,
+    "max_hops": 2,
+    "max_nodes": 30,
+    "relevance_threshold": 0.4,
+    "semantic_weight": 1.0,
+    "structural_weight": 0.6,
+    "hop_decay": 0.7,
+    "ranking": "cosine_query_relevance * best_incident_edge_weight * hop_decay**hop; seeds exempt from neighbor relevance filter",
+    "source": "retrieval/engine.py:130-142,248-346"
+  },
+  "rrf": {
+    "depth": 20,
+    "k": 10,
+    "source": "eval/retrieval_testset/artifacts/v2_a10_pilot/frozen_config.json"
+  },
+  "tutor": {
+    "code_sha256": "04c92f2abb5840875d452911de27043c120a7bd52c11cba6d29519f77a5f5b05",
+    "generation_hard_cap_usd": 1.5,
+    "implementation": "agents/v6_tutor_agent.py",
+    "manuscript_name": "Adaptive Conversational Tutor",
+    "max_attempts": 3,
+    "model": "gpt-4o-2024-08-06",
+    "system_prompt_sha256": "098bbc46dc1ce679dee7e114747dbf9880549121cd35a441a03be2c17da5e323",
+    "temperature": {
+      "initial": 0.1,
+      "repair": 0.0
+    }
+  },
+  "t2_models": {
+    "claude": {
+      "cap_usd": 0.2,
+      "input_per_m": 0.1,
+      "model": "anthropic/claude-haiku-5.5",
+      "output_per_m": 0.5,
+      "provider": "Anthropic",
+      "provider_slug": "Anthropic",
+      "reasoning": {
+        "enabled": false
+      },
+      "route": "openrouter",
+      "temperature": null
+    },
+    "deepseek": {
+      "cap_usd": 0.4,
+      "documented_revision": "DeepSeek-V4.1-Flash-1017",
+      "input_per_m": 0.3,
+      "model": "deepseek-flash",
+      "output_per_m": 1.2,
+      "provider": "DeepSeek",
+      "route": "direct",
+      "temperature": 0,
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "gemini": {
+      "cap_usd": 0.65,
+      "input_per_m": 0.3,
+      "model": "google/gemini-2.5-flash",
+      "output_per_m": 2.5,
+      "provider": "Google AI Studio",
+      "provider_slug": "Google AI Studio",
+      "reasoning": {
+        "enabled": false
+      },
+      "route": "openrouter",
+      "temperature": 0
+    }
+  },
+  "mcq": {
+    "generator": "gpt-4o-2024-08-06",
+    "item_temperature": 0.2,
+    "spec_temperature": 0.2,
+    "judge": "deepseek-flash",
+    "judge_temperature": 0,
+    "thinking": "disabled for v4",
+    "max_rewrites": 3,
+    "source": "agents/mcq_agent.py ProviderCall definitions; agents/item_judge_agent.py ECD_JUDGE_SETTINGS; heldout exports record returned model per attempt"
+  },
+  "prompt_and_schema_inventory": [
+    {
+      "path": "ingestion/extract_concepts.py",
+      "line": 46,
+      "symbol": "SCHEMA_JSON",
+      "kind": "schema"
+    },
+    {
+      "path": "ingestion/extract_concepts.py",
+      "line": 118,
+      "symbol": "PROMPT_TEMPLATE",
+      "kind": "prompt"
+    },
+    {
+      "path": "ingestion/extract_topic_relations.py",
+      "line": 126,
+      "symbol": "PROMPT_TEMPLATE",
+      "kind": "prompt"
+    },
+    {
+      "path": "ingestion/judge_pass.py",
+      "line": 44,
+      "symbol": "PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "ingestion/seed_expert_queue.py",
+      "line": 45,
+      "symbol": "RESPONSE_SCHEMA_TEMPLATE",
+      "kind": "schema"
+    },
+    {
+      "path": "ingestion/seed_expert_queue.py",
+      "line": 68,
+      "symbol": "PROMPT_TEMPLATE",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/assessment_agent.py",
+      "line": 25,
+      "symbol": "QUESTION_SYSTEM_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/assessment_agent.py",
+      "line": 33,
+      "symbol": "GRADE_SYSTEM_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 11,
+      "symbol": "SYSTEM",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 39,
+      "symbol": "ECD_SYSTEM_V1",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 50,
+      "symbol": "ECD_SYSTEM_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 71,
+      "symbol": "ECD_JUDGE_PROMPT_VERSION_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 73,
+      "symbol": "ECD_SYSTEM_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 95,
+      "symbol": "ECD_JUDGE_PROMPT_VERSION_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 99,
+      "symbol": "ECD_SYSTEM",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/item_judge_agent.py",
+      "line": 107,
+      "symbol": "ECD_JUDGE_PROMPT_VERSION",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 20,
+      "symbol": "PROMPT_VERSION",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 115,
+      "symbol": "PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 386,
+      "symbol": "SPEC_PROMPT_VERSION_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 388,
+      "symbol": "SPEC_PROMPT_VERSION_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 389,
+      "symbol": "SPEC_PROMPT_VERSION",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 391,
+      "symbol": "ECD_PROMPT_VERSION_V1",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 393,
+      "symbol": "ECD_PROMPT_VERSION_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 395,
+      "symbol": "ECD_PROMPT_VERSION_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 399,
+      "symbol": "ECD_PROMPT_VERSION",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 406,
+      "symbol": "SPEC_PROMPT_V1",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 442,
+      "symbol": "SPEC_PROMPT_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 496,
+      "symbol": "SPEC_SCHEMA_V2",
+      "kind": "schema"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 509,
+      "symbol": "ECD_PROMPT_V1",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 545,
+      "symbol": "SPEC_PROMPT_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 582,
+      "symbol": "SPEC_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 584,
+      "symbol": "SPEC_SCHEMA",
+      "kind": "schema"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 595,
+      "symbol": "ECD_PROMPT_V2",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 632,
+      "symbol": "ECD_PROMPT_V3",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 639,
+      "symbol": "ECD_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/mcq_agent.py",
+      "line": 795,
+      "symbol": "_SCHEMA_TEXT",
+      "kind": "schema"
+    },
+    {
+      "path": "agents/tutor_agent.py",
+      "line": 27,
+      "symbol": "SYSTEM_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/tutor_agent.py",
+      "line": 139,
+      "symbol": "FOLLOWUP_SYSTEM_PROMPT",
+      "kind": "prompt"
+    },
+    {
+      "path": "agents/v6_tutor_agent.py",
+      "line": 16,
+      "symbol": "SYSTEM",
+      "kind": "prompt"
+    },
+    {
+      "path": "assessment/ecd_spec.py",
+      "line": 27,
+      "symbol": "SCHEMA_VERSION",
+      "kind": "schema"
+    },
+    {
+      "path": "assessment/ecd_spec.py",
+      "line": 29,
+      "symbol": "TASK_MODEL_SCHEMA_VERSION",
+      "kind": "schema"
+    },
+    {
+      "path": "eval/system_validation/a4_tutor/t2_contracts.py",
+      "line": 20,
+      "symbol": "PROMPT_VERSION",
+      "kind": "prompt"
+    },
+    {
+      "path": "eval/system_validation/a4_tutor/t2_contracts.py",
+      "line": 84,
+      "symbol": "SYSTEM_PROMPT",
+      "kind": "prompt"
+    }
+  ]
+}

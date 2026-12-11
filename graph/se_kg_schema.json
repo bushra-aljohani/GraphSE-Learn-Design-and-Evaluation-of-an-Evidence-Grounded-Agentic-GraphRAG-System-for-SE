@@ -1,0 +1,172 @@
+{
+  "_comment": "SE-KG (Software Engineering Knowledge Graph) schema for Layer B. This is the ONLY schema fed to the extractor LLM (ingestion/extract_concepts.py caches this file's content in the prompt). It defines Layer-B node and relation types. It does NOT define the Layer-A structural hierarchy (KnowledgeArea/Topic/Subtopic/Source) - that comes from data/swebok_structure.json and is authoritative; Layer-B nodes attach to Layer-A leaf Subtopic nodes via a 'source_node_id' provenance field, never redefine them.",
+  "_node_types_comment": "The 'fields' listed per node type below are extraction GUIDANCE, not separate JSON properties - the actual extractor response (see ingestion/extract_concepts.py build_response_schema) uses one uniform item_shape for every node type, to keep the structured-output schema simple. Concretely: for a Definition, 'name' = the term being defined and 'source_text_span' = the definition text itself; for a Technique, 'name' = the technique's name and 'source_text_span' = the passage describing it; etc. There is no separate 'defines_concept' property - a Definition and the Concept it defines are linked at query time by matching on name, not by a stored edge (there is no 'defines' relation type - see relation_types below).",
+  "node_types": {
+    "Concept": {
+      "description": "A named idea, term, or abstraction defined or used substantively in the source text (e.g. 'coupling', 'test oracle').",
+      "fields": [
+        "name",
+        "aliases"
+      ]
+    },
+    "Definition": {
+      "description": "A formal or semi-formal definition of a Concept, as stated in SWEBOK.",
+      "fields": [
+        "defines_concept",
+        "text"
+      ]
+    },
+    "Principle": {
+      "description": "A general rule, guideline, or law presented as broadly applicable (e.g. 'information hiding').",
+      "fields": [
+        "name",
+        "statement"
+      ]
+    },
+    "Technique": {
+      "description": "A named method or procedure for accomplishing a software engineering task (e.g. 'boundary value analysis').",
+      "fields": [
+        "name",
+        "purpose"
+      ]
+    },
+    "Artifact": {
+      "description": "A named work product produced or consumed in SE practice (e.g. 'test plan', 'design document').",
+      "fields": [
+        "name",
+        "purpose"
+      ]
+    },
+    "CodeExample": {
+      "description": "A verbatim code snippet appearing in the source text, or its box-level grounding if extracted from a figure by the chosen parser.",
+      "fields": [
+        "language",
+        "verbatim_text_or_box_ref"
+      ]
+    },
+    "UMLExample": {
+      "description": "A verbatim UML/diagram figure appearing in the source text (box-level grounding, not LLM-invented).",
+      "fields": [
+        "diagram_type",
+        "box_ref"
+      ]
+    },
+    "IndustrialScenario": {
+      "description": "A concrete real-world scenario, case, or example described in the source text illustrating a concept/technique.",
+      "fields": [
+        "summary"
+      ]
+    },
+    "Misconception": {
+      "description": "A common misunderstanding explicitly called out in the source text (e.g. 'testing proves absence of bugs'). Requires an evidence span; never LLM-invented. Routed to EXPERT QUEUE only - see routing table in PROJECT_STATUS.md.",
+      "fields": [
+        "statement",
+        "corrects_to_concept"
+      ]
+    },
+    "AssessmentItem": {
+      "description": "Either (a) a question/exercise verbatim in the source text (EXPLICIT, rare), or (b) an LLM-generated question for tutoring use (INFERRED_CANDIDATE only, routed to data/generated_instructional_queue.jsonl, never treated as a SWEBOK fact).",
+      "fields": [
+        "prompt",
+        "answer_or_rubric",
+        "generated"
+      ]
+    },
+    "LearningOutcome": {
+      "description": "Either verbatim from SWEBOK (rare, some KAs list outcomes) or LLM-generated (INFERRED_CANDIDATE, routed to generated_instructional_queue.jsonl).",
+      "fields": [
+        "statement",
+        "generated"
+      ]
+    }
+  },
+  "relation_types": {
+    "prerequisite_of": {
+      "description": "Source concept/technique must be understood before target. HIGH epistemic risk - always routed to EXPERT QUEUE regardless of support_status.",
+      "endpoints": [
+        "Concept",
+        "Technique",
+        "Principle"
+      ]
+    },
+    "related_to": {
+      "description": "General topical relatedness between two nodes. Loaded to Neo4j directly if EXPLICIT and judge-approved.",
+      "endpoints": [
+        "any",
+        "any"
+      ]
+    },
+    "contrasts_with": {
+      "description": "Source and target are commonly confused or meaningfully opposed. Routed to EXPERT QUEUE (easy to get wrong, high tutoring impact if wrong).",
+      "endpoints": [
+        "any",
+        "any"
+      ]
+    },
+    "improves": {
+      "description": "Applying source (a Technique/Principle) improves an outcome or Artifact quality attribute named in target. Loaded to Neo4j directly if EXPLICIT and judge-approved.",
+      "endpoints": [
+        "Technique",
+        "Principle",
+        "Concept",
+        "Artifact"
+      ]
+    },
+    "misconception_about": {
+      "description": "Links a Misconception node to the Concept it misrepresents. Always EXPERT QUEUE (inherits Misconception's routing).",
+      "endpoints": [
+        "Misconception",
+        "Concept"
+      ]
+    },
+    "assessed_by": {
+      "description": "Links a Concept/Technique to an AssessmentItem that tests it. Routed to EXPERT QUEUE if the AssessmentItem is EXPLICIT (verbatim exercise); if the AssessmentItem is LLM-generated it lives in generated_instructional_queue.jsonl instead and this edge is recorded there, not in Neo4j.",
+      "endpoints": [
+        "Concept",
+        "Technique",
+        "AssessmentItem"
+      ]
+    }
+  },
+  "support_status_values": {
+    "EXPLICIT": "A verbatim span in the source chunk directly supports this item existing with these field values.",
+    "INFERRED_CANDIDATE": "Reasonable given the text but not directly stated - never loaded as a SWEBOK fact; routed per STEP 8 rules (e.g. generated_instructional_queue.jsonl).",
+    "NOT_PRESENT": "The extractor considered this and rejected it. Do not emit NOT_PRESENT items in output - this value exists for the extractor's own reasoning discipline, not for the response payload."
+  },
+  "item_shape": {
+    "name": "string",
+    "type": "one of node_types keys",
+    "support_status": "EXPLICIT | INFERRED_CANDIDATE",
+    "source_chunk_id": "string, from data/chunks_pilot.jsonl",
+    "page": "int, must be within the source chunk's page_start..page_end",
+    "source_text_span": {
+      "chunk_id": "string, from data/chunks_pilot.jsonl",
+      "section": "not recorded",
+      "page": "int, must be within the source chunk's page_start..page_end",
+      "sha256": "28e5724b0a28252ce8065f306bc583afddba7be68274d1ad0014a5db89ce7100"
+    },
+    "confidence": "float 0-1, extractor's own self-rated confidence"
+  },
+  "relation_shape": {
+    "type": "one of relation_types keys",
+    "from": "name of a from-node emitted in the same or an earlier response",
+    "to": "name of a to-node emitted in the same or an earlier response",
+    "support_status": "EXPLICIT | INFERRED_CANDIDATE",
+    "source_chunk_id": "string",
+    "page": "int",
+    "source_text_span": {
+      "chunk_id": "string",
+      "section": "not recorded",
+      "page": "int",
+      "sha256": "f2ccc7e70d79e7c9ee664e456395a4037f825320f9abd7301172826353375d06"
+    },
+    "confidence": "float 0-1"
+  },
+  "extraction_rules": [
+    "Do NOT force every node type from every chunk - only emit types actually supported by that chunk's text. Forcing coverage causes hallucination.",
+    "Every emitted node/relation needs source_text_span that is a literal, verbatim substring of the chunk - do not paraphrase or summarize the span.",
+    "Relations need their OWN evidence span distinct from (though possibly overlapping) their endpoints' spans.",
+    "Never redefine or contradict the Layer-A hierarchy (KA/Topic/Subtopic names, numbering, page spans) - Layer-A is authoritative and out of scope for this extractor.",
+    "AssessmentItem/LearningOutcome you generate yourself (not found verbatim) MUST be marked generated=true and support_status=INFERRED_CANDIDATE."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "passage_references": 2216,
+  "replacements": {
+    "embedded_fragments": 4117,
+    "passage_fields": 8169
+  },
+  "locator_methods": {
+    "normalized_search": 308,
+    "exact": 1649,
+    "requires_exact_local_mapping": 259
+  },
+  "scope": "Source-derived passage fields are four-field references. Embedded source fragments use PASSAGE hash tokens resolving to the same registry. No source text is included in the registry or locators. Exact private mappings can be supplied for rejected/defect strings that cannot be recovered from corpus chunks alone.",
+  "source_text_in_reference_registry": false,
+  "initial_build_copied_files": 368,
+  "copy_manifest_entries": 376
+}

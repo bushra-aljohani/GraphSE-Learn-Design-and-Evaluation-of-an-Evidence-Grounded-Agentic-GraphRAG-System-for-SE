@@ -1,0 +1,30 @@
+{
+  "release_copy_integration": {
+    "passed": 35,
+    "failed": 0,
+    "harness_error": 0
+  },
+  "assertions_passed": 282,
+  "assertions_executed": 282,
+  "additional_regressions": {
+    "tests": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  "release_copy_source_unchanged_during_test": true,
+  "guard_violations": [],
+  "python_files_compiled": 179,
+  "rebuild_tests": [
+    "exact-span restoration",
+    "explicit local mapping for defective span",
+    "embedded marker restoration",
+    "Python literal round trip",
+    "unresolved-hash refusal",
+    "wrong-hash refusal"
+  ],
+  "saved_cost_and_retrieval_arithmetic_reproduced_from_redacted_data": true,
+  "model_calls": 0,
+  "paid_cost_usd": 0,
+  "test_artifacts": "Local validation artifacts retained outside the publication payload; original execution used _build/validation_copy_2.",
+  "scope": "Synthetic SQLite fixtures and mock transport; not live graph/provider or production multi-worker verification."
+}

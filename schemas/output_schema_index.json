@@ -1,0 +1,14 @@
+[
+  {
+    "source": "agents/mcq_agent.py",
+    "symbol": "SPEC_SCHEMA_V2",
+    "release_line": 292,
+    "schema": "schemas/agents_mcq_agent_SPEC_SCHEMA_V2.json"
+  },
+  {
+    "source": "agents/mcq_agent.py",
+    "symbol": "SPEC_SCHEMA",
+    "release_line": 303,
+    "schema": "schemas/agents_mcq_agent_SPEC_SCHEMA.json"
+  }
+]

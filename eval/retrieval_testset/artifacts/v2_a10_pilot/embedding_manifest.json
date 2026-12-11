@@ -1,0 +1,10 @@
+{
+  "matrix_sha256": "03304afea879e076c4270f0909c368663600e3efbb3d2039e9b12b7be3d3783d",
+  "ids_sha256": "6d7ef463e9a90ae8064d770f2392b055a3b22046f67f29e3193057628a2a773f",
+  "model": "text-embedding-3-small",
+  "shape": [
+    516,
+    1536
+  ],
+  "historical_vector_model_provenance": "not stored"
+}

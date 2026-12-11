@@ -1,0 +1,235 @@
+{
+  "rows": [
+    {
+      "component": "Extraction - initial",
+      "calls": 141,
+      "input_tokens": 386591,
+      "output_tokens": 75712,
+      "cost_usd": 1.723597,
+      "cost_missing_calls": 0,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "models": "gpt-4o-2024-08-06",
+      "source": "data/cost_ledger.csv; step=extract"
+    },
+    {
+      "component": "Extraction - topic additions",
+      "calls": 19,
+      "input_tokens": 76345,
+      "output_tokens": 8878,
+      "cost_usd": 0.279645,
+      "cost_missing_calls": 0,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "models": "gpt-4o-2024-08-06",
+      "source": "data/cost_ledger.csv; step=extract_topic_relations"
+    },
+    {
+      "component": "Evidence Judge - initial plus recovery",
+      "calls": 1047,
+      "input_tokens": 180451,
+      "output_tokens": 31380,
+      "cost_usd": 0.083254,
+      "cost_missing_calls": 0,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "models": "deepseek-chat",
+      "source": "data/cost_ledger.csv; step=judge,recover_gate_rejections.judge"
+    },
+    {
+      "component": "Evidence Judge - topic additions",
+      "calls": 82,
+      "input_tokens": 15313,
+      "output_tokens": 2751,
+      "cost_usd": 0.007161,
+      "cost_missing_calls": 0,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "models": "deepseek-chat",
+      "source": "data/cost_ledger.csv; step=judge_topic_relations"
+    },
+    {
+      "component": "Tutor evaluation T1",
+      "calls": 126,
+      "input_tokens": 176014,
+      "output_tokens": 25684,
+      "cost_usd": 0.696878,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 2428.55,
+      "latency_recorded_calls": 126,
+      "models": "gpt-4o-2024-08-06",
+      "source": "eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl; event=attempt_logged"
+    },
+    {
+      "component": "Judge panel T2",
+      "calls": 288,
+      "input_tokens": 305005,
+      "output_tokens": 55053,
+      "cost_usd": 0.1251166,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1576.791,
+      "latency_recorded_calls": 288,
+      "models": "anthropic/claude-haiku-5.5; deepseek-flash; google/gemini-2.5-flash",
+      "source": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl; event=response_received"
+    },
+    {
+      "component": "T2 - claude",
+      "calls": 96,
+      "input_tokens": 134108,
+      "output_tokens": 29325,
+      "cost_usd": 0.0280733,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 2100.424,
+      "latency_recorded_calls": 96,
+      "models": "anthropic/claude-haiku-5.5",
+      "source": "T2 trace; per-family breakdown (included in T2 total)"
+    },
+    {
+      "component": "T2 - deepseek",
+      "calls": 96,
+      "input_tokens": 85068,
+      "output_tokens": 14266,
+      "cost_usd": 0.0426396,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1570.963,
+      "latency_recorded_calls": 96,
+      "models": "deepseek-flash",
+      "source": "T2 trace; per-family breakdown (included in T2 total)"
+    },
+    {
+      "component": "T2 - gemini",
+      "calls": 96,
+      "input_tokens": 85829,
+      "output_tokens": 11462,
+      "cost_usd": 0.0544037,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1135.078,
+      "latency_recorded_calls": 96,
+      "models": "google/gemini-2.5-flash",
+      "source": "T2 trace; per-family breakdown (included in T2 total)"
+    },
+    {
+      "component": "MCQ generation - ECD/item",
+      "calls": 37,
+      "input_tokens": 32299,
+      "output_tokens": 3583,
+      "cost_usd": 0.116579,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1359.5,
+      "latency_recorded_calls": 37,
+      "models": "gpt-4o-2024-08-06",
+      "source": "assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=item"
+    },
+    {
+      "component": "Item judge - ECD/judge",
+      "calls": 34,
+      "input_tokens": 68110,
+      "output_tokens": 9985,
+      "cost_usd": 0.029375,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1888.5,
+      "latency_recorded_calls": 34,
+      "models": "deepseek-flash",
+      "source": "assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=judge"
+    },
+    {
+      "component": "MCQ generation - ECD/spec",
+      "calls": 64,
+      "input_tokens": 63536,
+      "output_tokens": 9211,
+      "cost_usd": 0.25095,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1619.15,
+      "latency_recorded_calls": 64,
+      "models": "gpt-4o-2024-08-06",
+      "source": "assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=spec"
+    },
+    {
+      "component": "MCQ generation - direct/item",
+      "calls": 77,
+      "input_tokens": 18151,
+      "output_tokens": 7997,
+      "cost_usd": 0.125349,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1370.7,
+      "latency_recorded_calls": 77,
+      "models": "gpt-4o-2024-08-06",
+      "source": "assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=item"
+    }
+  ],
+  "mcq_concepts": {
+    "ECD": 77,
+    "direct": 77
+  },
+  "cost_basis": "Saved local token-rate estimates or frozen panel tariffs; not provider invoices. No new calls. Calls count provider attempts, including repairs. Extraction/Evidence Judge latency was not recorded; null is not zero. T1 latency is the saved attempt elapsed time; MCQ latency is provider elapsed time. T2 rows include smoke within 96x3, not an additional sample.",
+  "scope": "Component-specific frozen runs; not the complete development ledger. Nested T2 rows are breakdowns, not additive to the T2 total.",
+  "component_totals": [
+    {
+      "component": "Extraction",
+      "calls": 160,
+      "input_tokens": 462936,
+      "output_tokens": 84590,
+      "cost_usd": 2.003242,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "scope": "Extraction - initial; Extraction - topic additions"
+    },
+    {
+      "component": "Evidence Judge",
+      "calls": 1129,
+      "input_tokens": 195764,
+      "output_tokens": 34131,
+      "cost_usd": 0.090415,
+      "median_latency_ms": null,
+      "latency_recorded_calls": 0,
+      "scope": "Evidence Judge - initial plus recovery; Evidence Judge - topic additions"
+    },
+    {
+      "component": "Tutor evaluation T1",
+      "calls": 126,
+      "input_tokens": 176014,
+      "output_tokens": 25684,
+      "cost_usd": 0.696878,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 2428.55,
+      "latency_recorded_calls": 126,
+      "models": "gpt-4o-2024-08-06",
+      "source": "eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl; event=attempt_logged"
+    },
+    {
+      "component": "Judge panel T2",
+      "calls": 288,
+      "input_tokens": 305005,
+      "output_tokens": 55053,
+      "cost_usd": 0.1251166,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1576.791,
+      "latency_recorded_calls": 288,
+      "models": "anthropic/claude-haiku-5.5; deepseek-flash; google/gemini-2.5-flash",
+      "source": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl; event=response_received"
+    },
+    {
+      "component": "MCQ generation",
+      "calls": 178,
+      "input_tokens": 113986,
+      "output_tokens": 20791,
+      "cost_usd": 0.492878,
+      "median_latency_ms": 1450.3,
+      "latency_recorded_calls": 178,
+      "scope": "MCQ generation - ECD/item; MCQ generation - ECD/spec; MCQ generation - direct/item"
+    },
+    {
+      "component": "Item judge - ECD/judge",
+      "calls": 34,
+      "input_tokens": 68110,
+      "output_tokens": 9985,
+      "cost_usd": 0.029375,
+      "cost_missing_calls": 0,
+      "median_latency_ms": 1888.5,
+      "latency_recorded_calls": 34,
+      "models": "deepseek-flash",
+      "source": "assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=judge"
+    }
+  ],
+  "total_cost_excluding_nested_breakdowns_usd": 3.4379046
+}

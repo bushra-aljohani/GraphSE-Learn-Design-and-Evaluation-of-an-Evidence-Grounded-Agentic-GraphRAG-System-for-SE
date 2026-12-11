@@ -1,0 +1,115 @@
+{
+  "preregistered_on": "2026-10-18",
+  "outputs_opened_before": false,
+  "protocol": "mcq-eval-protocol-v2 section 5.1",
+  "partition_content_sha256": "23c61fa928362c4225801b7bbdbd0dbf094b77de657abb2caee0dd3311e8ef4e",
+  "eligible_concepts": 40,
+  "gate_abstention_concepts": 37,
+  "a2_subsample": {
+    "seed": "heldout-v1-a2-legacy-subsample",
+    "concepts": [
+      {
+        "concept_id": "CONCEPT::Concept::0090",
+        "name": "Domain-Specific Languages",
+        "ka_id": "KA03",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0382",
+        "name": "failure-count models",
+        "ka_id": "KA05",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Technique::0710",
+        "name": "Testing through the cloud",
+        "ka_id": "KA05",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Technique::0557",
+        "name": "Hybrid Application Development",
+        "ka_id": "KA04",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Technique::0683",
+        "name": "Evaluation of test process effectiveness",
+        "ka_id": "KA05",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Technique::0645",
+        "name": "All-DU-Paths Testing",
+        "ka_id": "KA05",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0045",
+        "name": "Software Requirements",
+        "ka_id": "KA03",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Technique::0574",
+        "name": "low-level language usage for tuning",
+        "ka_id": "KA04",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0142",
+        "name": "Measures and Metrics",
+        "ka_id": "KA03",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0391",
+        "name": "Egoless Programming",
+        "ka_id": "KA05",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0242",
+        "name": "Performance Analysis",
+        "ka_id": "KA04",
+        "stratum": "sparse"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0118",
+        "name": "Constraint-Based Design",
+        "ka_id": "KA03",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0074",
+        "name": "context-aware software",
+        "ka_id": "KA03",
+        "stratum": "rich"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0097",
+        "name": "input and output data structures",
+        "ka_id": "KA03",
+        "stratum": "expandable"
+      },
+      {
+        "concept_id": "CONCEPT::Concept::0070",
+        "name": "High assurance",
+        "ka_id": "KA03",
+        "stratum": "rich"
+      }
+    ]
+  },
+  "order_seed": "heldout-v1-review-order",
+  "scope": {
+    "a": "all items, both arms, 40 eligible concepts",
+    "b": "legacy items on the 15 A2 concepts, no replacement",
+    "c": "37-row abstention sheet"
+  },
+  "ablations": {
+    "A1": "ECD vs legacy paired on (a) concepts where both arms produced an item",
+    "A2": "legacy acceptance on (b), n=15",
+    "A3": "human acceptance of all ECD items in (a) vs those passing the judge v4 gate"
+  },
+  "sha256": "b29bf06334d8aae05d9fef6a97f1cbdd5f46b268d524fdd3079e698fd01f234c"
+}

@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "artifact": "Source frozen replay; see V1_1_CASE_COMPARISON.csv",
+    "counts": {
+      "passed": 32,
+      "failed": 3,
+      "harness_error": 0
+    },
+    "line_ending_note": "Baseline clone is Git-identical to frozen commit; 18 source files initially had checkout-only CRLF/LF differences from the saved manifest. All 44 files were byte-matched to the frozen manifest before patching.",
+    "blocked_runtime_probes": 6
+  },
+  "accepted_v1_1": {
+    "artifact": "eval/system_validation/integration_v1/artifacts/v1_1_accepted",
+    "counts": {
+      "passed": 35,
+      "failed": 0,
+      "harness_error": 0
+    },
+    "assertions_executed": 282,
+    "assertions_passed": 282,
+    "requirements_all_passed": 15,
+    "source_unchanged_during_run": true,
+    "guard_violations": [],
+    "contract_sha256": "a6b43d0e4697abd7b4a77545137b558a8a54a8ae13af4f44baf7519d4816485d",
+    "harness_sha256": "6f46031e99696b26beac7c849795a77a2d4edf500085a78470f2c419123cd53f",
+    "packages": {
+      "fastapi": "0.141.1",
+      "starlette": "1.6.0",
+      "httpx": "0.28.1",
+      "openai": "2.8.1",
+      "langgraph": "1.0.8"
+    }
+  },
+  "additional_regressions": {
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "guard_violations": [],
+    "external_model_calls": 0,
+    "run": "eval/system_validation/revision_v11/artifacts/accepted"
+  },
+  "external_model_calls": 0,
+  "paid_cost_usd": 0,
+  "frozen_commit": "9d44109",
+  "study_ownership_source_commit": "e57d206",
+  "frozen_accepted_artifact": "eval/system_validation/integration_v1/artifacts/frozen_v1",
+  "execution": "Prewarm platform.platform() and platform.win32_ver(), then runpy.run_path on the byte-identical original runner. No harness assertions, fixtures or guard rules changed."
+}

@@ -1,0 +1,14 @@
+_build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+*.db
+*.sqlite*
+*.npy
+*.xlsx
+*.bundle
+node_modules/
+restored/
+eval/system_validation/integration_v1/artifacts/run_*/
+eval/system_validation/revision_v11/artifacts/run_*/

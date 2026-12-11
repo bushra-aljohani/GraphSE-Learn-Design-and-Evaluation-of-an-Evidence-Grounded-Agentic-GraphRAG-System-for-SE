@@ -1,0 +1,8 @@
+{
+  "provider": "OpenAI",
+  "completed_calls": 54,
+  "known_usage_cost_usd": 1.548e-05,
+  "unknown_cost_calls": 0,
+  "reserved_usd": 0.00036872,
+  "cap_usd": 0.02
+}

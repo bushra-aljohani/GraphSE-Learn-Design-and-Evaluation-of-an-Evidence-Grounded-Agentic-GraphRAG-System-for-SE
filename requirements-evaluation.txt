@@ -1,0 +1,12 @@
+fastapi==0.141.1
+starlette==1.6.0
+httpx==0.28.1
+openai==2.8.1
+langgraph==1.0.8
+numpy==2.3.5
+pandas==2.2.3
+jsonschema==4.26.0
+pytest==9.1.1
+python-dotenv==1.2.1
+neo4j==6.1.0
+pydantic==2.12.4

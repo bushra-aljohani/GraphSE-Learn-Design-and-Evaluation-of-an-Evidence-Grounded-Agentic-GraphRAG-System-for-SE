@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+  "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b",
+  "query_set_sha256": "fea28082a54fdc43f6f9a588d71b3dabb63deed382f55ab4957503c2765f5760",
+  "freeze_sha256": "2889bab341c73791f96ceec5211da45d7fccf62dbbaf9279dbed7d618bc86c17",
+  "embedding_model": "text-embedding-3-small",
+  "embedding_dimensions": [
+    1536
+  ],
+  "domain_nodes": 516,
+  "embedded_nodes": 516,
+  "vector_index": {
+    "name": "concept_embedding",
+    "state": "ONLINE",
+    "labels": [
+      "Concept"
+    ],
+    "properties": [
+      "embedding"
+    ]
+  },
+  "live_edge_counts": {
+    "CO_LOCATED": 1194,
+    "IMPROVES": 5,
+    "RELATED_TO": 80,
+    "SEQUENCE_PRECEDES": 1539
+  },
+  "retrieval_embedding_index": "in-memory matrix loaded from these Neo4j node embeddings",
+  "limitation": "No embedding model ID is stored per Neo4j vector; matching dimension and configured query model do not prove which model originally created each stored vector.",
+  "paid_calls": 0
+}

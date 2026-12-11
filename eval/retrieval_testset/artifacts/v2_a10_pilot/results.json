@@ -1,0 +1,1444 @@
+{
+  "rows": [
+    {
+      "system": "hybrid",
+      "group": "ALL",
+      "metric": "mrr",
+      "mean": 0.3177287581699346,
+      "ci95": [
+        0.18508986928104576,
+        0.46527777777777773
+      ],
+      "n": 24
+    },
+    {
+      "system": "hybrid",
+      "group": "ALL",
+      "metric": "recall@5",
+      "mean": 0.5,
+      "ci95": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "n": 24
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA03",
+      "metric": "mrr",
+      "mean": 0.5133333333333333,
+      "ci95": [
+        0.12666666666666665,
+        0.9
+      ],
+      "n": 5
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA03",
+      "metric": "recall@5",
+      "mean": 0.6,
+      "ci95": [
+        0.2,
+        1.0
+      ],
+      "n": 5
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA04",
+      "metric": "mrr",
+      "mean": 0.28860294117647056,
+      "ci95": [
+        0.07720588235294118,
+        0.5386029411764706
+      ],
+      "n": 8
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA04",
+      "metric": "recall@5",
+      "mean": 0.5,
+      "ci95": [
+        0.125,
+        0.875
+      ],
+      "n": 8
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA05",
+      "metric": "mrr",
+      "mean": 0.25,
+      "ci95": [
+        0.08333333333333333,
+        0.4469696969696969
+      ],
+      "n": 11
+    },
+    {
+      "system": "hybrid",
+      "group": "ka:KA05",
+      "metric": "recall@5",
+      "mean": 0.45454545454545453,
+      "ci95": [
+        0.18181818181818182,
+        0.7272727272727273
+      ],
+      "n": 11
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T1",
+      "metric": "mrr",
+      "mean": 0.53125,
+      "ci95": [
+        0.25,
+        0.8125
+      ],
+      "n": 8
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T1",
+      "metric": "recall@5",
+      "mean": 0.75,
+      "ci95": [
+        0.375,
+        1.0
+      ],
+      "n": 8
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T2",
+      "metric": "mrr",
+      "mean": 0.14833333333333332,
+      "ci95": [
+        0.03333333333333333,
+        0.2833333333333333
+      ],
+      "n": 10
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T2",
+      "metric": "recall@5",
+      "mean": 0.3,
+      "ci95": [
+        0.0,
+        0.6
+      ],
+      "n": 10
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T4",
+      "metric": "mrr",
+      "mean": 0.315359477124183,
+      "ci95": [
+        0.06535947712418301,
+        0.6209150326797385
+      ],
+      "n": 6
+    },
+    {
+      "system": "hybrid",
+      "group": "type:T4",
+      "metric": "recall@5",
+      "mean": 0.5,
+      "ci95": [
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "n": 6
+    },
+    {
+      "system": "hybrid",
+      "group": "overlap_half:high",
+      "metric": "mrr",
+      "mean": 0.18333333333333335,
+      "ci95": [
+        0.058333333333333334,
+        0.35000000000000003
+      ],
+      "n": 14
+    },
+    {
+      "system": "hybrid",
+      "group": "overlap_half:high",
+      "metric": "recall@5",
+      "mean": 0.35714285714285715,
+      "ci95": [
+        0.14285714285714285,
+        0.6428571428571429
+      ],
+      "n": 14
+    },
+    {
+      "system": "hybrid",
+      "group": "overlap_half:low",
+      "metric": "mrr",
+      "mean": 0.5058823529411764,
+      "ci95": [
+        0.26176470588235295,
+        0.75
+      ],
+      "n": 10
+    },
+    {
+      "system": "hybrid",
+      "group": "overlap_half:low",
+      "metric": "recall@5",
+      "mean": 0.7,
+      "ci95": [
+        0.4,
+        1.0
+      ],
+      "n": 10
+    },
+    {
+      "system": "embedding",
+      "group": "ALL",
+      "metric": "mrr",
+      "mean": 0.35024621212121215,
+      "ci95": [
+        0.22586184764309764,
+        0.4885883312289561
+      ],
+      "n": 24
+    },
+    {
+      "system": "embedding",
+      "group": "ALL",
+      "metric": "recall@5",
+      "mean": 0.5416666666666666,
+      "ci95": [
+        0.3333333333333333,
+        0.75
+      ],
+      "n": 24
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA03",
+      "metric": "mrr",
+      "mean": 0.54,
+      "ci95": [
+        0.18,
+        0.9
+      ],
+      "n": 5
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA03",
+      "metric": "recall@5",
+      "mean": 0.6,
+      "ci95": [
+        0.2,
+        1.0
+      ],
+      "n": 5
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA04",
+      "metric": "mrr",
+      "mean": 0.30719696969696975,
+      "ci95": [
+        0.11022727272727273,
+        0.5458333333333334
+      ],
+      "n": 8
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA04",
+      "metric": "recall@5",
+      "mean": 0.5,
+      "ci95": [
+        0.125,
+        0.875
+      ],
+      "n": 8
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA05",
+      "metric": "mrr",
+      "mean": 0.29530303030303034,
+      "ci95": [
+        0.1475719696969697,
+        0.47474747474747475
+      ],
+      "n": 11
+    },
+    {
+      "system": "embedding",
+      "group": "ka:KA05",
+      "metric": "recall@5",
+      "mean": 0.5454545454545454,
+      "ci95": [
+        0.2727272727272727,
+        0.8181818181818182
+      ],
+      "n": 11
+    },
+    {
+      "system": "embedding",
+      "group": "type:T1",
+      "metric": "mrr",
+      "mean": 0.5676136363636364,
+      "ci95": [
+        0.32045454545454544,
+        0.8238636363636364
+      ],
+      "n": 8
+    },
+    {
+      "system": "embedding",
+      "group": "type:T1",
+      "metric": "recall@5",
+      "mean": 0.875,
+      "ci95": [
+        0.625,
+        1.0
+      ],
+      "n": 8
+    },
+    {
+      "system": "embedding",
+      "group": "type:T2",
+      "metric": "mrr",
+      "mean": 0.174,
+      "ci95": [
+        0.06777777777777778,
+        0.29844444444444446
+      ],
+      "n": 10
+    },
+    {
+      "system": "embedding",
+      "group": "type:T2",
+      "metric": "recall@5",
+      "mean": 0.3,
+      "ci95": [
+        0.0,
+        0.6
+      ],
+      "n": 10
+    },
+    {
+      "system": "embedding",
+      "group": "type:T4",
+      "metric": "mrr",
+      "mean": 0.3541666666666667,
+      "ci95": [
+        0.125,
+        0.6388888888888888
+      ],
+      "n": 6
+    },
+    {
+      "system": "embedding",
+      "group": "type:T4",
+      "metric": "recall@5",
+      "mean": 0.5,
+      "ci95": [
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "n": 6
+    },
+    {
+      "system": "embedding",
+      "group": "overlap_half:high",
+      "metric": "mrr",
+      "mean": 0.20954906204906207,
+      "ci95": [
+        0.09016378066378068,
+        0.3657175324675324
+      ],
+      "n": 14
+    },
+    {
+      "system": "embedding",
+      "group": "overlap_half:high",
+      "metric": "recall@5",
+      "mean": 0.35714285714285715,
+      "ci95": [
+        0.14285714285714285,
+        0.6428571428571429
+      ],
+      "n": 14
+    },
+    {
+      "system": "embedding",
+      "group": "overlap_half:low",
+      "metric": "mrr",
+      "mean": 0.5472222222222222,
+      "ci95": [
+        0.34444444444444444,
+        0.75
+      ],
+      "n": 10
+    },
+    {
+      "system": "embedding",
+      "group": "overlap_half:low",
+      "metric": "recall@5",
+      "mean": 0.8,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 10
+    },
+    {
+      "system": "bm25",
+      "group": "ALL",
+      "metric": "mrr",
+      "mean": 0.5827452156791335,
+      "ci95": [
+        0.3961329332159474,
+        0.7685771801383513
+      ],
+      "n": 24
+    },
+    {
+      "system": "bm25",
+      "group": "ALL",
+      "metric": "recall@5",
+      "mean": 0.5833333333333334,
+      "ci95": [
+        0.375,
+        0.7916666666666666
+      ],
+      "n": 24
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA03",
+      "metric": "mrr",
+      "mean": 0.4725490196078431,
+      "ci95": [
+        0.11176470588235295,
+        0.8333333333333334
+      ],
+      "n": 5
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA03",
+      "metric": "recall@5",
+      "mean": 0.4,
+      "ci95": [
+        0.0,
+        0.8
+      ],
+      "n": 5
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA04",
+      "metric": "mrr",
+      "mean": 0.6535716971200842,
+      "ci95": [
+        0.30998195353034064,
+        0.9
+      ],
+      "n": 8
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA04",
+      "metric": "recall@5",
+      "mean": 0.75,
+      "ci95": [
+        0.375,
+        1.0
+      ],
+      "n": 8
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA05",
+      "metric": "mrr",
+      "mean": 0.5813242273908469,
+      "ci95": [
+        0.31883899233296825,
+        0.838680926916221
+      ],
+      "n": 11
+    },
+    {
+      "system": "bm25",
+      "group": "ka:KA05",
+      "metric": "recall@5",
+      "mean": 0.5454545454545454,
+      "ci95": [
+        0.2727272727272727,
+        0.8181818181818182
+      ],
+      "n": 11
+    },
+    {
+      "system": "bm25",
+      "group": "type:T1",
+      "metric": "mrr",
+      "mean": 0.33106100874084576,
+      "ci95": [
+        0.0914776754075124,
+        0.642853731100873
+      ],
+      "n": 8
+    },
+    {
+      "system": "bm25",
+      "group": "type:T1",
+      "metric": "recall@5",
+      "mean": 0.375,
+      "ci95": [
+        0.125,
+        0.75
+      ],
+      "n": 8
+    },
+    {
+      "system": "bm25",
+      "group": "type:T2",
+      "metric": "mrr",
+      "mean": 0.7145089414064746,
+      "ci95": [
+        0.4241159220286354,
+        1.0
+      ],
+      "n": 10
+    },
+    {
+      "system": "bm25",
+      "group": "type:T2",
+      "metric": "recall@5",
+      "mean": 0.7,
+      "ci95": [
+        0.4,
+        1.0
+      ],
+      "n": 10
+    },
+    {
+      "system": "bm25",
+      "group": "type:T4",
+      "metric": "mrr",
+      "mean": 0.6987179487179488,
+      "ci95": [
+        0.3739316239316239,
+        1.0
+      ],
+      "n": 6
+    },
+    {
+      "system": "bm25",
+      "group": "type:T4",
+      "metric": "recall@5",
+      "mean": 0.6666666666666666,
+      "ci95": [
+        0.3333333333333333,
+        1.0
+      ],
+      "n": 6
+    },
+    {
+      "system": "bm25",
+      "group": "overlap_half:high",
+      "metric": "mrr",
+      "mean": 0.7448499881880463,
+      "ci95": [
+        0.5213526374405183,
+        0.9404761904761906
+      ],
+      "n": 14
+    },
+    {
+      "system": "bm25",
+      "group": "overlap_half:high",
+      "metric": "recall@5",
+      "mean": 0.7857142857142857,
+      "ci95": [
+        0.5714285714285714,
+        1.0
+      ],
+      "n": 14
+    },
+    {
+      "system": "bm25",
+      "group": "overlap_half:low",
+      "metric": "mrr",
+      "mean": 0.35579853416665563,
+      "ci95": [
+        0.1001131221719457,
+        0.6358974358974359
+      ],
+      "n": 10
+    },
+    {
+      "system": "bm25",
+      "group": "overlap_half:low",
+      "metric": "recall@5",
+      "mean": 0.3,
+      "ci95": [
+        0.0,
+        0.6
+      ],
+      "n": 10
+    },
+    {
+      "system": "rrf",
+      "group": "ALL",
+      "metric": "mrr",
+      "mean": 0.5964015151515151,
+      "ci95": [
+        0.4504277146464646,
+        0.7389062499999998
+      ],
+      "n": 24
+    },
+    {
+      "system": "rrf",
+      "group": "ALL",
+      "metric": "recall@5",
+      "mean": 0.875,
+      "ci95": [
+        0.7083333333333334,
+        1.0
+      ],
+      "n": 24
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA03",
+      "metric": "mrr",
+      "mean": 0.6,
+      "ci95": [
+        0.3,
+        0.9
+      ],
+      "n": 5
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA03",
+      "metric": "recall@5",
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 5
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA04",
+      "metric": "mrr",
+      "mean": 0.5562499999999999,
+      "ci95": [
+        0.3104166666666667,
+        0.8166666666666667
+      ],
+      "n": 8
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA04",
+      "metric": "recall@5",
+      "mean": 0.875,
+      "ci95": [
+        0.625,
+        1.0
+      ],
+      "n": 8
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA05",
+      "metric": "mrr",
+      "mean": 0.6239669421487603,
+      "ci95": [
+        0.40220385674931125,
+        0.8333333333333333
+      ],
+      "n": 11
+    },
+    {
+      "system": "rrf",
+      "group": "ka:KA05",
+      "metric": "recall@5",
+      "mean": 0.8181818181818182,
+      "ci95": [
+        0.5454545454545454,
+        1.0
+      ],
+      "n": 11
+    },
+    {
+      "system": "rrf",
+      "group": "type:T1",
+      "metric": "mrr",
+      "mean": 0.6979166666666666,
+      "ci95": [
+        0.48932291666666683,
+        0.9166666666666666
+      ],
+      "n": 8
+    },
+    {
+      "system": "rrf",
+      "group": "type:T1",
+      "metric": "recall@5",
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 8
+    },
+    {
+      "system": "rrf",
+      "group": "type:T2",
+      "metric": "mrr",
+      "mean": 0.4813636363636363,
+      "ci95": [
+        0.27044318181818183,
+        0.7083333333333333
+      ],
+      "n": 10
+    },
+    {
+      "system": "rrf",
+      "group": "type:T2",
+      "metric": "recall@5",
+      "mean": 0.8,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 10
+    },
+    {
+      "system": "rrf",
+      "group": "type:T4",
+      "metric": "mrr",
+      "mean": 0.6527777777777778,
+      "ci95": [
+        0.34722222222222227,
+        0.9166666666666666
+      ],
+      "n": 6
+    },
+    {
+      "system": "rrf",
+      "group": "type:T4",
+      "metric": "recall@5",
+      "mean": 0.8333333333333334,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 6
+    },
+    {
+      "system": "rrf",
+      "group": "overlap_half:high",
+      "metric": "mrr",
+      "mean": 0.5795454545454545,
+      "ci95": [
+        0.40909090909090906,
+        0.755952380952381
+      ],
+      "n": 14
+    },
+    {
+      "system": "rrf",
+      "group": "overlap_half:high",
+      "metric": "recall@5",
+      "mean": 0.9285714285714286,
+      "ci95": [
+        0.7857142857142857,
+        1.0
+      ],
+      "n": 14
+    },
+    {
+      "system": "rrf",
+      "group": "overlap_half:low",
+      "metric": "mrr",
+      "mean": 0.62,
+      "ci95": [
+        0.3683333333333333,
+        0.85
+      ],
+      "n": 10
+    },
+    {
+      "system": "rrf",
+      "group": "overlap_half:low",
+      "metric": "recall@5",
+      "mean": 0.8,
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "n": 10
+    }
+  ],
+  "per_query": {
+    "hybrid": {
+      "mrr": {
+        "V2-KA03-T1-003": 0.5,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 0.0,
+        "V2-KA03-T2-015": 0.06666666666666667,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 0.25,
+        "V2-KA04-T1-019": 0.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 0.0,
+        "V2-KA04-T2-007": 0.5,
+        "V2-KA04-T2-024": 0.5,
+        "V2-KA04-T4-004": 0.0,
+        "V2-KA04-T4-013": 0.058823529411764705,
+        "V2-KA05-T1-017": 0.5,
+        "V2-KA05-T1-019": 0.0,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 0.0,
+        "V2-KA05-T2-010": 0.08333333333333333,
+        "V2-KA05-T2-015": 0.0,
+        "V2-KA05-T2-026": 0.3333333333333333,
+        "V2-KA05-T2-031": 0.0,
+        "V2-KA05-T4-022": 0.0,
+        "V2-KA05-T4-025": 0.3333333333333333,
+        "V2-KA05-T4-042": 0.5
+      },
+      "recall@5": {
+        "V2-KA03-T1-003": 1.0,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 0.0,
+        "V2-KA03-T2-015": 0.0,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 1.0,
+        "V2-KA04-T1-019": 0.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 0.0,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 1.0,
+        "V2-KA04-T4-004": 0.0,
+        "V2-KA04-T4-013": 0.0,
+        "V2-KA05-T1-017": 1.0,
+        "V2-KA05-T1-019": 0.0,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 0.0,
+        "V2-KA05-T2-010": 0.0,
+        "V2-KA05-T2-015": 0.0,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 0.0,
+        "V2-KA05-T4-022": 0.0,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      }
+    },
+    "embedding": {
+      "mrr": {
+        "V2-KA03-T1-003": 0.5,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 0.16666666666666666,
+        "V2-KA03-T2-015": 0.03333333333333333,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 0.2,
+        "V2-KA04-T1-019": 0.09090909090909091,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 0.0,
+        "V2-KA04-T2-007": 0.5,
+        "V2-KA04-T2-024": 0.5,
+        "V2-KA04-T4-004": 0.0,
+        "V2-KA04-T4-013": 0.16666666666666666,
+        "V2-KA05-T1-017": 0.5,
+        "V2-KA05-T1-019": 0.25,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 0.0,
+        "V2-KA05-T2-010": 0.04,
+        "V2-KA05-T2-015": 0.05555555555555555,
+        "V2-KA05-T2-026": 0.3333333333333333,
+        "V2-KA05-T2-031": 0.1111111111111111,
+        "V2-KA05-T4-022": 0.125,
+        "V2-KA05-T4-025": 0.3333333333333333,
+        "V2-KA05-T4-042": 0.5
+      },
+      "recall@5": {
+        "V2-KA03-T1-003": 1.0,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 0.0,
+        "V2-KA03-T2-015": 0.0,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 1.0,
+        "V2-KA04-T1-019": 0.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 0.0,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 1.0,
+        "V2-KA04-T4-004": 0.0,
+        "V2-KA04-T4-013": 0.0,
+        "V2-KA05-T1-017": 1.0,
+        "V2-KA05-T1-019": 1.0,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 0.0,
+        "V2-KA05-T2-010": 0.0,
+        "V2-KA05-T2-015": 0.0,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 0.0,
+        "V2-KA05-T4-022": 0.0,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      }
+    },
+    "bm25": {
+      "mrr": {
+        "V2-KA03-T1-003": 0.029411764705882353,
+        "V2-KA03-T1-006": 0.16666666666666666,
+        "V2-KA03-T2-004": 1.0,
+        "V2-KA03-T2-015": 1.0,
+        "V2-KA03-T4-011": 0.16666666666666666,
+        "V2-KA04-T1-008": 1.0,
+        "V2-KA04-T1-019": 0.2,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 1.0,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 0.002932551319648094,
+        "V2-KA04-T4-004": 1.0,
+        "V2-KA04-T4-013": 0.02564102564102564,
+        "V2-KA05-T1-017": 0.0024096385542168677,
+        "V2-KA05-T1-019": 0.08333333333333333,
+        "V2-KA05-T1-038": 0.16666666666666666,
+        "V2-KA05-T2-004": 1.0,
+        "V2-KA05-T2-010": 0.058823529411764705,
+        "V2-KA05-T2-015": 0.08333333333333333,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 1.0,
+        "V2-KA05-T4-022": 1.0,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      },
+      "recall@5": {
+        "V2-KA03-T1-003": 0.0,
+        "V2-KA03-T1-006": 0.0,
+        "V2-KA03-T2-004": 1.0,
+        "V2-KA03-T2-015": 1.0,
+        "V2-KA03-T4-011": 0.0,
+        "V2-KA04-T1-008": 1.0,
+        "V2-KA04-T1-019": 1.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 1.0,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 0.0,
+        "V2-KA04-T4-004": 1.0,
+        "V2-KA04-T4-013": 0.0,
+        "V2-KA05-T1-017": 0.0,
+        "V2-KA05-T1-019": 0.0,
+        "V2-KA05-T1-038": 0.0,
+        "V2-KA05-T2-004": 1.0,
+        "V2-KA05-T2-010": 0.0,
+        "V2-KA05-T2-015": 0.0,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 1.0,
+        "V2-KA05-T4-022": 1.0,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      }
+    },
+    "rrf": {
+      "mrr": {
+        "V2-KA03-T1-003": 0.25,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 0.5,
+        "V2-KA03-T2-015": 0.25,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 0.5,
+        "V2-KA04-T1-019": 1.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 0.3333333333333333,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 0.2,
+        "V2-KA04-T4-004": 0.3333333333333333,
+        "V2-KA04-T4-013": 0.08333333333333333,
+        "V2-KA05-T1-017": 0.3333333333333333,
+        "V2-KA05-T1-019": 0.5,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 0.3333333333333333,
+        "V2-KA05-T2-010": 0.030303030303030304,
+        "V2-KA05-T2-015": 0.16666666666666666,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 1.0,
+        "V2-KA05-T4-022": 0.5,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      },
+      "recall@5": {
+        "V2-KA03-T1-003": 1.0,
+        "V2-KA03-T1-006": 1.0,
+        "V2-KA03-T2-004": 1.0,
+        "V2-KA03-T2-015": 1.0,
+        "V2-KA03-T4-011": 1.0,
+        "V2-KA04-T1-008": 1.0,
+        "V2-KA04-T1-019": 1.0,
+        "V2-KA04-T1-023": 1.0,
+        "V2-KA04-T2-001": 1.0,
+        "V2-KA04-T2-007": 1.0,
+        "V2-KA04-T2-024": 1.0,
+        "V2-KA04-T4-004": 1.0,
+        "V2-KA04-T4-013": 0.0,
+        "V2-KA05-T1-017": 1.0,
+        "V2-KA05-T1-019": 1.0,
+        "V2-KA05-T1-038": 1.0,
+        "V2-KA05-T2-004": 1.0,
+        "V2-KA05-T2-010": 0.0,
+        "V2-KA05-T2-015": 0.0,
+        "V2-KA05-T2-026": 1.0,
+        "V2-KA05-T2-031": 1.0,
+        "V2-KA05-T4-022": 1.0,
+        "V2-KA05-T4-025": 1.0,
+        "V2-KA05-T4-042": 1.0
+      }
+    }
+  },
+  "paired_rrf_minus_hybrid": {
+    "mrr": {
+      "mean": 0.2786727569815805,
+      "ci95": [
+        0.14124201574569223,
+        0.41736111111111107
+      ],
+      "n": 24
+    },
+    "recall@5": {
+      "mean": 0.375,
+      "ci95": [
+        0.20833333333333334,
+        0.5833333333333334
+      ],
+      "n": 24
+    }
+  },
+  "recall_discordance": {
+    "rrf_wins": 9,
+    "hybrid_wins": 0,
+    "exact_mcnemar_p": 0.00390625
+  },
+  "out_of_scope": {
+    "hybrid": {
+      "n": 3,
+      "correct": 0
+    },
+    "embedding": {
+      "n": 3,
+      "correct": 0
+    },
+    "bm25": {
+      "n": 3,
+      "reason": "not applicable: no native abstention"
+    },
+    "rrf": {
+      "n": 3,
+      "reason": "not applicable: no native abstention"
+    }
+  },
+  "diagnostics": [
+    {
+      "query_id": "V2-KA03-T1-003",
+      "query": "What does the concept of designing for simultaneous execution involve in software development?",
+      "gold_names": [
+        "Design for Concurrency"
+      ],
+      "gold_ranks": {
+        "hybrid": 2,
+        "embedding": 2,
+        "bm25": 34,
+        "rrf": 4
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA03-T1-006",
+      "query": "What does the concept of maintaining and storing data within a system entail?",
+      "gold_names": [
+        "Data Persistence"
+      ],
+      "gold_ranks": {
+        "hybrid": 1,
+        "embedding": 1,
+        "bm25": 6,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA03-T2-004",
+      "query": "What is the role of breaking down large software into smaller components?",
+      "gold_names": [
+        "Modularization"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 6,
+        "bm25": 1,
+        "rrf": 2
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA03-T2-015",
+      "query": "What is the purpose of ensuring that a design can be checked against its requirements and constraints?",
+      "gold_names": [
+        "Verifiability"
+      ],
+      "gold_ranks": {
+        "hybrid": 15,
+        "embedding": 30,
+        "bm25": 1,
+        "rrf": 4
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "rank below 5"
+    },
+    {
+      "query_id": "V2-KA03-T4-011",
+      "query": "How do visual representations of categories and instances show their connections?",
+      "gold_names": [
+        "Class and object diagrams"
+      ],
+      "gold_ranks": {
+        "hybrid": 1,
+        "embedding": 1,
+        "bm25": 6,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA04-T1-008",
+      "query": "What is the purpose of testing individual components in isolation?",
+      "gold_names": [
+        "Unit Testing"
+      ],
+      "gold_ranks": {
+        "hybrid": 4,
+        "embedding": 5,
+        "bm25": 1,
+        "rrf": 2
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA04-T1-019",
+      "query": "What is the definition of a release process that automates testing and deployment activities?",
+      "gold_names": [
+        "deployment pipeline"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 11,
+        "bm25": 5,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA04-T1-023",
+      "query": "What does the process of adjusting settings during program execution entail?",
+      "gold_names": [
+        "Runtime Configuration"
+      ],
+      "gold_ranks": {
+        "hybrid": 1,
+        "embedding": 1,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA04-T2-001",
+      "query": "How does a protected variable help manage access to shared resources in concurrent programming?",
+      "gold_names": [
+        "semaphore"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": null,
+        "bm25": 1,
+        "rrf": 3
+      },
+      "embedding_candidate_present": false,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA04-T2-007",
+      "query": "What is an advantage of programming that prioritizes testing before development?",
+      "gold_names": [
+        "Test-First Programming"
+      ],
+      "gold_ranks": {
+        "hybrid": 2,
+        "embedding": 2,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA04-T2-024",
+      "query": "What is one purpose of creating runnable representations in software development?",
+      "gold_names": [
+        "Executable Models"
+      ],
+      "gold_ranks": {
+        "hybrid": 2,
+        "embedding": 2,
+        "bm25": 341,
+        "rrf": 5
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA04-T4-004",
+      "query": "What does the process of preparing software to support various regions involve?",
+      "gold_names": [
+        "Internationalization"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": null,
+        "bm25": 1,
+        "rrf": 3
+      },
+      "embedding_candidate_present": false,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA04-T4-013",
+      "query": "What are some common strategies used in combining and testing software components?",
+      "gold_names": [
+        "Integration Testing"
+      ],
+      "gold_ranks": {
+        "hybrid": 17,
+        "embedding": 6,
+        "bm25": 39,
+        "rrf": 12
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "rank below 5"
+    },
+    {
+      "query_id": "V2-KA05-T1-017",
+      "query": "What is the process of dividing the input domain into subsets based on a specific criterion?",
+      "gold_names": [
+        "Equivalence Partitioning"
+      ],
+      "gold_ranks": {
+        "hybrid": 2,
+        "embedding": 2,
+        "bm25": 415,
+        "rrf": 3
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA05-T1-019",
+      "query": "What is the definition of rapid examination in software testing?",
+      "gold_names": [
+        "Quick testing"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 4,
+        "bm25": 12,
+        "rrf": 2
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA05-T1-038",
+      "query": "How is the ability to handle growth related to the complexity of systems like distributed networks and mobile clouds?",
+      "gold_names": [
+        "Scalability"
+      ],
+      "gold_ranks": {
+        "hybrid": 1,
+        "embedding": 1,
+        "bm25": 6,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA05-T2-004",
+      "query": "What is the goal of evaluating a system's internal storage limits and data exchange capabilities?",
+      "gold_names": [
+        "Volume Testing"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": null,
+        "bm25": 1,
+        "rrf": 3
+      },
+      "embedding_candidate_present": false,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA05-T2-010",
+      "query": "What are some goals of testing for flexibility in systems?",
+      "gold_names": [
+        "Elasticity Testing"
+      ],
+      "gold_ranks": {
+        "hybrid": 12,
+        "embedding": 25,
+        "bm25": 17,
+        "rrf": 33
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "rank below 5"
+    },
+    {
+      "query_id": "V2-KA05-T2-015",
+      "query": "What is the process of deliberately introducing errors into a system under test before conducting tests?",
+      "gold_names": [
+        "Fault Injection"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 18,
+        "bm25": 12,
+        "rrf": 6
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA05-T2-026",
+      "query": "What is a characteristic of informal testing methods that rely on the engineer's expertise?",
+      "gold_names": [
+        "Ad Hoc testing"
+      ],
+      "gold_ranks": {
+        "hybrid": 3,
+        "embedding": 3,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA05-T2-031",
+      "query": "What is a use of a statistical evaluation of software reliability?",
+      "gold_names": [
+        "Statistical Estimate"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 9,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA05-T4-022",
+      "query": "What is the purpose of testing a program with inputs outside its expected range?",
+      "gold_names": [
+        "robustness testing"
+      ],
+      "gold_ranks": {
+        "hybrid": null,
+        "embedding": 8,
+        "bm25": 1,
+        "rrf": 2
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": false,
+      "failure_interpretation": "candidate absent"
+    },
+    {
+      "query_id": "V2-KA05-T4-025",
+      "query": "What is the purpose of selective retesting in software to ensure modifications haven't caused unintended effects?",
+      "gold_names": [
+        "Regression Testing"
+      ],
+      "gold_ranks": {
+        "hybrid": 3,
+        "embedding": 3,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    },
+    {
+      "query_id": "V2-KA05-T4-042",
+      "query": "How can identifying paths that cannot be executed help in minimizing security risks?",
+      "gold_names": [
+        "Infeasible Paths"
+      ],
+      "gold_ranks": {
+        "hybrid": 2,
+        "embedding": 2,
+        "bm25": 1,
+        "rrf": 1
+      },
+      "embedding_candidate_present": true,
+      "hybrid_candidate_present": true,
+      "failure_interpretation": "top5 hit"
+    }
+  ],
+  "bootstrap_seed": 20261024,
+  "bootstrap_repetitions": 10000,
+  "scope": "human-approved selected pilot, not large confirmatory evaluation"
+}

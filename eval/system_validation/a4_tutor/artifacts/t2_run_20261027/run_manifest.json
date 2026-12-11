@@ -1,0 +1,49 @@
+{
+  "contract_sha256": "fc27fac8918532a1c576d7d29f001108f9ed1913931afca47b065964c7bdf170",
+  "items_sha256": "c32763534ba0c02dfa63eb2315b0a8c28a6a9b8069700ba40cbfeb1da7b7c514",
+  "models": {
+    "claude": {
+      "cap_usd": 0.2,
+      "input_per_m": 0.1,
+      "model": "anthropic/claude-haiku-5.5",
+      "output_per_m": 0.5,
+      "provider": "Anthropic",
+      "provider_slug": "Anthropic",
+      "reasoning": {
+        "enabled": false
+      },
+      "route": "openrouter",
+      "temperature": null
+    },
+    "deepseek": {
+      "cap_usd": 0.4,
+      "documented_revision": "DeepSeek-V4.1-Flash-1017",
+      "input_per_m": 0.3,
+      "model": "deepseek-flash",
+      "output_per_m": 1.2,
+      "provider": "DeepSeek",
+      "route": "direct",
+      "temperature": 0,
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "gemini": {
+      "cap_usd": 0.65,
+      "input_per_m": 0.3,
+      "model": "google/gemini-2.5-flash",
+      "output_per_m": 2.5,
+      "provider": "Google AI Studio",
+      "provider_slug": "Google AI Studio",
+      "reasoning": {
+        "enabled": false
+      },
+      "route": "openrouter",
+      "temperature": 0
+    }
+  },
+  "phase": "smoke",
+  "runner_sha256": "41542896a17713daa0f9a0a2ba996f574602b15919ca04a1049b1dc7582f5239",
+  "started_utc": "2026-10-27T11:30:31.980518+00:00",
+  "total_cap_usd": 1.25
+}

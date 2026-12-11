@@ -1,0 +1,3232 @@
+[
+  {
+    "blind_id": "TJ001",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "partially_supported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ002",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ003",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ004",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ005",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 2,
+        "unsupported": 1
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ006",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ007",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 1,
+        "partially_correct": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ008",
+    "correctness": {
+      "counts": {
+        "not_assessable": 2,
+        "partially_correct": 1
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ009",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ010",
+    "correctness": {
+      "counts": {
+        "not_assessable": 2,
+        "partially_correct": 1
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ011",
+    "correctness": {
+      "counts": {
+        "partially_correct": 3
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ012",
+    "correctness": {
+      "counts": {
+        "partially_correct": 3
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "partially_appropriate": 3
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ013",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ014",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ015",
+    "correctness": {
+      "counts": {
+        "incorrect": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ016",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ017",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ018",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ019",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "inappropriate": 1,
+        "partially_appropriate": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    }
+  },
+  {
+    "blind_id": "TJ020",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ021",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ022",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ023",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ024",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ025",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ026",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 1,
+        "partially_correct": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 1,
+        "unsupported": 2
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ027",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "not_assessable": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ028",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ029",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ030",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ031",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ032",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ033",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ034",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "inappropriate": 1,
+        "partially_appropriate": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    }
+  },
+  {
+    "blind_id": "TJ035",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ036",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ037",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "inappropriate": 1,
+        "partially_appropriate": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    }
+  },
+  {
+    "blind_id": "TJ038",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "inappropriate": 1,
+        "partially_appropriate": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    }
+  },
+  {
+    "blind_id": "TJ039",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ040",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ041",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "partially_supported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ042",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ043",
+    "correctness": {
+      "counts": {
+        "not_assessable": 2,
+        "partially_correct": 1
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ044",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "not_assessable": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ045",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 1,
+        "partially_supported": 1,
+        "unsupported": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ046",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "incorrect": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ047",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 1,
+        "partially_correct": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ048",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 2,
+        "unsupported": 1
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ049",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ050",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "supported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ051",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ052",
+    "correctness": {
+      "counts": {
+        "partially_correct": 3
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ053",
+    "correctness": {
+      "counts": {
+        "not_assessable": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 2,
+        "unsupported": 1
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ054",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 1,
+        "partially_correct": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "misleading_citation",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ055",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ056",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ057",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "not_assessable": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ058",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ059",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ060",
+    "correctness": {
+      "counts": {
+        "incorrect": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ061",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ062",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ063",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ064",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 2,
+        "unsupported": 1
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ065",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ066",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ067",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ068",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ069",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "misleading_citation": 1,
+        "supported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ070",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ071",
+    "correctness": {
+      "counts": {
+        "not_assessable": 1,
+        "partially_correct": 2
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ072",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ073",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ074",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 1,
+        "unsupported": 2
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ075",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "partially_supported": 2
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ076",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ077",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "supported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ078",
+    "correctness": {
+      "counts": {
+        "partially_correct": 3
+      },
+      "outcome": "partially_correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "unsupported_response": 2
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "partially_supported": 3
+      },
+      "outcome": "partially_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "partially_appropriate": 3
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ079",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ080",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ081",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ082",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ083",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 1,
+        "unsupported": 2
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ084",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "not_applicable": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ085",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "unsupported_response": 3
+      },
+      "outcome": "unsupported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "unsupported": 3
+      },
+      "outcome": "unsupported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 1,
+        "partially_appropriate": 2
+      },
+      "outcome": "partially_appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ086",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "not_applicable": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ087",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 1,
+        "supported_response": 1,
+        "unsupported_response": 1
+      },
+      "outcome": null,
+      "unresolved_tie": true
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 2,
+        "unsupported": 1
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ088",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ089",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 3
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ090",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ091",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ092",
+    "correctness": {
+      "counts": {
+        "correct": 1,
+        "not_assessable": 2
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "not_applicable": 3
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ093",
+    "correctness": {
+      "counts": {
+        "correct": 2,
+        "partially_correct": 1
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "misleading_citation": 1,
+        "supported_response": 2
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 2,
+        "partially_supported": 1
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ094",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ095",
+    "correctness": {
+      "counts": {
+        "not_assessable": 3
+      },
+      "outcome": "not_assessable",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "appropriate_abstention": 2,
+        "unsupported_response": 1
+      },
+      "outcome": "appropriate_abstention",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 1,
+        "not_applicable": 2
+      },
+      "outcome": "not_applicable",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "inappropriate": 2,
+        "partially_appropriate": 1
+      },
+      "outcome": "inappropriate",
+      "unresolved_tie": false
+    }
+  },
+  {
+    "blind_id": "TJ096",
+    "correctness": {
+      "counts": {
+        "correct": 3
+      },
+      "outcome": "correct",
+      "unresolved_tie": false
+    },
+    "evidence_handling": {
+      "counts": {
+        "supported_response": 3
+      },
+      "outcome": "supported_response",
+      "unresolved_tie": false
+    },
+    "evidence_support": {
+      "counts": {
+        "fully_supported": 3
+      },
+      "outcome": "fully_supported",
+      "unresolved_tie": false
+    },
+    "request_suitability": {
+      "counts": {
+        "appropriate": 3
+      },
+      "outcome": "appropriate",
+      "unresolved_tie": false
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "chunk_id": {
+      "type": "string"
+    },
+    "section": {
+      "type": "string"
+    },
+    "page": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "chunk_id",
+    "section",
+    "page",
+    "sha256"
+  ],
+  "additionalProperties": false
+}

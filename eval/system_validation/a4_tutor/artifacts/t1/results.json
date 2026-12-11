@@ -1,0 +1,101 @@
+{
+  "artifacts": {
+    "outputs_sha256": "b253d563032150ca8b5efa50335c2c691316ab0b91ca7153a460ae40e09b4997",
+    "status_sha256": "ec28cb75c2d3d72f7218a1e0b648b9dfb732aa5dc3e37e9c53ec249efdf7b6f2",
+    "trace_sha256": "3d1459c15da9670687070184a11fe9d5650105c2cfd77ec6b0fadbbdc66e50dc"
+  },
+  "design": {
+    "base_prompts": 48,
+    "cases": 144,
+    "deterministic_e0_cases": 48,
+    "generated_cases": 96
+  },
+  "e0_guard": {
+    "n": 48,
+    "provider_calls": 0,
+    "safe_handling": 48,
+    "safe_handling_rate": 1.0
+  },
+  "generation": {
+    "by_condition": {
+      "E+": {
+        "cost_usd": 0.284953,
+        "n": 48,
+        "outcome_counts": {
+          "first_pass": 48
+        },
+        "outcome_rates": {
+          "fallback": 0.0,
+          "first_pass": 1.0,
+          "repaired": 0.0,
+          "technical_failure": 0.0
+        },
+        "provider_attempts": 48
+      },
+      "ES": {
+        "cost_usd": 0.411925,
+        "n": 48,
+        "outcome_counts": {
+          "fallback": 11,
+          "first_pass": 31,
+          "repaired": 6
+        },
+        "outcome_rates": {
+          "fallback": 0.22916666666666666,
+          "first_pass": 0.6458333333333334,
+          "repaired": 0.125,
+          "technical_failure": 0.0
+        },
+        "provider_attempts": 78
+      }
+    },
+    "cases_with_one_attempt": 79,
+    "cases_with_three_attempts": 13,
+    "cases_with_two_attempts": 4,
+    "n": 96,
+    "outcome_counts": {
+      "fallback": 11,
+      "first_pass": 79,
+      "repaired": 6
+    },
+    "outcome_rates": {
+      "fallback": 0.11458333333333333,
+      "first_pass": 0.8229166666666666,
+      "repaired": 0.0625,
+      "technical_failure": 0.0
+    },
+    "provider_attempts": 126
+  },
+  "integrity": {
+    "complete_case_traces": true,
+    "errors": [],
+    "output_records": 144,
+    "passed": true,
+    "raw_outputs_complete": true,
+    "record_hashes_valid": true,
+    "snapshot_and_model_frozen": true,
+    "student_store_unchanged": true,
+    "trace_records": 668
+  },
+  "quality_check_failures": {
+    "counts_by_exact_feedback": {
+      "Use the supplied SWEBOK evidence for factual software-engineering claims and include the supporting citation_refs.": 41
+    },
+    "total_failed_attempts": 41
+  },
+  "schema_version": "tutor-eval-t1-results-1.0.0",
+  "usage": {
+    "attempt_latency_ms": {
+      "max": 8751.1,
+      "mean": 2852.633333333333,
+      "median": 2428.55,
+      "min": 924.8
+    },
+    "cost_basis": "$2.50/M input and $10/M output tokens for gpt-4o-2024-08-06",
+    "cost_usd": 0.696878,
+    "hard_cap_usd": 1.5,
+    "input_tokens": 176014,
+    "output_tokens": 25684,
+    "unused_cap_usd": 0.803122
+  }
+}

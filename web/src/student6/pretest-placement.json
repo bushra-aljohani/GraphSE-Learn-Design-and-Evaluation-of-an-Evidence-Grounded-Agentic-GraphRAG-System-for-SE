@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "minimum_questions_per_course": 2,
+  "tie_break_order": [
+    "KA05",
+    "KA04",
+    "KA03"
+  ],
+  "bands": [
+    {
+      "key": "start",
+      "maximum_exclusive": 0.5,
+      "label": "Start here",
+      "start_unit": 1
+    },
+    {
+      "key": "review",
+      "maximum_exclusive": 1.0,
+      "label": "Review basics",
+      "start_unit": 1
+    },
+    {
+      "key": "skip",
+      "minimum": 1.0,
+      "label": "Skip ahead",
+      "start_unit": 2
+    }
+  ],
+  "courses": {
+    "KA03": {
+      "name": "Software Design",
+      "units": {
+        "1": {
+          "id": "KA03::1",
+          "title": "Software Design Fundamentals",
+          "concept_id": "CONCEPT::Concept::0040",
+          "concept_name": "Design Thinking"
+        },
+        "2": {
+          "id": "KA03::2",
+          "title": "Software Design Processes",
+          "concept_id": "CONCEPT::Concept::0053",
+          "concept_name": "High-Level Design"
+        }
+      }
+    },
+    "KA04": {
+      "name": "Software Construction",
+      "units": {
+        "1": {
+          "id": "KA04::1",
+          "title": "Software Construction Fundamentals",
+          "concept_id": "CONCEPT::Concept::0148",
+          "concept_name": "Anticipating and Embracing Change"
+        },
+        "2": {
+          "id": "KA04::2",
+          "title": "Managing Construction",
+          "concept_id": "CONCEPT::Concept::0170",
+          "concept_name": "Construction Planning"
+        }
+      }
+    },
+    "KA05": {
+      "name": "Software Testing",
+      "units": {
+        "1": {
+          "id": "KA05::1",
+          "title": "Software Testing Fundamentals",
+          "concept_id": "CONCEPT::Concept::0267",
+          "concept_name": "Software Testing"
+        },
+        "2": {
+          "id": "KA05::2",
+          "title": "Test Levels",
+          "concept_id": "CONCEPT::Definition::0458",
+          "concept_name": "Unit Testing"
+        }
+      }
+    }
+  }
+}

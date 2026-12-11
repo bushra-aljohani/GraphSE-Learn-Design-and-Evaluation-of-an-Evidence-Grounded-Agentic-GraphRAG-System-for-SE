@@ -1,0 +1,119 @@
+{
+  "rows": [
+    {
+      "variant": "strict",
+      "method": "hybrid",
+      "n": 24,
+      "top5_hits": 12,
+      "recall_at_5": 0.5,
+      "mrr": 0.3177287581699346,
+      "expanded_set_recall_at_5": 0.5
+    },
+    {
+      "variant": "strict",
+      "method": "embedding",
+      "n": 24,
+      "top5_hits": 13,
+      "recall_at_5": 0.5416666666666666,
+      "mrr": 0.35024621212121215,
+      "expanded_set_recall_at_5": 0.5416666666666666
+    },
+    {
+      "variant": "strict",
+      "method": "bm25",
+      "n": 24,
+      "top5_hits": 14,
+      "recall_at_5": 0.5833333333333334,
+      "mrr": 0.5827452156791335,
+      "expanded_set_recall_at_5": 0.5833333333333334
+    },
+    {
+      "variant": "strict",
+      "method": "rrf",
+      "n": 24,
+      "top5_hits": 21,
+      "recall_at_5": 0.875,
+      "mrr": 0.5964015151515152,
+      "expanded_set_recall_at_5": 0.875
+    },
+    {
+      "variant": "semantic_1hop",
+      "method": "hybrid",
+      "n": 24,
+      "top5_hits": 12,
+      "recall_at_5": 0.5,
+      "mrr": 0.3177287581699346,
+      "expanded_set_recall_at_5": 0.4583333333333333
+    },
+    {
+      "variant": "semantic_1hop",
+      "method": "embedding",
+      "n": 24,
+      "top5_hits": 13,
+      "recall_at_5": 0.5416666666666666,
+      "mrr": 0.35024621212121215,
+      "expanded_set_recall_at_5": 0.4895833333333333
+    },
+    {
+      "variant": "semantic_1hop",
+      "method": "bm25",
+      "n": 24,
+      "top5_hits": 14,
+      "recall_at_5": 0.5833333333333334,
+      "mrr": 0.5827452156791335,
+      "expanded_set_recall_at_5": 0.5104166666666666
+    },
+    {
+      "variant": "semantic_1hop",
+      "method": "rrf",
+      "n": 24,
+      "top5_hits": 21,
+      "recall_at_5": 0.875,
+      "mrr": 0.5964015151515152,
+      "expanded_set_recall_at_5": 0.78125
+    },
+    {
+      "variant": "any_1hop",
+      "method": "hybrid",
+      "n": 24,
+      "top5_hits": 15,
+      "recall_at_5": 0.625,
+      "mrr": 0.35383986928104577,
+      "expanded_set_recall_at_5": 0.1385482228567335
+    },
+    {
+      "variant": "any_1hop",
+      "method": "embedding",
+      "n": 24,
+      "top5_hits": 16,
+      "recall_at_5": 0.6666666666666666,
+      "mrr": 0.3835911195286195,
+      "expanded_set_recall_at_5": 0.12218550755784797
+    },
+    {
+      "variant": "any_1hop",
+      "method": "bm25",
+      "n": 24,
+      "top5_hits": 15,
+      "recall_at_5": 0.625,
+      "mrr": 0.5941505502910384,
+      "expanded_set_recall_at_5": 0.0884466498828201
+    },
+    {
+      "variant": "any_1hop",
+      "method": "rrf",
+      "n": 24,
+      "top5_hits": 21,
+      "recall_at_5": 0.875,
+      "mrr": 0.6032407407407407,
+      "expanded_set_recall_at_5": 0.16204240991475036
+    }
+  ],
+  "protocol": "Post-hoc sensitivity analysis. Undirected one-hop adjacency, matching the engine traversal convention. Gold remains relevant; rankings and queries unchanged. The manuscript single-target Recall@5 is extended as hit@5 (any expanded relevant concept). Expanded-set recall with a set-size denominator is also reported explicitly, not conflated with hit@5. Semantic edges are the 85 accepted RELATED_TO/IMPROVES edges; any edge additionally includes 2733 CO_LOCATED/SEQUENCE_PRECEDES edges. No provenance/hierarchy-store edges introduce non-concept targets. MRR uses first expanded relevant concept anywhere in the saved ranking.",
+  "inputs": {
+    "queries": "eval/retrieval_testset/artifacts/v2_a10_pilot/queries.json",
+    "rankings": "eval/retrieval_testset/artifacts/v2_a10_pilot/runs.json",
+    "semantic": "data/approved_for_neo4j.jsonl",
+    "structural": "data/structural_edges.jsonl"
+  }
+}

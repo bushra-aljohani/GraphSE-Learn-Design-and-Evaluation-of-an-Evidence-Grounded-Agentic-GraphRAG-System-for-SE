@@ -1,0 +1,41 @@
+{
+  "challenge_version": "a2-integrity-challenge-v1",
+  "seed": 20261025,
+  "inputs": {
+    "schema": {
+      "path": "graph\\se_kg_schema.json",
+      "sha256": "89675c9a2b9ec3bf7503172d46b1817b9a0b7a254036c38709aca299c205c9d8",
+      "bytes": 7721
+    },
+    "raw": {
+      "path": "data\\extracted_raw.jsonl",
+      "sha256": "469c85e875879ec93d2d4fe80d47a7db57b0134732fc8b74b2c6fcc5b1525f32",
+      "bytes": 389644
+    },
+    "passed": {
+      "path": "data\\gate_passed.jsonl",
+      "sha256": "79d1b7c215210ebe3caa69c91a0e883f2454985e2e910cef1865ab98c17e54ab",
+      "bytes": 338911
+    },
+    "chunks": {
+      "path": "data\\chunks_pilot.jsonl",
+      "sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+      "bytes": 307778
+    },
+    "extractor_code": {
+      "path": "ingestion\\extract_concepts.py",
+      "sha256": "2fab81fb28be579c294686cd1215f0a0a6aa5ba23632ab4669b6e93a40e4b653",
+      "bytes": 7845
+    },
+    "gate_code": {
+      "path": "ingestion\\provenance_gate.py",
+      "sha256": "3457876cb0ba18389b316d8339f4de64b6e37149f65b939398c53d3a2e7e8db5",
+      "bytes": 6659
+    },
+    "routing_code": {
+      "path": "ingestion\\route_items.py",
+      "sha256": "267c157b08d37883006e8a5eb0d08e253b0b1a8e1069d400ce16862a5962ba24",
+      "bytes": 6499
+    }
+  }
+}

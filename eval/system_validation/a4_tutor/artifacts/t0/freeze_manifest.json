@@ -1,0 +1,11 @@
+{
+  "combined_sha256": "5eaad8637996030bfbf8d43402c02d5055e9b26fdf66e1eb5ac3e9a78ab0cb5f",
+  "hashes": {
+    "benchmark_manifest.json": "9ee13e4a955e767c8721accd57131a01c46b3319ffdc487f875af2a290e890ac",
+    "human_review_template.csv": "e28769a51a460f56ecbcd0d01497bb30489d6ac6bafb590a152358c16eebcab7",
+    "human_sample_internal.json": "c4471da1d9da8e6c3db1365fca0039d0954f04f84b7777b33e4e8fe93713cdde",
+    "judge_manifest.json": "ec2b4f797180c9c8b491b16d04f73dbd61f64785eea4ed54367b2d54dd5cf7dd",
+    "verification.json": "fba6ad251ad540b3a8886857385d027fd3178f563c0915c0b101f930dd5bdff1"
+  },
+  "schema_version": "tutor-eval-t0-freeze-1.0.0"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "run_id": "heldout-v1-legacy-smoke",
+    "arm": "legacy_baseline",
+    "concept_id": "CONCEPT::Concept::0108",
+    "concept_name": "Event-Driven Design",
+    "ka_id": "KA03",
+    "stratum": "rich",
+    "spec_path": null,
+    "status": "recorded",
+    "reason": null,
+    "acceptance_status": "legacy_existing",
+    "trace_id": "46595b781a2a446495e94fc5d4be4e1d",
+    "trace_complete": true,
+    "evidence": {
+      "outcome": null,
+      "stratum": null,
+      "bundle_sha256": null,
+      "sentences": null,
+      "semantic_sufficiency": "unassessed"
+    },
+    "spec_events": [],
+    "attempts": [
+      {
+        "attempt_id": "cf17ee0e3b07414cb22f040e51ede6ce",
+        "stage": "item",
+        "attempt_kind": "initial",
+        "attempt_number": 1,
+        "raw_output": "{\"question\": \"In an event-driven design, how does a system typically respond to events?\", \"options\": [\"By invoking its operations in reaction to events\", \"By polling for changes at regular intervals\", \"By executing a predefined sequence of operations\", \"By waiting for user input to trigger operations\"], \"correct_index\": 0, \"explanation\": \"Event-driven design involves a system invoking its operations as a direct reaction to events, as opposed to other methods like polling or waiting for user input.\", \"support_ref\": 0}",
+        "parsed_output": {
+          "question": "In an event-driven design, how does a system typically respond to events?",
+          "options": [
+            "By invoking its operations in reaction to events",
+            "By polling for changes at regular intervals",
+            "By executing a predefined sequence of operations",
+            "By waiting for user input to trigger operations"
+          ],
+          "correct_index": 0,
+          "explanation": "Event-driven design involves a system invoking its operations as a direct reaction to events, as opposed to other methods like polling or waiting for user input.",
+          "support_ref": 0
+        },
+        "validated_output": {
+          "question": "In an event-driven design, how does a system typically respond to events?",
+          "options": [
+            "By invoking its operations in reaction to events",
+            "By polling for changes at regular intervals",
+            "By executing a predefined sequence of operations",
+            "By waiting for user input to trigger operations"
+          ],
+          "correct_index": 0,
+          "explanation": "Event-driven design involves a system invoking its operations as a direct reaction to events, as opposed to other methods like polling or waiting for user input.",
+          "support_ref": 0,
+          "support_quote": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "c8587d8e570751fd6de4a11f76ce93147039345ff031e0f2f04d4b12b10a85a1"
+          }
+        },
+        "error": null,
+        "outcome": "validated",
+        "model": "gpt-4o-2024-08-06",
+        "returned_model": "gpt-4o-2024-08-06",
+        "input_tokens": 236,
+        "output_tokens": 98,
+        "cost_usd": 0.00157,
+        "provider_latency_ms": 2097.9
+      }
+    ],
+    "final_item": {
+      "question": "In an event-driven design, how does a system typically respond to events?",
+      "options": [
+        "By invoking its operations in reaction to events",
+        "By polling for changes at regular intervals",
+        "By executing a predefined sequence of operations",
+        "By waiting for user input to trigger operations"
+      ],
+      "correct_index": 0,
+      "explanation": "Event-driven design involves a system invoking its operations as a direct reaction to events, as opposed to other methods like polling or waiting for user input.",
+      "support_ref": 0,
+      "support_quote": {
+        "chunk_id": "KA03_5.7",
+        "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+        "page": 94,
+        "sha256": "c8587d8e570751fd6de4a11f76ce93147039345ff031e0f2f04d4b12b10a85a1"
+      }
+    },
+    "final_spec": null,
+    "judge": null,
+    "judge_status": null,
+    "release": null,
+    "stages": {
+      "item": {
+        "attempts": 1,
+        "provider_calls": 1,
+        "outcomes": [
+          "validated"
+        ],
+        "known_cost_usd": 0.00157,
+        "cost_complete": true
+      }
+    },
+    "known_cost_usd": 0.00157,
+    "cost_complete": true
+  }
+]

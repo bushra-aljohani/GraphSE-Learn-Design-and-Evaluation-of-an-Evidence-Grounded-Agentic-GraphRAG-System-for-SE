@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "criteria": {
+    "source_grounding": "Every premise and the keyed answer are supported by the cited SWEBOK excerpt.",
+    "concept_alignment": "The item measures the intended concept rather than adjacent knowledge.",
+    "single_best_answer": "Exactly one option is unambiguously best.",
+    "distractor_quality": "Incorrect options are plausible misconceptions and demonstrably wrong.",
+    "clarity": "The stem is concise, grammatical, and free of avoidable ambiguity.",
+    "answer_cues": "Wording, length, and grammar do not reveal the keyed option.",
+    "difficulty": "easy, medium, or hard, with a short justification."
+  },
+  "decision_values": [
+    "accept",
+    "revise",
+    "reject"
+  ],
+  "ordinal_scale": {
+    "1": "fails",
+    "2": "major problem",
+    "3": "borderline",
+    "4": "good",
+    "5": "strong"
+  },
+  "human_review": {
+    "minimum_independent_reviewers": 2,
+    "agreement": "Cohen's kappa for decisions; weighted kappa for ordinal ratings"
+  }
+}

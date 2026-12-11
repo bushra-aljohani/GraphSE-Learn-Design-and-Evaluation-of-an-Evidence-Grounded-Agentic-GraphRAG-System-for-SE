@@ -1,0 +1,18 @@
+population,stage,remaining_or_result,removed_or_merged_at_stage,source
+relations,Raw extraction proposals,402,0,data/extracted_raw.jsonl
+relations,Schema conformant,402,0,graph/se_kg_schema.json; data/extracted_raw.jsonl
+relations,Valid normalized source span and page,299,103,data/extracted_raw.jsonl; data/chunks_pilot.jsonl
+relations,Both endpoint names among gate-passed nodes,266,33,data/gate_passed.jsonl
+relations,Canonical relation snapshot,265,0,data/canonical_relations.jsonl (one recovered row is absent from this snapshot)
+relations,Canonical snapshot plus recovered relation; all endpoints resolve,266,0,data/gate_recovery_report.md; data/judge_passed.jsonl; data/judge_rejected.jsonl
+relations,Evidence Judge passed,115,151,data/judge_passed.jsonl; data/judge_rejected.jsonl
+relations,EXPLICIT permitted types related_to/improves,105,10,data/judge_passed.jsonl; ingestion/route_items.py
+relations,Plus 21 later topic-level additions,126,0,data/approved_for_neo4j.jsonl (_pass=topic_level)
+relations,Both endpoints resolve in final accepted node set,87,39,data/approved_for_neo4j.jsonl
+relations,Unique loader MERGE keys,85,2,scripts/generate_layer_b_cypher.py; graph/structure_layer_b.cypher
+concepts,Raw extraction proposals,857,0,data/extracted_raw.jsonl
+concepts,Schema conformant,857,0,graph/se_kg_schema.json
+concepts,Valid normalized source span and page,781,76,data/gate_passed.jsonl; data/gate_rejected.jsonl
+concepts,Within-type canonical nodes,718,63,data/canonical_nodes.jsonl
+concepts,Nodes retaining at least one judge-passed span,553,165,data/judge_passed.jsonl
+concepts,Final accepted nodes after cross-type merge/recovery,516,37,data/approved_for_neo4j.jsonl; data/dedup_report.md; data/gate_recovery_report.md

@@ -1,0 +1,45 @@
+{
+  "version": "ecd-judge-rubric-v3",
+  "basis": "Decision D5 (17 October 2026), for the knowledge-level task models (ecd-task-models-v1). Same nine criteria, scale, decisions and withheld key as v2. assumptions_legitimate is not applicable when the specification has no assumptions; claim_supported is scored against the cited sentences and the key; an invalidating flaw forbids accept. Calibrated on development data only. Advisory only: the automatic gate is the only acceptance signal, and human review decides.",
+  "criteria": {
+    "source_grounding": "The keyed option is stated by the cited SWEBOK evidence sentences, and no stem premise or option relies on knowledge the evidence does not give.",
+    "concept_alignment": "The item measures the intended concept rather than adjacent knowledge.",
+    "single_best_answer": "Exactly one option is unambiguously best. Score 1 when no option is correct, when two options are equally defensible, or when the question presupposes something that the evidence or the stem contradicts.",
+    "distractor_quality": "Incorrect options are plausible confusions (a related concept's meaning, a too-broad or too-narrow statement, a common misconception) and are contradicted or unsupported by the evidence.",
+    "clarity": "The stem is one concise, grammatical question, free of avoidable ambiguity.",
+    "answer_cues": "Wording, length, grammar and specificity do not reveal the keyed option.",
+    "claim_supported": "The cited sentence states the definition, purpose, characteristic or distinction that the keyed option relies on. Score it against the cited sentences and the key, independently of the item's other qualities: score 1 or 2 when the claim names a different concept or the key relies on something the cited sentences do not state.",
+    "item_measures_claim": "Answering correctly requires recognising what the claim names (the concept's definition, purpose, characteristic or distinction), not adjacent knowledge.",
+    "assumptions_legitimate": "Not applicable (n/a) when the specification has no assumptions, which is always the case for knowledge-level task models. Otherwise as in ecd-judge-rubric-v2."
+  },
+  "not_applicable": {
+    "assumptions_legitimate": "the specification has no assumptions"
+  },
+  "flags": {
+    "assumptions_contradictory": "True when facts stated in the stem cannot all hold at once. Tracked explicitly for human review.",
+    "invalidating_flaw": "True when any flaw you identify invalidates the key or the single best answer: the keyed option is wrong, no option is correct, two options are defensible, the question's premise is false, or the evidence does not state the key. When it is true, the decision must not be accept."
+  },
+  "decision_values": [
+    "accept",
+    "revise",
+    "reject"
+  ],
+  "difficulty_values": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "defect_targets": [
+    "specification",
+    "item",
+    "evidence"
+  ],
+  "ordinal_scale": {
+    "1": "fails",
+    "2": "major problem",
+    "3": "borderline",
+    "4": "good",
+    "5": "strong"
+  },
+  "auto_check_rule": "Passed only when the decision is accept, invalidating_flaw is false, the judge's independent answer equals the key, every applicable criterion scores at least 3, and assumptions are not flagged as contradictory. An accept with invalidating_flaw true is recorded as inconsistent and does not pass. A pass is an automatic screening result, never human acceptance."
+}

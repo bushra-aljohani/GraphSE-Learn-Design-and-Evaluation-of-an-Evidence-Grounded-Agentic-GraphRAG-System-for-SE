@@ -1,0 +1,714 @@
+[
+  {
+    "run_id": "heldout-v1-ecd-smoke",
+    "arm": "ecd",
+    "concept_id": "CONCEPT::Concept::0108",
+    "concept_name": "Event-Driven Design",
+    "ka_id": "KA03",
+    "stratum": "rich",
+    "spec_path": "derived",
+    "status": "recorded",
+    "reason": null,
+    "acceptance_status": "ecd_auto_checked",
+    "trace_id": "21b71bfded7b486086a2be55c8eba75c",
+    "trace_complete": true,
+    "evidence": {
+      "outcome": "passage",
+      "stratum": "rich",
+      "bundle_sha256": "a84b8f6a9a664dddf8c66d9b80790e3312ef3b900e88b6b34881a12c2eebe126",
+      "sentences": [
+        {
+          "id": "E1",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "13c6563c5d384e04179ea7803e3720bac862e1d60eebe28ec93872a6cb690478"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E2",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "01d70ef5b1a937890922041561c48ca0d8062860a4b146a4a91538acfb93ed03"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E3",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "9c0bfacc5d7cf6a18ffce89b0805836295ecfb08340f20f8a7bdc788148940d5"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E4",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "0e2632a7f4ca472449bec3641ad2db81322c3ceee782b14849be082e5ee0ae63"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E5",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "5f5f33851d60f8cd7c923b4445b28f1036ab93127a9fa6cbab7c8c41c2fa85c4"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E6",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "63e3a2f52b215a19858ff3c1f4d002a1b00391a3ec10b9cabd75e06fecebec31"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E7",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "8023a60fdfc95aa96548804d094e764775cc24f87c224bcd39ab7a2817527ef7"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        }
+      ],
+      "semantic_sufficiency": "unassessed"
+    },
+    "spec_events": [
+      {
+        "event_type": "spec_validated",
+        "origin": "derived",
+        "spec": {
+          "schema_version": "1.1.0",
+          "spec_id": "DERIVED::CONCEPT::Concept::0108::a84b8f6a9a66",
+          "spec_version": "1.0.0",
+          "origin": "derived",
+          "status": "auto_validated",
+          "supersedes": null,
+          "concept_id": "CONCEPT::Concept::0108",
+          "concept_name": "Event-Driven Design",
+          "ka_id": "KA03",
+          "sentences": [
+            {
+              "id": "E1",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "13c6563c5d384e04179ea7803e3720bac862e1d60eebe28ec93872a6cb690478"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E2",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "01d70ef5b1a937890922041561c48ca0d8062860a4b146a4a91538acfb93ed03"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E3",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "9c0bfacc5d7cf6a18ffce89b0805836295ecfb08340f20f8a7bdc788148940d5"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E4",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "0e2632a7f4ca472449bec3641ad2db81322c3ceee782b14849be082e5ee0ae63"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E5",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "5f5f33851d60f8cd7c923b4445b28f1036ab93127a9fa6cbab7c8c41c2fa85c4"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E6",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "63e3a2f52b215a19858ff3c1f4d002a1b00391a3ec10b9cabd75e06fecebec31"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            },
+            {
+              "id": "E7",
+              "text": {
+                "chunk_id": "KA03_5.7",
+                "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+                "page": 94,
+                "sha256": "8023a60fdfc95aa96548804d094e764775cc24f87c224bcd39ab7a2817527ef7"
+              },
+              "source_chunk_id": "KA03_5.7",
+              "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+              "pdf_page_start": 94,
+              "pdf_page_end": 94
+            }
+          ],
+          "bundle_sha256": "a84b8f6a9a664dddf8c66d9b80790e3312ef3b900e88b6b34881a12c2eebe126",
+          "claim": "Given four statements, the learner can identify the one that defines Event-Driven Design.",
+          "claim_support": [
+            "E1"
+          ],
+          "expected_evidence": {
+            "correct_response_shows": "Recognises the statement that the cited SWEBOK sentence gives as the definition of Event-Driven Design.",
+            "does_not_establish": "Ability to apply Event-Driven Design, to design with it, or to produce work that uses it.",
+            "support": [
+              "E1"
+            ]
+          },
+          "task": {
+            "given_information": "A stem asking which statement defines Event-Driven Design, and four statements.",
+            "assumptions": [],
+            "response_format": "single_best_answer",
+            "option_count": 4,
+            "distractor_targets": [
+              "Confusing event-driven design with synchronous communication models where operations are directly invoked.",
+              "Misunderstanding event-driven design as requiring direct communication between components.",
+              "Believing event-driven design involves only point-to-point messaging."
+            ]
+          },
+          "bloom": {
+            "intended": [
+              {
+                "process": "Remember",
+                "knowledge": "Factual"
+              }
+            ],
+            "reviewed": null
+          },
+          "task_model": "T1",
+          "teaching_points": [
+            "Event-driven design is an approach where operations are invoked in reaction to events, known as indirect invocation.",
+            "In event-driven design, components do not directly call each other; instead, they react to events that occur.",
+            "Event-driven design supports decoupled communication, often using publish/subscribe messaging.",
+            "This design strategy is suitable for systems that require scalability and flexibility in communication."
+          ],
+          "review": null,
+          "trace_id": "21b71bfded7b486086a2be55c8eba75c"
+        },
+        "failures": null,
+        "reason_code": null,
+        "reason": null,
+        "evidence_outcome": null,
+        "reasons": null,
+        "check": {
+          "passed": true,
+          "spec_key": "DERIVED::CONCEPT::Concept::0108::a84b8f6a9a66@1.0.0",
+          "origin": "derived",
+          "failures": [],
+          "flags": [],
+          "scope": "structural_preconditions_only",
+          "semantic_support": "unverified",
+          "validator_version": "1.2.0"
+        }
+      }
+    ],
+    "attempts": [
+      {
+        "attempt_id": "66e2f00b5acb4b8c92ff53a549daa777",
+        "stage": "spec",
+        "attempt_kind": "initial",
+        "attempt_number": 1,
+        "raw_output": "{\"abstain\": false, \"reason_code\": null, \"reason\": null, \"template_id\": \"T1\", \"claim_support\": [\"E1\"], \"contrast_concept\": null, \"distractor_targets\": [\"Confusing event-driven design with synchronous communication models where operations are directly invoked.\", \"Misunderstanding event-driven design as requiring direct communication between components.\", \"Believing event-driven design involves only point-to-point messaging.\"], \"teaching_points\": [\"Event-driven design is an approach where operations are invoked in reaction to events, known as indirect invocation.\", \"In event-driven design, components do not directly call each other; instead, they react to events that occur.\", \"Event-driven design supports decoupled communication, often using publish/subscribe messaging.\", \"This design strategy is suitable for systems that require scalability and flexibility in communication.\"]}",
+        "parsed_output": {
+          "abstain": false,
+          "reason_code": null,
+          "reason": null,
+          "template_id": "T1",
+          "claim_support": [
+            "E1"
+          ],
+          "contrast_concept": null,
+          "distractor_targets": [
+            "Confusing event-driven design with synchronous communication models where operations are directly invoked.",
+            "Misunderstanding event-driven design as requiring direct communication between components.",
+            "Believing event-driven design involves only point-to-point messaging."
+          ],
+          "teaching_points": [
+            "Event-driven design is an approach where operations are invoked in reaction to events, known as indirect invocation.",
+            "In event-driven design, components do not directly call each other; instead, they react to events that occur.",
+            "Event-driven design supports decoupled communication, often using publish/subscribe messaging.",
+            "This design strategy is suitable for systems that require scalability and flexibility in communication."
+          ]
+        },
+        "validated_output": {
+          "abstain": false,
+          "template_id": "T1",
+          "claim_support": [
+            "E1"
+          ],
+          "contrast_concept": null,
+          "distractor_targets": [
+            "Confusing event-driven design with synchronous communication models where operations are directly invoked.",
+            "Misunderstanding event-driven design as requiring direct communication between components.",
+            "Believing event-driven design involves only point-to-point messaging."
+          ],
+          "teaching_points": [
+            "Event-driven design is an approach where operations are invoked in reaction to events, known as indirect invocation.",
+            "In event-driven design, components do not directly call each other; instead, they react to events that occur.",
+            "Event-driven design supports decoupled communication, often using publish/subscribe messaging.",
+            "This design strategy is suitable for systems that require scalability and flexibility in communication."
+          ]
+        },
+        "error": null,
+        "outcome": "validated",
+        "model": "gpt-4o-2024-08-06",
+        "returned_model": "gpt-4o-2024-08-06",
+        "input_tokens": 1133,
+        "output_tokens": 160,
+        "cost_usd": 0.004432,
+        "provider_latency_ms": 3459.2
+      },
+      {
+        "attempt_id": "059ce5c27be04827b85fb9e32f25f938",
+        "stage": "item",
+        "attempt_kind": "initial",
+        "attempt_number": 2,
+        "raw_output": "{\"question\": \"What defines Event-Driven Design?\", \"options\": [\"A system invokes operations in response to events, using indirect invocation.\", \"A system requires direct communication between components to invoke operations.\", \"A system uses point-to-point messaging for event communication.\", \"A system involves synchronous communication models for operation invocation.\"], \"correct_index\": 0, \"explanation\": \"Event-Driven Design is characterized by operations being invoked in reaction to events, which involves indirect invocation, as opposed to direct communication or point-to-point messaging.\", \"support_ref\": 0}",
+        "parsed_output": {
+          "question": "What defines Event-Driven Design?",
+          "options": [
+            "A system invokes operations in response to events, using indirect invocation.",
+            "A system requires direct communication between components to invoke operations.",
+            "A system uses point-to-point messaging for event communication.",
+            "A system involves synchronous communication models for operation invocation."
+          ],
+          "correct_index": 0,
+          "explanation": "Event-Driven Design is characterized by operations being invoked in reaction to events, which involves indirect invocation, as opposed to direct communication or point-to-point messaging.",
+          "support_ref": 0
+        },
+        "validated_output": {
+          "question": "What defines Event-Driven Design?",
+          "options": [
+            "A system invokes operations in response to events, using indirect invocation.",
+            "A system uses point-to-point messaging for event communication.",
+            "A system involves synchronous communication models for operation invocation.",
+            "A system requires direct communication between components to invoke operations."
+          ],
+          "correct_index": 0,
+          "explanation": "Event-Driven Design is characterized by operations being invoked in reaction to events, which involves indirect invocation, as opposed to direct communication or point-to-point messaging.",
+          "support_ref": 0,
+          "support_quote": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "13c6563c5d384e04179ea7803e3720bac862e1d60eebe28ec93872a6cb690478"
+          },
+          "option_order": [
+            0,
+            2,
+            3,
+            1
+          ]
+        },
+        "error": null,
+        "outcome": "validated",
+        "model": "gpt-4o-2024-08-06",
+        "returned_model": "gpt-4o-2024-08-06",
+        "input_tokens": 1034,
+        "output_tokens": 103,
+        "cost_usd": 0.003615,
+        "provider_latency_ms": 1560.4
+      },
+      {
+        "attempt_id": "19bf15986e934819acc3b55f35fec4e1",
+        "stage": "judge",
+        "attempt_kind": "initial",
+        "attempt_number": 3,
+        "raw_output": "{\"independent_answer_index\": 0, \"scores\": {\"source_grounding\": 5, \"concept_alignment\": 5, \"single_best_answer\": 5, \"distractor_quality\": 4, \"clarity\": 5, \"answer_cues\": 4, \"claim_supported\": 5, \"item_measures_claim\": 5, \"assumptions_legitimate\": \"n/a\"}, \"difficulty\": \"easy\", \"assumptions_contradictory\": false, \"invalidating_flaw\": false, \"checklist\": {\"C1\": true, \"C2\": true, \"C3\": false, \"C4\": false}, \"defects\": [], \"decision\": \"accept\", \"rationale\": \"Option 0 restates E1's definition of Event-Driven Design (invoking operations in reaction to events via indirect invocation). The distractors are plausible confusions drawn from adjacent SWEBOK content (point-to-point messaging, synchronous invocation, direct communication), all contradicted or unsupported by the evidence. Exactly one option is correct, the stem is concise and asks for the definition as the template claims, and no option stands out by length or wording. No invalidating flaw.\"}",
+        "parsed_output": {
+          "independent_answer_index": 0,
+          "scores": {
+            "source_grounding": 5,
+            "concept_alignment": 5,
+            "single_best_answer": 5,
+            "distractor_quality": 4,
+            "clarity": 5,
+            "answer_cues": 4,
+            "claim_supported": 5,
+            "item_measures_claim": 5,
+            "assumptions_legitimate": "n/a"
+          },
+          "difficulty": "easy",
+          "assumptions_contradictory": false,
+          "invalidating_flaw": false,
+          "checklist": {
+            "C1": true,
+            "C2": true,
+            "C3": false,
+            "C4": false
+          },
+          "defects": [],
+          "decision": "accept",
+          "rationale": "Option 0 restates E1's definition of Event-Driven Design (invoking operations in reaction to events via indirect invocation). The distractors are plausible confusions drawn from adjacent SWEBOK content (point-to-point messaging, synchronous invocation, direct communication), all contradicted or unsupported by the evidence. Exactly one option is correct, the stem is concise and asks for the definition as the template claims, and no option stands out by length or wording. No invalidating flaw."
+        },
+        "validated_output": {
+          "decision": "accept",
+          "scores": {
+            "source_grounding": 5,
+            "concept_alignment": 5,
+            "single_best_answer": 5,
+            "distractor_quality": 4,
+            "clarity": 5,
+            "answer_cues": 4,
+            "claim_supported": 5,
+            "item_measures_claim": 5,
+            "assumptions_legitimate": "n/a"
+          },
+          "independent_answer_index": 0,
+          "key_agreement": true,
+          "difficulty": "easy",
+          "assumptions_contradictory": false,
+          "invalidating_flaw": false,
+          "inconsistent_accept": false,
+          "defects": [],
+          "rationale": "Option 0 restates E1's definition of Event-Driven Design (invoking operations in reaction to events via indirect invocation). The distractors are plausible confusions drawn from adjacent SWEBOK content (point-to-point messaging, synchronous invocation, direct communication), all contradicted or unsupported by the evidence. Exactly one option is correct, the stem is concise and asks for the definition as the template claims, and no option stands out by length or wording. No invalidating flaw.",
+          "rubric_version": "ecd-judge-rubric-v4",
+          "auto_check_passed": true,
+          "advisory": true,
+          "checklist": {
+            "C1": true,
+            "C2": true,
+            "C3": false,
+            "C4": false
+          },
+          "checklist_failed": [],
+          "v3_gate_passed": true
+        },
+        "error": null,
+        "outcome": "validated",
+        "model": "deepseek-flash",
+        "returned_model": "deepseek-flash",
+        "input_tokens": 2188,
+        "output_tokens": 259,
+        "cost_usd": 0.000876,
+        "provider_latency_ms": 1949.3
+      }
+    ],
+    "final_item": {
+      "question": "What defines Event-Driven Design?",
+      "options": [
+        "A system invokes operations in response to events, using indirect invocation.",
+        "A system uses point-to-point messaging for event communication.",
+        "A system involves synchronous communication models for operation invocation.",
+        "A system requires direct communication between components to invoke operations."
+      ],
+      "correct_index": 0,
+      "explanation": "Event-Driven Design is characterized by operations being invoked in reaction to events, which involves indirect invocation, as opposed to direct communication or point-to-point messaging.",
+      "support_ref": 0,
+      "support_quote": {
+        "chunk_id": "KA03_5.7",
+        "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+        "page": 94,
+        "sha256": "13c6563c5d384e04179ea7803e3720bac862e1d60eebe28ec93872a6cb690478"
+      },
+      "option_order": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    "final_spec": {
+      "schema_version": "1.1.0",
+      "spec_id": "DERIVED::CONCEPT::Concept::0108::a84b8f6a9a66",
+      "spec_version": "1.0.0",
+      "origin": "derived",
+      "status": "auto_validated",
+      "supersedes": null,
+      "concept_id": "CONCEPT::Concept::0108",
+      "concept_name": "Event-Driven Design",
+      "ka_id": "KA03",
+      "sentences": [
+        {
+          "id": "E1",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "13c6563c5d384e04179ea7803e3720bac862e1d60eebe28ec93872a6cb690478"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E2",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "01d70ef5b1a937890922041561c48ca0d8062860a4b146a4a91538acfb93ed03"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E3",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "9c0bfacc5d7cf6a18ffce89b0805836295ecfb08340f20f8a7bdc788148940d5"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E4",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "0e2632a7f4ca472449bec3641ad2db81322c3ceee782b14849be082e5ee0ae63"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E5",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "5f5f33851d60f8cd7c923b4445b28f1036ab93127a9fa6cbab7c8c41c2fa85c4"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E6",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "63e3a2f52b215a19858ff3c1f4d002a1b00391a3ec10b9cabd75e06fecebec31"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        },
+        {
+          "id": "E7",
+          "text": {
+            "chunk_id": "KA03_5.7",
+            "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+            "page": 94,
+            "sha256": "8023a60fdfc95aa96548804d094e764775cc24f87c224bcd39ab7a2817527ef7"
+          },
+          "source_chunk_id": "KA03_5.7",
+          "section": "Software Design > 5. Software Design Strategies and Methods > 5.7. Event-Driven Design",
+          "pdf_page_start": 94,
+          "pdf_page_end": 94
+        }
+      ],
+      "bundle_sha256": "a84b8f6a9a664dddf8c66d9b80790e3312ef3b900e88b6b34881a12c2eebe126",
+      "claim": "Given four statements, the learner can identify the one that defines Event-Driven Design.",
+      "claim_support": [
+        "E1"
+      ],
+      "expected_evidence": {
+        "correct_response_shows": "Recognises the statement that the cited SWEBOK sentence gives as the definition of Event-Driven Design.",
+        "does_not_establish": "Ability to apply Event-Driven Design, to design with it, or to produce work that uses it.",
+        "support": [
+          "E1"
+        ]
+      },
+      "task": {
+        "given_information": "A stem asking which statement defines Event-Driven Design, and four statements.",
+        "assumptions": [],
+        "response_format": "single_best_answer",
+        "option_count": 4,
+        "distractor_targets": [
+          "Confusing event-driven design with synchronous communication models where operations are directly invoked.",
+          "Misunderstanding event-driven design as requiring direct communication between components.",
+          "Believing event-driven design involves only point-to-point messaging."
+        ]
+      },
+      "bloom": {
+        "intended": [
+          {
+            "process": "Remember",
+            "knowledge": "Factual"
+          }
+        ],
+        "reviewed": null
+      },
+      "task_model": "T1",
+      "teaching_points": [
+        "Event-driven design is an approach where operations are invoked in reaction to events, known as indirect invocation.",
+        "In event-driven design, components do not directly call each other; instead, they react to events that occur.",
+        "Event-driven design supports decoupled communication, often using publish/subscribe messaging.",
+        "This design strategy is suitable for systems that require scalability and flexibility in communication."
+      ],
+      "review": null,
+      "trace_id": "21b71bfded7b486086a2be55c8eba75c"
+    },
+    "judge": {
+      "decision": "accept",
+      "scores": {
+        "source_grounding": 5,
+        "concept_alignment": 5,
+        "single_best_answer": 5,
+        "distractor_quality": 4,
+        "clarity": 5,
+        "answer_cues": 4,
+        "claim_supported": 5,
+        "item_measures_claim": 5,
+        "assumptions_legitimate": "n/a"
+      },
+      "independent_answer_index": 0,
+      "key_agreement": true,
+      "difficulty": "easy",
+      "assumptions_contradictory": false,
+      "invalidating_flaw": false,
+      "inconsistent_accept": false,
+      "defects": [],
+      "rationale": "Option 0 restates E1's definition of Event-Driven Design (invoking operations in reaction to events via indirect invocation). The distractors are plausible confusions drawn from adjacent SWEBOK content (point-to-point messaging, synchronous invocation, direct communication), all contradicted or unsupported by the evidence. Exactly one option is correct, the stem is concise and asks for the definition as the template claims, and no option stands out by length or wording. No invalidating flaw.",
+      "rubric_version": "ecd-judge-rubric-v4",
+      "auto_check_passed": true,
+      "advisory": true,
+      "checklist": {
+        "C1": true,
+        "C2": true,
+        "C3": false,
+        "C4": false
+      },
+      "checklist_failed": [],
+      "v3_gate_passed": true
+    },
+    "judge_status": "completed",
+    "release": {
+      "schema_version": "mcq-trace-v1",
+      "trace_id": "21b71bfded7b486086a2be55c8eba75c",
+      "event_id": "5b6852214fa24da2b4b6655e6456130e",
+      "sequence": 33,
+      "event_type": "release_decision",
+      "research_key": "mcq-ecd-v1::KA03::CONCEPT::Concept::0108::21b71bfded7b486086a2be55c8eba75c",
+      "release": "research_only",
+      "served_to_students": false,
+      "acceptance_status": "ecd_auto_checked",
+      "human_review": "pending",
+      "reasons": [],
+      "judge_status": "completed",
+      "redacted": false,
+      "timestamp": "2026-10-18T05:41:52.606+00:00",
+      "payload_sha256": "e9ae366caf2b6f7d7c15379e082748631f9cea3f740c58d0eb7fc7ea71abd8e4"
+    },
+    "stages": {
+      "spec": {
+        "attempts": 1,
+        "provider_calls": 1,
+        "outcomes": [
+          "validated"
+        ],
+        "known_cost_usd": 0.004432,
+        "cost_complete": true
+      },
+      "item": {
+        "attempts": 1,
+        "provider_calls": 1,
+        "outcomes": [
+          "validated"
+        ],
+        "known_cost_usd": 0.003615,
+        "cost_complete": true
+      },
+      "judge": {
+        "attempts": 1,
+        "provider_calls": 1,
+        "outcomes": [
+          "validated"
+        ],
+        "known_cost_usd": 0.000876,
+        "cost_complete": true
+      }
+    },
+    "known_cost_usd": 0.008923,
+    "cost_complete": true
+  }
+]

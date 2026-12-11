@@ -1,0 +1,132 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "assessment_specification",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "abstain": {
+          "type": "boolean"
+        },
+        "reason_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "insufficient_evidence",
+            "no_observable_claim",
+            "concept_not_central",
+            null
+          ]
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claim": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claim_support": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "expected_evidence": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "correct_response_shows": {
+                  "type": "string"
+                },
+                "does_not_establish": {
+                  "type": "string"
+                },
+                "support": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "correct_response_shows",
+                "does_not_establish",
+                "support"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "task": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "given_information": {
+                  "type": "string"
+                },
+                "assumptions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "option_count": {
+                  "type": "integer"
+                },
+                "distractor_targets": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "given_information",
+                "assumptions",
+                "option_count",
+                "distractor_targets"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "teaching_points": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "abstain",
+        "reason_code",
+        "reason",
+        "claim",
+        "claim_support",
+        "expected_evidence",
+        "task",
+        "teaching_points"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

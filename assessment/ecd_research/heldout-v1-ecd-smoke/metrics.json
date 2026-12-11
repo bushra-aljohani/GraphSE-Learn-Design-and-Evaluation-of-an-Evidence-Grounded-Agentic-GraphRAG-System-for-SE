@@ -1,0 +1,50 @@
+{
+  "starts": 1,
+  "status_by_arm": {
+    "ecd | recorded": 1
+  },
+  "status_by_arm_ka_stratum": {
+    "ecd | KA03 | rich | recorded": 1
+  },
+  "acceptance_by_arm": {
+    "ecd | ecd_auto_checked": 1
+  },
+  "spec_rule_failures": {},
+  "item_validation_failures": {},
+  "judge_decisions": {
+    "accept": 1
+  },
+  "judge_key_agreement": {
+    "True": 1
+  },
+  "first_attempt_outcomes": {
+    "spec:validated": 1,
+    "item:validated": 1,
+    "judge:validated": 1
+  },
+  "usage_by_stage": {
+    "ecd:item": {
+      "calls": 1,
+      "input_tokens": 1034,
+      "output_tokens": 103,
+      "cost_usd": 0.003615,
+      "median_latency_ms": 1560.4
+    },
+    "ecd:judge": {
+      "calls": 1,
+      "input_tokens": 2188,
+      "output_tokens": 259,
+      "cost_usd": 0.000876,
+      "median_latency_ms": 1949.3
+    },
+    "ecd:spec": {
+      "calls": 1,
+      "input_tokens": 1133,
+      "output_tokens": 160,
+      "cost_usd": 0.004432,
+      "median_latency_ms": 3459.2
+    }
+  },
+  "known_cost_usd": 0.008923,
+  "all_costs_complete": true
+}

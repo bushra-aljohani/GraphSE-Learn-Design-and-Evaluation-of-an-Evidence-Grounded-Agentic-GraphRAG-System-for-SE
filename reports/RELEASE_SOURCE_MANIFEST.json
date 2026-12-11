@@ -1,0 +1,2683 @@
+[
+  {
+    "release_path": "agents/assessment_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/assessment_agent.py",
+    "source_sha256": "fd0169be73a6163d51f73760e3eb0cf8f56d6d5c87afb159bf8ccb89092da008",
+    "release_sha256": "78d63f7234007e620a2cc53917dcbc7f359dcb4cca44801c1602d620f0c0ccf2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/item_judge_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/item_judge_agent.py",
+    "source_sha256": "55225b6605e43ed058cc62623e9d15c45336a308bcad7b870e9dd710246cffcc",
+    "release_sha256": "1ce629ac6a1ccac4b68bd244d711e833ba86860ecfe2c6317f8f5039eaf5053f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/mcq_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/mcq_agent.py",
+    "source_sha256": "64a7b6bdfa3f26f31b19bbc9c6ef75e95500c1d08391d4f023b90e2f5a960064",
+    "release_sha256": "5395a118dd1edbc2f262c08748913189b717b0cfe2d54268cf815e1d86e9b2c7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/orchestrator.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/orchestrator.py",
+    "source_sha256": "3e2893573d437e81034cb1877834f63396dd487c196e0c92885b28e6e2d5248b",
+    "release_sha256": "0c8ccb276ec2212191e7c92f1d6018bd6bf0d77305108e9a85b9a6db5ce37af6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/state.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/state.py",
+    "source_sha256": "34a89b624ed659d341c334ea05857ca2079f857964a33e8d93e9d2b323796576",
+    "release_sha256": "64a04b0954b476b7db510b4395ac542bc407e2fccf69349bff1a5c4aa7084bd7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/synthetic_student.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/synthetic_student.py",
+    "source_sha256": "df3ab2887ca271c2bafb7df58e50b4e5a1c5f89990792bc0f1da7300e052d9e3",
+    "release_sha256": "2c5d98b7e9dbc0df1fff1125a18a482a0fdeabc9efc908e03d2c82e86b3f121f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/tutor_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/tutor_agent.py",
+    "source_sha256": "dfec5ec1b449e81d963fcb1ac3007a0e8d1ee3b79fff8a51e14504827b8500b7",
+    "release_sha256": "cf4bed60e7b236b2f9dd7cb9c5a9b30575f86bf2ce0d4b149848a3afd260882f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/v5_audit.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/v5_audit.py",
+    "source_sha256": "b58ddb75932155f2c808aae0a8eb580c586ae6b8a3054ba63c35bcedd91ac908",
+    "release_sha256": "258351e5d16c09ec58b8de2c25d811ddb1e00ac47679add9eb132e17499a5c92",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "agents/v6_tutor_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/agents/v6_tutor_agent.py",
+    "source_sha256": "7afa2fca983e2d316ff336bc35d7a108a6c08548ec3ed0b763692817757337cc",
+    "release_sha256": "3a814e4c7fbffaab3e8fa61bac3ae8c61286415e9fb609d826cb562a948d264a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "api/admin_app.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/api/admin_app.py",
+    "source_sha256": "53f5ebbeec2f67277d80e70b8e67e4ce247103fe12e82d09e26fd04f8d42b822",
+    "release_sha256": "2eb5ca0a7d7eae8d3a0e2569557ce580303e79d7ad86ceb10be2ab5b6b462255",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "api/main.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/api/main.py",
+    "source_sha256": "c9360b4ea00fdc44c5cc9f1f0a404c1bfe96c2a5055e18690bcf60f6a1b97c58",
+    "release_sha256": "54b57971feb691327fb527381b44a0bd8227aa3550e879fa53c536bdee7160e1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "api/student_app.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/api/student_app.py",
+    "source_sha256": "eb9e902e967247bc2cb7a4f9d75b39e3004f1f9bb5d0d18769a097619ea6e2ec",
+    "release_sha256": "b95fafa0696368715b152d7b13c32444cc141629bd65d5f784d7d51a236a1b1f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/agreement.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/agreement.py",
+    "source_sha256": "dc00c5f04ba2fc40a2e58b8d67bc5c36b3b9290274085fbbe0a1265a1a8b6c0c",
+    "release_sha256": "fcacec414b86baabca9b3a1e1fff816885cb1290fe29cb75449aa4cf9b8e4117",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_evidence.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_evidence.py",
+    "source_sha256": "2d640dab3e74f4ec76b97db74c3b2d227519c18bb2383ad7b4be04ef5041c1b7",
+    "release_sha256": "71647eb0d2af37557f91c794b6b7c697e005ad69b7e0624de8a8f0696db70ea3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_judge_rubric.v1.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_judge_rubric.v1.json",
+    "source_sha256": "f8065006285d155516abcb6dd73aa839468c90677e8844a6a0f4f356e162b573",
+    "release_sha256": "3e7248fe6c6f489190545fad1b3e2a30882ee8762de3cf8277aae0b61bbeebfb",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_judge_rubric.v2.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_judge_rubric.v2.json",
+    "source_sha256": "98012da0bc6dfcba6bf3edc27d58c8d340b10379ec16ad4752a6c6d35ce6e022",
+    "release_sha256": "ec2954759ef66859985865a70045a57c385119ad517631ca7d338fae799a6357",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_judge_rubric.v3.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_judge_rubric.v3.json",
+    "source_sha256": "1ef365b8e87ed4a2941432dc243489672a972b263712025f144db5a029ebb404",
+    "release_sha256": "19bcaf6f81f0b96287a1d4ae0b2962ce93a75663f1bf3b69cc561c980760c4f2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_judge_rubric.v4.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_judge_rubric.v4.json",
+    "source_sha256": "dc39430b77f11bdffb66ad5ab4c0a3d50b30166f56d8990c0427f763d2ad6a00",
+    "release_sha256": "dc39430b77f11bdffb66ad5ab4c0a3d50b30166f56d8990c0427f763d2ad6a00",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_pipeline.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_pipeline.py",
+    "source_sha256": "6200dc3ccadbcfae021566525595e9b64fc50348320244b2ee9a925b4c22afb8",
+    "release_sha256": "d1abd9ec598deca9f659f37ee6229efda48f5bdbf383dac5346807c9da1b4d38",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd-smoke/export.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd-smoke/export.json",
+    "source_sha256": "b1e217b5dcee9513a1f35d107eefffdaae4dd308d3c5f58d2a44182fecccd677",
+    "release_sha256": "11548e8548656df206431511610d8973fe569f75fd54d4e9dbd0eac8f02514ef",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd-smoke/metrics.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd-smoke/metrics.json",
+    "source_sha256": "ae93e5795629c4e88d922688c0e1f829270eaac6b2dba06b8709ffbb3c4adca1",
+    "release_sha256": "eda6d803c74e3049dc042a674638ba332ebdc09f738f2b164dde77d58d90ea6c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd-smoke/results.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd-smoke/results.jsonl",
+    "source_sha256": "3ee38a44951c8aca0327509bc5960ae041d419fc98d1b9385752d3cfbf9917b2",
+    "release_sha256": "277b00df3ce2160c7a84ad871b78276ea71694fa98e665fd10b6348950993bce",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd-smoke/summary.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd-smoke/summary.json",
+    "source_sha256": "5f1f036c86070104c379733fd1a5f4abc6bcbeb5d07ffeb561061945e79f2b27",
+    "release_sha256": "78e1c877d7edc48fefc7be1b0d0054a3719e72cc1f06da60e4059b20ef06ca74",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd/export.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd/export.json",
+    "source_sha256": "e45301fbe496b57c278fbc58526b15adf9b06e76b373ec7082bc54d381fdcdd5",
+    "release_sha256": "02c50b0a78f2d09c880b13a44317dd19f3334c8ebf1279f8fc50bdb0c0cbef74",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd/metrics.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd/metrics.json",
+    "source_sha256": "4a624c630ade217c8aff1bf6c62af2abc760bce49240c44cbe36d10f6b111a35",
+    "release_sha256": "1437c2392d7381ac008a2c114e8838d15db6b6083653aa5b7f35b7b5538c81cc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd/results.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd/results.jsonl",
+    "source_sha256": "05b27854231bcc9e9eb15961a6aa45f244cd6ead7feca1a5b8ea27c05dce35f9",
+    "release_sha256": "713fc2b6f8d3af8fafe49be7a0d90569064c33fd2fb6e9959ab1cce5e31dc508",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-ecd/summary.json",
+    "source_path": "assessment/ecd_research/heldout-v1-ecd/summary.json",
+    "source_sha256": "c548fbb8d0b2c4a173ffa91c6d3e87e396f8e8a0d519a4dee886f4cfcf8e5c71",
+    "release_sha256": "f2ba5892ca4d3dfceb3b187708e34a1941315ff99fe0eca4594c03c316254629",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy-smoke/export.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy-smoke/export.json",
+    "source_sha256": "d7fb350f76883a8262eb9d5f60fb237ea42e29820df176345048d290c5edacb1",
+    "release_sha256": "13a7c5a0a1c497bac667457d4694b395a23530c64cabeb40fd55a6981e97ff68",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy-smoke/metrics.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy-smoke/metrics.json",
+    "source_sha256": "afe99642265c00ae71f4b727422d1967f15c2582069ecd94565e340f5764bc76",
+    "release_sha256": "e63aa33d113e0a05a44d570d5ad393ff124178474f4162e052f1241d430a31ce",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy-smoke/results.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy-smoke/results.jsonl",
+    "source_sha256": "af0b924a45a59bb1d9f30da21c03646ce54966bb4f584d4dc614f58e3f9649ae",
+    "release_sha256": "2b70c08dbb70642843ff0b62a8347be3ba202cf8e69eae8a25b2e3f9d0b40ef1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy-smoke/summary.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy-smoke/summary.json",
+    "source_sha256": "c0a49fd5faed8493af6a1c107d6238404d3844206695f7dfcaffc8a3159549a0",
+    "release_sha256": "5b84e5ba7c40cc12e68a6d0048c5961e27fc14d757f53240580877d10560074d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy/export.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy/export.json",
+    "source_sha256": "53adcbc4ee7511ef62e5ffd48cf26fb79e18a037f1e89024eef434ab70ff2326",
+    "release_sha256": "152bb30c972f0881d5a9b3cc37109cb1a25e18c63d56ce72e0ae7bfb34baa381",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy/metrics.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy/metrics.json",
+    "source_sha256": "6e1b9367a8e39bae7ddd40f3d4cd56b0541b71ee497e29e84fc7295183ccccdc",
+    "release_sha256": "c67fc112f123eb1d97bf70d77fb522a24d65463f794924b0ecd41b8639cf74eb",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy/results.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy/results.jsonl",
+    "source_sha256": "9736794d3877ef9437ccdc23d0c375eccdd90b906bfa29e023c946e63a3c2d6a",
+    "release_sha256": "bbc7d7b69f2c8c2dbe34d97df6c0066fc8dad7d923cd9baa4f82a315c13197f8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-legacy/summary.json",
+    "source_path": "assessment/ecd_research/heldout-v1-legacy/summary.json",
+    "source_sha256": "415dde04ec28d49d039d84875230403d703fb0fd580a3a650c687d52bef3637e",
+    "release_sha256": "e5429f1af57872ac06f36c2c2f7311ba2fe031d496a1d59efba4dec061f66435",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/abstention_ratings_main.csv",
+    "source_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/abstention_ratings_main.csv",
+    "source_sha256": "7510a95b985dec0839cea09be72ef040d8e03f4eb00c11d7a1cbb93edfc56e97",
+    "release_sha256": "88103229d6392d067ffdbc4974782cc28475d90f7640bd21e23233744e236f45",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/ratings_main_rater_part1.csv",
+    "source_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/ratings_main_rater_part1.csv",
+    "source_sha256": "17182a6284b37df50c783df3136539ddbe0a066d3827b1ac85f8ed766b4dff1f",
+    "release_sha256": "f06ee960b868e371d0d2f81bdc07a0f1231812eccc7f82aa91014a3c412d7a5b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/ratings_second_rater.csv",
+    "source_path": "assessment/ecd_research/heldout-v1-review/distribution/_received/ratings_second_rater.csv",
+    "source_sha256": "13d8a4a31c475296c93e8a997f8d052402fc8f5b9c379f443bec311174dfca65",
+    "release_sha256": "0c64a61039c5ac6f575d3a789b168d74c1279c4e566058dc2b36084f400208a0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/merge_record.json",
+    "source_path": "assessment/ecd_research/heldout-v1-review/merge_record.json",
+    "source_sha256": "b030363c2b4f2dbb8eb9df3d88834d775a90f688f8446dca1c1f76adf9819426",
+    "release_sha256": "5c4a53deb5e1aebfb218924fcf4bc3e94ebad2dcc2c9125b05c4721a92276473",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/preregistration.json",
+    "source_path": "assessment/ecd_research/heldout-v1-review/preregistration.json",
+    "source_sha256": "af6aaccb28f12a38670ba28610a81d48f872d828ad439b7fe4fa154d79113f13",
+    "release_sha256": "83f27286722386bbe057b324ba136ea4ba59bff60b38265a1a1c178a0d18d159",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/review_blind.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-review/review_blind.jsonl",
+    "source_sha256": "561a4c6ddaa9cc68839d9daab64dd6d1e996e9a03e38e844f73c7f12dc3f209e",
+    "release_sha256": "b5bbe18065b55fe5b55eb377bd2ff92a6559fad260f39eb0dd62af1b1639d824",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/review_pack/abstentions.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-review/review_pack/abstentions.jsonl",
+    "source_sha256": "4e4ef6b752584d22bb1997aef66d5c9034b52cd92232cd11eea0b7446ae615c8",
+    "release_sha256": "c7d30219b812783330ef1136136ca89a7bff5952d9bdc489029751e81527688f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase1_items.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase1_items.jsonl",
+    "source_sha256": "f3d0119f88a4d3a5a5aad3e018fc2b47f9a2b0eb39b2c475431983acd55e9daa",
+    "release_sha256": "d28904df76101f0602783de646f3a77d068a8351af9bfe66206ed31b2ead74c7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase2_context.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase2_context.jsonl",
+    "source_sha256": "6a56a990c9ee14e54bf3df971eb3af6db41afa8f61cf8f6be169ddcd4f490cb3",
+    "release_sha256": "08e0d60446403b159c46d6be4ae5d1e0e75ef987baa32dd9f23a52f6ac3c6d85",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase3_key.jsonl",
+    "source_path": "assessment/ecd_research/heldout-v1-review/review_pack/phase3_key.jsonl",
+    "source_sha256": "604af528bba47788607468af462cc3e3b10719f8497a1cf20deb2f23b6985263",
+    "release_sha256": "9177238e3fe2c035baf57ef621ebe775a8f39f6fb49c983fb5516fcceeeadca5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_spec.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_spec.py",
+    "source_sha256": "d91fce641df7eafce6e839ac7bec9ddb79227c9a0497951f5e90245adf3f226f",
+    "release_sha256": "8484f16dd347dfacdb197677f8e937327ad26abf8986b534647ea6e0c2dfbcc9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/ecd_task_models.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/ecd_task_models.py",
+    "source_sha256": "fe8817c3a49eeea91692b6c8fd92964844bcd9e2f356fbb527b86d93c8dedb74",
+    "release_sha256": "d6e0381e757367200d1461eb56e634c0d9b8105b88d0a7f3541bc47fedfb5c10",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/foundation.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/foundation.py",
+    "source_sha256": "2817b33076be374728b73e5be8e9989d6341fb8ff538bf9fadb4ba8ec7d88701",
+    "release_sha256": "ae192bf604ebd1cede87c219136f977d5c51635ed22e1e45deadd2345b1b670d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/item_review_rubric.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/item_review_rubric.json",
+    "source_sha256": "d821318d18b84135f611c1f97e51703b57f0376999721191479be3aaca2119d4",
+    "release_sha256": "a75e203a77025f7aaeba0a8d22dc01624b3dcfb09ad3f7c69e88362d624d6f0e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "assessment/pretest_form.template.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/assessment/pretest_form.template.json",
+    "source_sha256": "c9026b6f66d18006a5f7b061ad70622c23413cc72cd62f11e4ab5021ff3cea02",
+    "release_sha256": "c9026b6f66d18006a5f7b061ad70622c23413cc72cd62f11e4ab5021ff3cea02",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "auth/__init__.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/auth/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "auth/admin_google.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/auth/admin_google.py",
+    "source_sha256": "568764264fd891c21809a2dd7b7f064e67fe027deec7d46872428b9e5471d447",
+    "release_sha256": "bad744e4d26427f8f851646cedd59cd59e86d106d3a14a5e291883e001642105",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "auth/deps.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/auth/deps.py",
+    "source_sha256": "99cef3097f9957d50322f27a87b0caa243ea7abbb20f4e55bd1c71429d4404ea",
+    "release_sha256": "1a709b907945de96aedf9dc17787acfc876d3e6dac9c4b2d92736954d5b89f33",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "auth/service.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/auth/service.py",
+    "source_sha256": "68a10f97ea684578a980e31c2b74a87e9660677144fd8367c1876913ee79ed58",
+    "release_sha256": "7815aedda4579f875b701d0524c2ab388dfcfede7fc854a72a6689c26d8b2005",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "auth/store.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/auth/store.py",
+    "source_sha256": "78a593ab02a72d649619a9723c40fc02c68ecd20add70eaa5f46a7a3e0907959",
+    "release_sha256": "607286c580a4bc65dfc87b53eef3d37158c0d0fba19117663d894963fba67667",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/approved_for_neo4j.jsonl",
+    "source_path": "data/approved_for_neo4j.jsonl",
+    "source_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b",
+    "release_sha256": "fb935cc4555d5a5a4053a86ee914558c163282f3ba7402a4137a0c89c19c39a3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/canonical_nodes.jsonl",
+    "source_path": "data/canonical_nodes.jsonl",
+    "source_sha256": "09a6ad98402c96a9ff5cada313f1d2a6cb0596f02cf1e069006af4a504174337",
+    "release_sha256": "ab7f41866cb4b960d664c1d1cdc3c4f0a71ad08bcb9a05788634e09eb5a931b0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/canonical_relations.jsonl",
+    "source_path": "data/canonical_relations.jsonl",
+    "source_sha256": "7f808d92ff057cb4781f13f31d5e273cbd60b5ce0d63012aacde54e01c93f70d",
+    "release_sha256": "e75b78cb8de1791887a60277a06d11c08ac3fc4d2e274183c3f901c90e79a46d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/chunks_pilot.jsonl",
+    "source_path": "data/chunks_pilot.jsonl",
+    "source_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+    "release_sha256": "70357132f5dc23e9396238fcb051aa47d8347cd154f94b1604315d35a47d375e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/extracted_raw.jsonl",
+    "source_path": "data/extracted_raw.jsonl",
+    "source_sha256": "469c85e875879ec93d2d4fe80d47a7db57b0134732fc8b74b2c6fcc5b1525f32",
+    "release_sha256": "481680d6802ee65198565f50cae42054ee1c5d6148a116fb319f488280bb7ed7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/gate_passed.jsonl",
+    "source_path": "data/gate_passed.jsonl",
+    "source_sha256": "79d1b7c215210ebe3caa69c91a0e883f2454985e2e910cef1865ab98c17e54ab",
+    "release_sha256": "def7a1126d0cc10bea4eaeafe4efc84328bf35ba6da504e6fa521fd8cd7d0b0f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/gate_rejected.jsonl",
+    "source_path": "data/gate_rejected.jsonl",
+    "source_sha256": "7e5282e079eea5144eb96ee7fd02ea33a7a29344488191f452a49b8608dda816",
+    "release_sha256": "f30b9e401e41ec525d0b058aa00ac4dc7e2f0f992c0f1eaa86541bfc1ba4d35e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/judge_passed.jsonl",
+    "source_path": "data/judge_passed.jsonl",
+    "source_sha256": "c10726878227f5814fa3eb53307464694cd38c891df25c8b31b65d159c196bca",
+    "release_sha256": "b6232b3b027db5774bb806e8802dba74f064605b0ae75a10cea82f39310fca92",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/judge_rejected.jsonl",
+    "source_path": "data/judge_rejected.jsonl",
+    "source_sha256": "6201265fd22197e04adbb8643adda8860c6a2ce3d6b6b85e9aa1f9ca07585e4e",
+    "release_sha256": "916b7dc3d0f8b8e94e4c22f28d0760b6f3903969cce17170d41a4014205b2290",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/structural_edges.jsonl",
+    "source_path": "data/structural_edges.jsonl",
+    "source_sha256": "f2e18bee8a24e0f6021508f4dbe1b084cbdb3aec8b81083e2c6c219bb6c92e65",
+    "release_sha256": "62ce9bb748b220896e1a0be0e192176272b21fb51d3d73a051e3356f944d77b9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "data/swebok_structure.json",
+    "source_path": "data/swebok_structure.json",
+    "source_sha256": "8c1ec1e6b6e99ef180fdb2122024492321c708e4fcdbd778ed38e2b291b389c5",
+    "release_sha256": "f5e1cbd50cbae33bc09ac72a9dd4284f3acf4c957d3e687fee17fcfd884a72d3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/bkt_threshold_study/run_record.json",
+    "source_path": "eval/bkt_threshold_study/run_record.json",
+    "source_sha256": "6708e34b3c82a3ce1808e5c85d5b04e232748ef3218c94c1205dd840a84d2cb8",
+    "release_sha256": "670dfe77d0ee527dfbd460fc47bbdaf569570fa141fe3bc94d2dc598f08c9b8b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/bkt_threshold_study/tables/feasibility.csv",
+    "source_path": "eval/bkt_threshold_study/tables/feasibility.csv",
+    "source_sha256": "f1890c52b1bbb72ad0d8bcb9d8d42db3cb82b8ef0be8e329cb2dc40a0348909e",
+    "release_sha256": "f1890c52b1bbb72ad0d8bcb9d8d42db3cb82b8ef0be8e329cb2dc40a0348909e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/bkt_threshold_study/tables/sensitivity.csv",
+    "source_path": "eval/bkt_threshold_study/tables/sensitivity.csv",
+    "source_sha256": "af702c8c29ab6d1e9d12082327c705baa76f8a5499a6903678a8e5ac432d1446",
+    "release_sha256": "af702c8c29ab6d1e9d12082327c705baa76f8a5499a6903678a8e5ac432d1446",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/bkt_threshold_study/tables/simulation_main.csv",
+    "source_path": "eval/bkt_threshold_study/tables/simulation_main.csv",
+    "source_sha256": "eea91acbb9eb39a45f387b25b8192bb00ab1d0205b725767b9ef5e3b952cd0a9",
+    "release_sha256": "eea91acbb9eb39a45f387b25b8192bb00ab1d0205b725767b9ef5e3b952cd0a9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/bkt_threshold_study/tables/trajectories.csv",
+    "source_path": "eval/bkt_threshold_study/tables/trajectories.csv",
+    "source_sha256": "2a027bb5d4e15bfba8949d72cc966bfe2a54ee5ab065ce9fc1df7b7d95dddce8",
+    "release_sha256": "2a027bb5d4e15bfba8949d72cc966bfe2a54ee5ab065ce9fc1df7b7d95dddce8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/cost_ledger.py",
+    "source_path": "eval/cost_ledger.py",
+    "source_sha256": "6258510568823b817f4ecb94a0b3998e62f0c3d2be478e88a18e2a82d009ecda",
+    "release_sha256": "d9f1061b419d2b3e30b6d082ef9a37aca111f87b2245d9e8fc0e581e5aca68a7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/a1_paired.csv",
+    "source_path": "eval/mcq_heldout_analysis/a1_paired.csv",
+    "source_sha256": "3747963ea7f4e1087ec714d522b7c9bf84f23375f81a0ad6d862af0d39717666",
+    "release_sha256": "3747963ea7f4e1087ec714d522b7c9bf84f23375f81a0ad6d862af0d39717666",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/a2_no_gate.csv",
+    "source_path": "eval/mcq_heldout_analysis/a2_no_gate.csv",
+    "source_sha256": "8fbfe932316ceeafb194b4868935386a2afe77294432ccd48b8e874457d41d9c",
+    "release_sha256": "8fbfe932316ceeafb194b4868935386a2afe77294432ccd48b8e874457d41d9c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/a3_no_judge.csv",
+    "source_path": "eval/mcq_heldout_analysis/a3_no_judge.csv",
+    "source_sha256": "c1e3b8a71e298d6b9698b15de6fc0844f51536a8535258efc554f9279931b127",
+    "release_sha256": "e769eee03e57ce3beb0a6783dc797173d96494e6b5a8f0f734c81bf2cbd6b6dd",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/abstention.csv",
+    "source_path": "eval/mcq_heldout_analysis/abstention.csv",
+    "source_sha256": "6ffd68c20d75093954351b854b2432f010500ce7a0e7a1e9f76b594757503e44",
+    "release_sha256": "742eefb28f3eedd0913bf774f3add82537a1b9383b9885d541846e3c097c3512",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/acceptance_by_arm.csv",
+    "source_path": "eval/mcq_heldout_analysis/acceptance_by_arm.csv",
+    "source_sha256": "ca147a8a75c71840166e2079d143779b122b68ca9434ed3c4483e3ca50c9a7e1",
+    "release_sha256": "02b4624c4038c06b67ee9670930736766cfa79e7fad0938880d3e90da8f2249f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/agreement.csv",
+    "source_path": "eval/mcq_heldout_analysis/agreement.csv",
+    "source_sha256": "fe038e52ccf4e907b8d903210cc1febcae0ae21f4fe7314bdfcdf66f71e3ad90",
+    "release_sha256": "f83ba1ee2cb12fa39fd498872edb08d9087b7ad860f367533dff66cccdc1b6ea",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/judge_key_disagreement.csv",
+    "source_path": "eval/mcq_heldout_analysis/judge_key_disagreement.csv",
+    "source_sha256": "dea9fca7d9273d49762f5055356a4e3527e7a257f5b9475644291184c3d9f3a7",
+    "release_sha256": "c674517652780012a6fd5b28446919fd80530e10c515950ebc76e3c8b5c8e93a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/step1_key_match.csv",
+    "source_path": "eval/mcq_heldout_analysis/step1_key_match.csv",
+    "source_sha256": "b832367ccc47ae815f9744c1c40799bd604c7b90631c25b05e98dbd8a195d0ca",
+    "release_sha256": "908a4e0b161674093845821237000f23c53d15a65ea024adbd2ac8704b57a1b7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/mcq_heldout_analysis/yield_by_cell.csv",
+    "source_path": "eval/mcq_heldout_analysis/yield_by_cell.csv",
+    "source_sha256": "9dcb976019bb8a9349dbecbbe1393763acae2f0a966531b12fb08968410ae356",
+    "release_sha256": "9dcb976019bb8a9349dbecbbe1393763acae2f0a966531b12fb08968410ae356",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/__init__.py",
+    "source_path": "eval/retrieval_testset/__init__.py",
+    "source_sha256": "45cd51ac9dd478d7a3400930fa78c2a9f891dbebee5f8aa4bf3ee03ff4ebc2e2",
+    "release_sha256": "f9ffb35c7dcdf66cbe16dbef03e5f2da6ea99cecd0a31e100120aeaeab3c543f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/agreement.py",
+    "source_path": "eval/retrieval_testset/agreement.py",
+    "source_sha256": "39f68e7a88da0f11d4429bac508c5e7eb077d7678b180d2bd5797d899205e768",
+    "release_sha256": "1518574354bb1d3ef668ccbb47e4441337656b84dc1cd13b329ef73f9d3cf8e1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/completed_manifest.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/completed_manifest.json",
+    "source_sha256": "3c3073dd8c53955e54bc2feff874ed5ac6e2708e63a97a7c919df288fa7fcea2",
+    "release_sha256": "3c3073dd8c53955e54bc2feff874ed5ac6e2708e63a97a7c919df288fa7fcea2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/costs.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/costs.json",
+    "source_sha256": "625c05c4fc4c3b8999404da290225edc75d2ab252ef6abc4697c5e8a790ceedf",
+    "release_sha256": "625c05c4fc4c3b8999404da290225edc75d2ab252ef6abc4697c5e8a790ceedf",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/development_selection.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/development_selection.json",
+    "source_sha256": "6ee8594ae0d0c272bba7f146478ba8b8f5c0fa91075cb8cf81dda35d3e16edc5",
+    "release_sha256": "6ee8594ae0d0c272bba7f146478ba8b8f5c0fa91075cb8cf81dda35d3e16edc5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/embedding_manifest.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/embedding_manifest.json",
+    "source_sha256": "e217a0540722aae525decb3c7f8d4a2e93aa479a932c2987a65220d56f20e403",
+    "release_sha256": "e217a0540722aae525decb3c7f8d4a2e93aa479a932c2987a65220d56f20e403",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/frozen_config.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/frozen_config.json",
+    "source_sha256": "013689a7cbe9b8a706ec800090526232599a5af1611f5ac9ae823cb8cdb17e43",
+    "release_sha256": "013689a7cbe9b8a706ec800090526232599a5af1611f5ac9ae823cb8cdb17e43",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/heldout.started.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/heldout.started.json",
+    "source_sha256": "808b2563b0e6279c6ec7de42a47db6f80f3108ceefa9a9c31dae41370c7bb60c",
+    "release_sha256": "b356b677ded85752eda6fd35fd59d001e95ba83cdbaa6570ee252cf15ab1c2d1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/per_query_diagnostics.csv",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/per_query_diagnostics.csv",
+    "source_sha256": "9be0394b71ad139a826b9b84efba58c89d11d35e812bb4a36844b9e2c6e9f357",
+    "release_sha256": "6ebbe7dab777c3823af0db527f61f5bb43cda76b609c16f36c35a0a95faec288",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/queries.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/queries.json",
+    "source_sha256": "e9a058a5864e6248b995a05776089fde42cbd85c4c5cacfed4c53450f748a4bb",
+    "release_sha256": "fa689c8138c6261dcdc88110d45a309ce4806547e42b49f8730a7c6e17771ad2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/results.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/results.json",
+    "source_sha256": "40d892a5fa6e8dc77f327e8a4cc44d6c4673c66cf21c6c86e0d339a16ff6c793",
+    "release_sha256": "40d892a5fa6e8dc77f327e8a4cc44d6c4673c66cf21c6c86e0d339a16ff6c793",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/runs.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/runs.json",
+    "source_sha256": "ad539f362c32d27ba44ef2af5d308cb375502ea5a2ac1240500f14a7d84a4fa7",
+    "release_sha256": "ad539f362c32d27ba44ef2af5d308cb375502ea5a2ac1240500f14a7d84a4fa7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/snapshot.json",
+    "source_path": "eval/retrieval_testset/artifacts/v2_a10_pilot/snapshot.json",
+    "source_sha256": "d1cbb4097e674201246ab65857eaf26703cefa45856e314c6257dda330254089",
+    "release_sha256": "d1cbb4097e674201246ab65857eaf26703cefa45856e314c6257dda330254089",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/audit.py",
+    "source_path": "eval/retrieval_testset/audit.py",
+    "source_sha256": "62ebf9956e3706f5b6fc48fcfe998c91cb52dc4cb920b8794f67bf1e6b1a200d",
+    "release_sha256": "cbc4b60ca6dc228b65c03655c97bef5a4be4c95af222f6e35b15eb6773eb3c78",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/core.py",
+    "source_path": "eval/retrieval_testset/core.py",
+    "source_sha256": "41298fd23c19599f29dcbe6daac703f2bb75ef38e92961baf814e54841af789a",
+    "release_sha256": "9cb2232491ba4801b52aa9398f04568ef4038415c0dc1ace0a2a570487f7f007",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/development_audit.py",
+    "source_path": "eval/retrieval_testset/development_audit.py",
+    "source_sha256": "b0b9b5e60c746e7e0348c39539bfd09873e87f184bddb41f21064c9cbeb6b435",
+    "release_sha256": "62a74049341aed61ccd50edc34ff54b7302b77057b5859288e793e4fc0fd1174",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/dry_run.py",
+    "source_path": "eval/retrieval_testset/dry_run.py",
+    "source_sha256": "742384470e6b1436c39ac94b1236cc1800711dfc760947bd0345940e46ccbf07",
+    "release_sha256": "61e6abd47f10ee9fa8dfd0aaa0095a7d3c3466cb0846409e743103ee611e5c65",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/generation.py",
+    "source_path": "eval/retrieval_testset/generation.py",
+    "source_sha256": "9010c005d023a5c7e715d17880cc2f733cc4cc13d7b81288c9240670de28d885",
+    "release_sha256": "9bfc04f506a9fb37ace5b1b4edcc55941dfdd92c7f596019680ee9a8fd6e7224",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/judging.py",
+    "source_path": "eval/retrieval_testset/judging.py",
+    "source_sha256": "97d43ba5207a22782c4faa56fbfbe7dfbfe780ca0012d8991e363e96a96950fb",
+    "release_sha256": "6c8dd5790313a8bbeb8fbc090f50b6a3c43d4b1cf432aff55c26c5da372a45d0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/metrics.py",
+    "source_path": "eval/retrieval_testset/metrics.py",
+    "source_sha256": "8606dcbd17d5c843b91a331f6adc541f63ae798852c6219e0bed6b52ae9bc515",
+    "release_sha256": "c15ba3451f9b3c28c8483616ef04f1737999349aa20101c01844e341c82e205b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/mock_run.py",
+    "source_path": "eval/retrieval_testset/mock_run.py",
+    "source_sha256": "761181899479f3d6667d31e32484c85ab17fe90c0689097019f51df2a0f13d81",
+    "release_sha256": "2e956581096972c9d1d77e62f99b3ef76012778aed3bea35519915828db0f5fe",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/providers.py",
+    "source_path": "eval/retrieval_testset/providers.py",
+    "source_sha256": "9a75fd0785cfbd23092417fb289f6875cee7a8fa8e882ec3eb14c3fc0a3b685f",
+    "release_sha256": "12c0c53933ec288a940f93cd08bbb6cb963e6a8b13bb6f7a55a39eddecd866a4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/ranking.py",
+    "source_path": "eval/retrieval_testset/ranking.py",
+    "source_sha256": "aca878bab033cfaa8b7fbec1e9f435cf35943ffa5c68e74006997883f9c0bcd8",
+    "release_sha256": "d68508d64479667482ec84a94fe0e4f2a6ba92942df3df365ef30df6b86ddfbf",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/sources.py",
+    "source_path": "eval/retrieval_testset/sources.py",
+    "source_sha256": "8a30d1a31d6748080a3331b5dd22fd969b9f31470a2e54b5d9cb6659f90ab314",
+    "release_sha256": "4861b70f59a5679270ab517e6210fbca116b5288f748d9824c43c0afbb7afe83",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/stage_a.py",
+    "source_path": "eval/retrieval_testset/stage_a.py",
+    "source_sha256": "43f8d38c62494f56f0f85f1028fa72c0a676af77f56ff6ac48c52bf8137efc29",
+    "release_sha256": "b954e70fa37201c045b351e0614d3b3f2abc6685bbfc0dcda5e8a74153b6749f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/stage_b.py",
+    "source_path": "eval/retrieval_testset/stage_b.py",
+    "source_sha256": "74fa57d7d6aefc8233573cdb69ee59d92fa6495a49e5789f23e8050ff005dc92",
+    "release_sha256": "f0f490e3a37eedfd9223a226db6dc739b3552f995ae1ea4ca6fd9a27904c8676",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/stage_c.py",
+    "source_path": "eval/retrieval_testset/stage_c.py",
+    "source_sha256": "febd2fef0941fde2fe02e303cd7b1fc9dd38ad44d71b43e8caae1cd4af4d8f45",
+    "release_sha256": "8f9ae96798eb47891b173dad35db6c9d53c5376f8d1a5dc5f340064059eb3f36",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/test_v2_pilot.py",
+    "source_path": "eval/retrieval_testset/test_v2_pilot.py",
+    "source_sha256": "bd28674b8d53427b8690fc7c8c5ab10194f481407784f85239b8de9527a538c7",
+    "release_sha256": "664c98b73c8299d0caf66a80f81ac85a17b187d9025918b60fe9de558014196c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/test_v2_screening.py",
+    "source_path": "eval/retrieval_testset/test_v2_screening.py",
+    "source_sha256": "386edc95df1b68ceb505c4d48a19dc6cbd11a57def486d760881f8d47ca87437",
+    "release_sha256": "22a8062b2732800bf947b53b0f658d57dd43fa7de6c8c41e44f4ae5160375028",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v11.py",
+    "source_path": "eval/retrieval_testset/v11.py",
+    "source_sha256": "79db8f5ce7f182a54cec98ad2b1914a63305db0004a9dccde7d585e274c1cedd",
+    "release_sha256": "7d58b4dbe57e3c4393858cad718668957375e2c5ea08c5872d33b7e3098f13b3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v12.py",
+    "source_path": "eval/retrieval_testset/v12.py",
+    "source_sha256": "d79f5818c8318b3c88b32ea5a64d101d0a1822c8adb1a8308d65a0f8953c5b45",
+    "release_sha256": "77dc6b918d8e4cca5ea87bc4328e4429e4d81e66c98d16b0e383dedb3165489d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v121.py",
+    "source_path": "eval/retrieval_testset/v121.py",
+    "source_sha256": "943b916bdae6f7cef27edda11878e6ea563846bd398a9d3af8b1cb0b2e60b3ac",
+    "release_sha256": "11b4b36edd8091bebc8666c9204aeca4b0239b5918532eb14bb14f73fd8784de",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v121_freeze.py",
+    "source_path": "eval/retrieval_testset/v121_freeze.py",
+    "source_sha256": "3800693c32138f3b2accb708fac370a958edd89be5a0fbd3ef464f6722b8c880",
+    "release_sha256": "882517a2d50c675ae71472669b54d306a15380874020d076adc4d266bf05adcd",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v121_replace.py",
+    "source_path": "eval/retrieval_testset/v121_replace.py",
+    "source_sha256": "366453b9791f05fc97ae4baba1c6ba4e2c219abc77ae3d7bbe6ed41ffe48b168",
+    "release_sha256": "e3439481cfa083a1d77a8f569ef02915db9aab8ca0c76a032210a5e7caabb201",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v12_replay.py",
+    "source_path": "eval/retrieval_testset/v12_replay.py",
+    "source_sha256": "8b5873c6dddfe1bc5e02e0cedd2c66e78bf1f1017828b33dd154a3c5c28f7333",
+    "release_sha256": "79460e164e1ea8438930953d5afee4ef68485b0c4032e02399bde2c6fadcd47b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v2_pilot.py",
+    "source_path": "eval/retrieval_testset/v2_pilot.py",
+    "source_sha256": "e5ea3c7232d8ed08849c1564b1e17b32dcad50546270288e1dfed4cc5bedc44a",
+    "release_sha256": "d78b253dac8a338ea68d0b90ca985d2a0fb93a87087f83a00dc54d5ee93c5d6a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/v2_screening.py",
+    "source_path": "eval/retrieval_testset/v2_screening.py",
+    "source_sha256": "7648833cc83e79a110103d38efcac0332970f6ef245626ed171f2beee1b1541d",
+    "release_sha256": "82480c13db5298e016784ade7cb5ec1619f1e1530e9d5b21741264b4c84ea4fc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/retrieval_testset/workflow.py",
+    "source_path": "eval/retrieval_testset/workflow.py",
+    "source_sha256": "77f1c3ae0eea32a818d75afb6abac42629c6b98d9b9d16dca976b4e78654060c",
+    "release_sha256": "3fdcd90c10487bec2ad34587c5274ee24c77769711c46b3af6f9f694164d3053",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/artifacts/a1_input_manifest.json",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/artifacts/a1_input_manifest.json",
+    "source_sha256": "ee75de4e79e994ccaf73ca372e5560a20b06d6bbbb6a78a51657cb644bd0b51f",
+    "release_sha256": "ee75de4e79e994ccaf73ca372e5560a20b06d6bbbb6a78a51657cb644bd0b51f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/artifacts/a1_integrity_report.json",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/artifacts/a1_integrity_report.json",
+    "source_sha256": "0df892cd6b58c9e4f56d9a283d7322ed3ce3d7ac99fd5c579623187f638c3b40",
+    "release_sha256": "0df892cd6b58c9e4f56d9a283d7322ed3ce3d7ac99fd5c579623187f638c3b40",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/audit_a1.py",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/audit_a1.py",
+    "source_sha256": "ab7001f812685472fb4381faccdf1539d343b0078ad515fb1528379f78713fa8",
+    "release_sha256": "0c919bf3214ad9fc6e809c35513fdc22cff57deff63ce70ab613fbd30cf778bf",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/live_reconcile.py",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/live_reconcile.py",
+    "source_sha256": "061b76b61c942129395aacfba6c7d69473653328c398010fd02206c13913172f",
+    "release_sha256": "982b9a2d6e6715f9bbe0ed3d6284087bf5d8b12e2f66da7dc52bc7f7bb2d8371",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/test_audit_a1.py",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/test_audit_a1.py",
+    "source_sha256": "94054720ccb9f55e0871746d5260b72cd22d6792c6a6af0f65764a98e6494800",
+    "release_sha256": "0cf4adc4866b707e09da7e76b6a3bccc61d18598df15b0b19b818f6b54303b9f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a1_knowledge_integrity/test_live_reconcile.py",
+    "source_path": "eval/system_validation/a1_knowledge_integrity/test_live_reconcile.py",
+    "source_sha256": "9f10528ccdbf5f9c13103621f8c3dbc2d75ed0cff93ef0e28c7a9e358736c04a",
+    "release_sha256": "fe58724ed1a909bb8f2f6579853fe293b0c68af10e6925be2d3e995a0ccaa009",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_manifest.json",
+    "source_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_manifest.json",
+    "source_sha256": "945e8e24987814bde30b761a3bbed6c88a2f580f568698ef8ad4103e1c417495",
+    "release_sha256": "945e8e24987814bde30b761a3bbed6c88a2f580f568698ef8ad4103e1c417495",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_results.json",
+    "source_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_results.json",
+    "source_sha256": "0c4492ab83379b322a705e5c86ec7a4aeb551d0288f48b11286c4aa02647db92",
+    "release_sha256": "0c4492ab83379b322a705e5c86ec7a4aeb551d0288f48b11286c4aa02647db92",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_trials.jsonl",
+    "source_path": "eval/system_validation/a2_integrity_challenge/artifacts/a2_trials.jsonl",
+    "source_sha256": "be18a9cc85e0afd69257c04fc7bd44cb5d5aea5ea5c7c315ddfa9a45b5323800",
+    "release_sha256": "be18a9cc85e0afd69257c04fc7bd44cb5d5aea5ea5c7c315ddfa9a45b5323800",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a2_integrity_challenge/run_challenge.py",
+    "source_path": "eval/system_validation/a2_integrity_challenge/run_challenge.py",
+    "source_sha256": "5f9a2ae5fbee6ff90b91c6295fc0f26257c892404d732b868acf7d69dcd28d60",
+    "release_sha256": "99aa2acde26ca7439c9a3efe2684c3c7682868222ebfbd9a52491be620275030",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a2_integrity_challenge/test_challenge.py",
+    "source_path": "eval/system_validation/a2_integrity_challenge/test_challenge.py",
+    "source_sha256": "c9066f3fca62c00631a9a98f4c1f8224475aac74fb45013fa3e777f6a23fb73b",
+    "release_sha256": "61528655b465f198b0ffdc550aa42f973f2879c883366077a216d2183a6ca829",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a3_retrieval/consolidate.py",
+    "source_path": "eval/system_validation/a3_retrieval/consolidate.py",
+    "source_sha256": "e7d044baccb7dfd332710f1457246b98706b6e369fbae74a468dcefbf8554e0a",
+    "release_sha256": "4ac4ab079f176d1e2af9b0d60d429545a8ef4b170312165dcafdc3c2bcf5c0bc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a3_retrieval/test_consolidate.py",
+    "source_path": "eval/system_validation/a3_retrieval/test_consolidate.py",
+    "source_sha256": "796af6c03bb71ad9dc14ddbe387a3a89c5a07b0b5aff4421644ce0002e22950c",
+    "release_sha256": "a9fb3cbdeb3a526a18c19d6c2a62dd7663a65816abdd7687dce1a6f1061449d1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/analyze_t1.py",
+    "source_path": "eval/system_validation/a4_tutor/analyze_t1.py",
+    "source_sha256": "96bcce0b4e13fbf3dcb26779aa3865dbedb09d68cdf5932b517ad10fca0b4c9a",
+    "release_sha256": "bf15151029f7a908cce1e9d09f006787aac34569a2bff9ce86dfb8c392d2a6f6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/analyze_t2_human.py",
+    "source_path": "eval/system_validation/a4_tutor/analyze_t2_human.py",
+    "source_sha256": "b26755ec71667df14180a0c49ba2b4c96aef374e982b7b6c1003cdcaec14b4eb",
+    "release_sha256": "9249ba4ba42dc3b6f57655b6cc0bafef7b012a84aa7e58efe2ad77f23517841d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t0/benchmark_manifest.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t0/benchmark_manifest.json",
+    "source_sha256": "9ee13e4a955e767c8721accd57131a01c46b3319ffdc487f875af2a290e890ac",
+    "release_sha256": "510e8313807a996207802146ff25373eb6d3dfca3831f6b7fbcc6d5e564c5b02",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t0/freeze_manifest.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t0/freeze_manifest.json",
+    "source_sha256": "22cc1e0f03552deacb7fc6d6c48fdb34c0bea257311394ae8e6e564951e351ed",
+    "release_sha256": "1681dc62861f5a8fc67ee28ab58250dbec47865ac4cbe4394f9f53f7eed5db08",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t0/judge_manifest.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t0/judge_manifest.json",
+    "source_sha256": "ec2b4f797180c9c8b491b16d04f73dbd61f64785eea4ed54367b2d54dd5cf7dd",
+    "release_sha256": "34dd8db217171b288c61813a4e3f5b3653fdcb329058ce33fae7080562a9c748",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t1/outputs.jsonl",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t1/outputs.jsonl",
+    "source_sha256": "b253d563032150ca8b5efa50335c2c691316ab0b91ca7153a460ae40e09b4997",
+    "release_sha256": "daef0bb752bb4ec5cb21944dfc18bf2f70e69eafc7f58097dd058e2bd18e9d4c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t1/results.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t1/results.json",
+    "source_sha256": "1ab21e3c333c0418df1de6955b015a7f7ea1a1906ed757216ccdd247314f64a3",
+    "release_sha256": "1ab21e3c333c0418df1de6955b015a7f7ea1a1906ed757216ccdd247314f64a3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl",
+    "source_sha256": "3d1459c15da9670687070184a11fe9d5650105c2cfd77ec6b0fadbbdc66e50dc",
+    "release_sha256": "c99eab9d2ee8a97aad182e98c49b934b270e7d95d87e9601a9658186a5fc9600",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/judgments.jsonl",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/judgments.jsonl",
+    "source_sha256": "23b8c638dcd8a50c6d7e8e096ea3fc24614961c44273f306f25cabe97ed0b4d0",
+    "release_sha256": "f38c915ae5fe9dc7a420f8c9af974a5d39e77d971d0dae1feb843e3c415eedeb",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/panel_aggregate.sealed.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/panel_aggregate.sealed.json",
+    "source_sha256": "df5aeefd88f5109986c1560dbd17fed549b7984f0cfb80b6c88a2845a353fb8d",
+    "release_sha256": "df5aeefd88f5109986c1560dbd17fed549b7984f0cfb80b6c88a2845a353fb8d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/run_manifest.json",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/run_manifest.json",
+    "source_sha256": "80dc6e79e0d3b70cca3085504fbff06094d59e3c619d58b043d19f7d3bd8245c",
+    "release_sha256": "80dc6e79e0d3b70cca3085504fbff06094d59e3c619d58b043d19f7d3bd8245c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl",
+    "source_sha256": "6ce24354e368e7f49f4862a914ff6b85e456cb0e92feacc0b4bc215e36ba43c2",
+    "release_sha256": "b46f90d798bed1aee77e8a9059012bbdf1f575de01bbce8de5c261bba8b68d31",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/agreement.csv",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/agreement.csv",
+    "source_sha256": "66953d426b47d5468fa9d1095c673fc61dba60a794e0e0ad460f3bf09ced5315",
+    "release_sha256": "3e3a28521b78f40bf330ad76ad17d389733ece96e9648a2244638f68bb3883fa",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/human_joined_results.csv",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/human_joined_results.csv",
+    "source_sha256": "ad9474de1d941605a94cd5696278e97728c966aed03390f3e74fe3fbc670bee5",
+    "release_sha256": "3129562a2adc244ace72eefe31d3eaefae31082c90ab0f7be87022533ee49513",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/human_review_20_complete_labels.locked.csv",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/human_review_20_complete_labels.locked.csv",
+    "source_sha256": "ce6fa0e1e2bf85a1a04335bb51a3ccd4300ced38726e15cf1d5e16969fe5467f",
+    "release_sha256": "26859a9e69f9136a520643199cbfbf81d51b2cd6ea0f22fb5201c5dd79e4a011",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/panel_case_results.csv",
+    "source_path": "eval/system_validation/a4_tutor/artifacts/t3_human_20261027/panel_case_results.csv",
+    "source_sha256": "033644eda6d6108fb8be9298cb9d079edd9e57062ae640e5862dbc2c9f392f3e",
+    "release_sha256": "8481a1f8b5ca00cf8013a9988c0f06cf87df3f8718f6124e398da4df20534dc9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/build_t0.py",
+    "source_path": "eval/system_validation/a4_tutor/build_t0.py",
+    "source_sha256": "c5661cd233a225c0619d6c88e24abdffdb5e8a6255fa2042095ab15c06f195c7",
+    "release_sha256": "2ce524bc7bf1c9ef5dbde394e8e13ac81d13b1edec42e3a6c709a641ae1dff92",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/contracts.py",
+    "source_path": "eval/system_validation/a4_tutor/contracts.py",
+    "source_sha256": "a78586380974a9f8cebdea248ccd231cc8c7cce1d26b41e8eefa68e556dad26f",
+    "release_sha256": "5ce7142a75758eddd966388b2872db1c28f42708b1a2b886718127a059b36cf8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/preflight_t2.py",
+    "source_path": "eval/system_validation/a4_tutor/preflight_t2.py",
+    "source_sha256": "bcb673ad766300e7daef28b2bc01f1ecf9e0a1992928e1281019881ca9e99653",
+    "release_sha256": "ecee8c09e585389179f09f761bd57e167ebb6160afcb0acacf4bc18fb909c121",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/run_t1.py",
+    "source_path": "eval/system_validation/a4_tutor/run_t1.py",
+    "source_sha256": "867d28f2634561795f218f8f9a91bfbe558f014421a2a5e033f9850c7ee518be",
+    "release_sha256": "ee50a58754ed337501bb0ecf5ce038bfcca06dc290fa7e5cde08ca112c511cd6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/run_t2.py",
+    "source_path": "eval/system_validation/a4_tutor/run_t2.py",
+    "source_sha256": "41542896a17713daa0f9a0a2ba996f574602b15919ca04a1049b1dc7582f5239",
+    "release_sha256": "101988d4b19c09ce4bc756b4e5f449582d316b04251a09e3437db14575e23a51",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/t2_contracts.py",
+    "source_path": "eval/system_validation/a4_tutor/t2_contracts.py",
+    "source_sha256": "96e45c75b32dc56e5982dcbc83bc42214f00bcbaff85d05b0dc5222218801b97",
+    "release_sha256": "e4ab3c23462536446563566f9b97f3f471d206dcb9d5d21a2d014a60d3d198c8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/test_analyze_t2_human.py",
+    "source_path": "eval/system_validation/a4_tutor/test_analyze_t2_human.py",
+    "source_sha256": "2736d3745d4fa3fc40bc0880f43610175456aa18e3699bd49e95d20005fc4167",
+    "release_sha256": "18388c43e13aea14f5348559755bf7b668dd230b448f8a2b70e782b5435b951c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/test_run_t2.py",
+    "source_path": "eval/system_validation/a4_tutor/test_run_t2.py",
+    "source_sha256": "e92742e0b5a064dc754e4f3b834b2e4dda097d8a920801db2f92195653d2bfe9",
+    "release_sha256": "f48f38547344e2d586d477a15b5fe06345dc4174a9a73381d79bede7d61fc62c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/test_t0.py",
+    "source_path": "eval/system_validation/a4_tutor/test_t0.py",
+    "source_sha256": "32710609a3f334216c9fa60a9b04a46003f6df849a139cc8123707864a5824d4",
+    "release_sha256": "565c6a899c5777bb03a8e8368fc275dd355b9143d2f9546686a824859862889d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/test_t1.py",
+    "source_path": "eval/system_validation/a4_tutor/test_t1.py",
+    "source_sha256": "073b9381e2584fa2973748db9654d9f85a0f9ec283ffb16a1963216997cd1cd3",
+    "release_sha256": "29c03dda9f65c1e4570d9d89232e04019b4766da63b0b911ffec2ea98310bc8b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/a4_tutor/test_t2.py",
+    "source_path": "eval/system_validation/a4_tutor/test_t2.py",
+    "source_sha256": "24e99c934418a9569e08566e9c94130703be06b3128d099bc428a20efc33ee7f",
+    "release_sha256": "f4228037132611283e62a41ea83649c113c5de056d2c7d65e685d69767559d00",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/artifacts/v1_1_accepted/END.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/artifacts/run_20261211_191653/END.json",
+    "source_sha256": "dab413144b133cdea11db855c9e6eb82d38a388d8747aa85f40848225763ceb7",
+    "release_sha256": "89e605887192c77d9a940b84303066420190bb871975e0ac310cb7cd5d89eeed",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/artifacts/v1_1_accepted/manifest.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/artifacts/run_20261211_191653/manifest.json",
+    "source_sha256": "e19805b24228e2abae413f49101b9eb46f3f432b53aaa5e0a8a8eab27115bee3",
+    "release_sha256": "4855bdde2c84c65f3dbec94abebdeb1223a4bd225cd4043ba320f326ce4fabfe",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/artifacts/v1_1_accepted/results.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/artifacts/run_20261211_191653/results.json",
+    "source_sha256": "63231fa857c1b8f7ee05baca1bc69b50023beca99f694ec4721f0850fae7cded",
+    "release_sha256": "d6dae61e8e2903ccef363281294a6b0d18c2c96259546d164e37fd80a91f5ff8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/artifacts/v1_1_accepted/traceability.csv",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/artifacts/run_20261211_191653/traceability.csv",
+    "source_sha256": "3153d76e11ab6c19d8db15709f6b01cb4593778139a6a398481d53706d41c9e9",
+    "release_sha256": "3153d76e11ab6c19d8db15709f6b01cb4593778139a6a398481d53706d41c9e9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/contract.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/contract.json",
+    "source_sha256": "a6b43d0e4697abd7b4a77545137b558a8a54a8ae13af4f44baf7519d4816485d",
+    "release_sha256": "451c00cb044c145b5920430aebba5b829eb17b1366591fd200ae635ea48fb90d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/run.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/run.py",
+    "source_sha256": "6f46031e99696b26beac7c849795a77a2d4edf500085a78470f2c419123cd53f",
+    "release_sha256": "ce858b3405aeb15228c8211e207e313a05051f707968709f18716d405f3b3c31",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/integration_v1/summarize.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/integration_v1/summarize.py",
+    "source_sha256": "30799cdaa1e058e73014cfba7b7cdaaf49ffb07b33138a5ae930f2cd12d1a0d5",
+    "release_sha256": "a940074c9fe31c4db591089b0e2c6ceb8651f12b512f169a79dc79a495cf8b01",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/revision_v11/artifacts/accepted/summary.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/revision_v11/artifacts/run_20261211_191610/summary.json",
+    "source_sha256": "519f01fd31141e2f1b785ce6034791cf5a861592b2ace4de27bd48dada180853",
+    "release_sha256": "c904a702404281af9044519c29cd6027224c2736662a1ae29351fa22ab91375e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "eval/system_validation/revision_v11/regression.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/eval/system_validation/revision_v11/regression.py",
+    "source_sha256": "61bfd2db4352cb384c24dcb35be2732ed7419e463fb46063325a6e3cd1582b19",
+    "release_sha256": "c7bc0f8583085224f8d8a336700f3146e00b61779f1067419fdc36029ac65938",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "graph/se_kg_schema.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/graph/se_kg_schema.json",
+    "source_sha256": "46814a0cb4e1ed7fef6d1acea43349eea4dbef9d47519bf1f94cd0de7bc779ea",
+    "release_sha256": "2164a09f1ad1204ea6e39d88a90a0e3166cb0cd69670617c5984bcdc83470c9a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/align_leaves.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/align_leaves.py",
+    "source_sha256": "08f7e36e5f91c9bd3f817f91bc83b94f9980e8c24d341f06a9a0100fe674b938",
+    "release_sha256": "a874e4eacc225dfc6481cf93121b5598dfe2f551ca50f9c3611c77b4c2f7fc8e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/build_chunks.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/build_chunks.py",
+    "source_sha256": "7f0533f474e8add1d38acf05519f1b849f1b8a09298aedfa1f3bd00fe871bbf7",
+    "release_sha256": "378faa229c3126af4d82f94df14f74745af5d568cbe45e7f73a53d5f1de04dd9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/build_structural_edges.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/build_structural_edges.py",
+    "source_sha256": "7890753a68fe859f496d4cec9dbaaba2f482367e57439343151e9a936401ce44",
+    "release_sha256": "b62796b0d6b4a5d442eb4c7465bea91c213538f0f9ad3c7b3b1f8eb1026a6cf2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/canonicalize.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/canonicalize.py",
+    "source_sha256": "b8b7b265060b309a3e5e75762d9d4002b161070129267ca193fba8dbb8432d45",
+    "release_sha256": "a5e4c3c866216269aebde5709d97b1b23d738ba9e9f8c14113037dc984ddea05",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/dedup_cross_type_nodes.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/dedup_cross_type_nodes.py",
+    "source_sha256": "afd1894f7aab341867cd71094cbfce1bf65b55b882cfafa1db5800e8254c4ff1",
+    "release_sha256": "fc8dcd3e49206ac1a2e7326de5e08f41b832424f8abf2337724d9c8275b7b4b6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/embed_chunks.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/embed_chunks.py",
+    "source_sha256": "304de766a612f1b6c5ab42fbb8344a90066a2cbfcf94ab35eb61f9d8fc1a4cbd",
+    "release_sha256": "edf3091a79b5b3ead10b2990a2f9c778a69d580b9f36dc947fadd407245fd8a7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/extract_concepts.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/extract_concepts.py",
+    "source_sha256": "5b480a74523291c26f604bc8b3e0a8b2c16c0083b3609b5a6a8fd61aeb6e23f0",
+    "release_sha256": "e0bfcd960b1e39c999a35c0c23fab1dc8a6a95ddadf7edb4b20f9970f8cb1a7c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/extract_topic_relations.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/extract_topic_relations.py",
+    "source_sha256": "7258268b4078b3afb23cc03b89029fdb2c6196894a9e6407093f979868378104",
+    "release_sha256": "9aea6f498a6a3e719bb3bad2082a4e598acb1efe3aa3b4ab662883e86b241516",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/judge_pass.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/judge_pass.py",
+    "source_sha256": "d1c069da3b116f7e538edf3720eb2be7e4368a5e76bf0ae120551957ec2537ce",
+    "release_sha256": "3136beaefdba775ff8cd5b85aaeb335d32c5fefd338c49fbf36c3e73b3cbd2ab",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parse_pilot.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parse_pilot.py",
+    "source_sha256": "74cd5677ed42eec9928131d23cf84c0074d31853acbe8a42250c4f9f7f04f5a7",
+    "release_sha256": "903ae195cb58982367ea1e8de5de4203905b9b62610c93a5766ffd97820931e1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parse_swebok.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parse_swebok.py",
+    "source_sha256": "f1194c870b6bffe9aa8c33998aa85e9ff1b903c1ad3fc0048d16b0a1e9d5e126",
+    "release_sha256": "0bf64a3bce47bac10bcf0cc4cbdceb0054eeb9000a46231fd4fcd7f66b08750f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parsers/__init__.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parsers/__init__.py",
+    "source_sha256": "68a936b7109f58e67a9ee02e062d950dba573140e8e8323c3713302db6d1f0d0",
+    "release_sha256": "8e7863edbfcb558da5900d4cd2ac010fd2ab112f3a73b8303b68791a182be2fd",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parsers/base.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parsers/base.py",
+    "source_sha256": "6d0b40cefad68fca99aef6a048b91d8d38bf50cdfe6ee0761bbf079bac0f6c32",
+    "release_sha256": "74396beebcf953de8e90ebc68be5f07ac40787e21ec04b14627456aad78b63e1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parsers/landingai_parser.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parsers/landingai_parser.py",
+    "source_sha256": "37b1ed4c51465da3f8f07cd2a2b09e463fd12ea9d7d0b9112b532a2443ea0f03",
+    "release_sha256": "f0b428825dddcab50f5c3fe855dfe02837389071c0576db27830d3b09a9ddd78",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parsers/llamaparse_parser.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parsers/llamaparse_parser.py",
+    "source_sha256": "f5f9d343e3817a17e560e49b6462e248f5e7b91b579c82e041fc19828765e1d0",
+    "release_sha256": "dd1b63894ea578aa4eda97a51c693bbccdbff61c3f1d82f79ad5b6a0d2cd7a5a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/parsers/pymupdf_parser.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/parsers/pymupdf_parser.py",
+    "source_sha256": "b3b60b6658a0de3c276247cf1a22e886f9dfb447ee234e67bc3154e8f03dec32",
+    "release_sha256": "1787b6f0d85bf21a48b6bf67541a1fa33f6ba19d7d501fbfb8a34905dbc1f5a0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/provenance_gate.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/provenance_gate.py",
+    "source_sha256": "914ee042f6948d3cfc706652746716979c10994acf79af670da2a0dc074ffb5c",
+    "release_sha256": "f809a980ac6f5a3a2a3e8205be11941a033b91807fdbc0ace649413b846f4e02",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/route_items.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/route_items.py",
+    "source_sha256": "b08e01e1235d8b380080e71dd9d0ca328f3eb6ce3d08d0c5c7f668b94b505339",
+    "release_sha256": "92748359377a8413d5c0c0b62a351a0aef59ee7d3e80109847ca490e234f056a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "ingestion/seed_expert_queue.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/ingestion/seed_expert_queue.py",
+    "source_sha256": "0be387eb4809c8ad098d63e380fbc06b5528deae29f3291b409b62e5db9ad971",
+    "release_sha256": "3e41d5f51cb023e136bd805ad5cdbdf962ff28c20b6ec43c07aef7d983902d8f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/analysis_exclusions.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/analysis_exclusions.py",
+    "source_sha256": "9ae2201f2c5ae354a32f15c40a37b1c0021f578d6404449cbb2814c7c4df266f",
+    "release_sha256": "5e681a3acf0d18839b508f3c0d0a071532fb8e518a0c3c718d7badc973ed50fc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/assessment_forms.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/assessment_forms.py",
+    "source_sha256": "1943f482670f1e3b08bfedb0ff43c46fb16af5fb7d4e5c51340253da18e6ffdc",
+    "release_sha256": "ea67995b37ec5c00bec643623c4799716e2f0e9fa1375e18488cdd132fa58322",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/assessment_review.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/assessment_review.py",
+    "source_sha256": "ebc9c5549df7cc84c9deda8b81e9110a97b37207963617bcb58f8f9707473795",
+    "release_sha256": "c092661be744ea65259968c46183b0b2a8ce09b57195eb549de1819b744ca097",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/bkt.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/bkt.py",
+    "source_sha256": "8798b85363852b09651ab9a386100f6af9ce7087095d28e87cb3a1d509d98059",
+    "release_sha256": "c945b3a1de70642e4025321889d490ebeb25402f1433a087b2e63b960d0858f6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/db.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/db.py",
+    "source_sha256": "36e11cf90e6397cf9e71e6ac1fbd8637ddfa8d9f6598151557fff565e132e35f",
+    "release_sha256": "01ab072744b1352e04530fd6721df1369e137b14ba56b6699fb43445d86ebedb",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/flashcards.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/flashcards.py",
+    "source_sha256": "156eb1d4b833223050012949a3a791af52a573f5051ceb21b44c71101d728159",
+    "release_sha256": "43c1489ee9142e1e9f0fbf00594f474e8de1f458293fb4e44d4f551119bc71ff",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/history.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/history.py",
+    "source_sha256": "c3920cabdb020d67b29f8d818531dc6eab6ef657e12ffbb8ccf38c5d52df40c6",
+    "release_sha256": "9b5c76cbf04021a3927d67a03b0dec830321b8736c8e6002d2dbed63e82b40e2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/parallel_forms.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/parallel_forms.py",
+    "source_sha256": "b9686a5599d8e0157fdd42e5c358a53a51233542fa2cc7698c2cd061ca86a740",
+    "release_sha256": "548163ba457b30499201ec3638a112107bf873b2de3a3af8aa02bdeaeadaac13",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/policy.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/policy.py",
+    "source_sha256": "3b161d2c057576956ebae3d5aacf20e46d4835e7a422df03d3acb997b919053b",
+    "release_sha256": "269bf95fbc8b5a9073cc9f197ebd22b089bb77916f6df7f43779893b386559f4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/question_registry.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/question_registry.py",
+    "source_sha256": "3a73c6305aada6c11cca8b0655781d4756d9f2ff8d8304880b972da9dd6a402b",
+    "release_sha256": "581e24f75f8979ec17f0995f008707ad3baeb1e09206cd6344bd092ff0a4ad4c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/research_log.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/research_log.py",
+    "source_sha256": "994032d41e87cff8b532e12ed3c5f9ae85f456baa37cdc7307edba138b449566",
+    "release_sha256": "1fd1c000bd55123f58522d76d3d8a7f1077af81ed130d1f08e8910ec21e2c424",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/sessions.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/sessions.py",
+    "source_sha256": "286b8a778e819efc4333528deeaea0770414bf340994c529986f3a548e535232",
+    "release_sha256": "b6d57324fd5545f706b7747c8865253c2ccb25d2301e3d7f5ac1b953faa1c736",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/test_bank.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/test_bank.py",
+    "source_sha256": "17ec566472f6185c3e13febb000e754fb676a408ba0bd85ced12a20d9b700718",
+    "release_sha256": "c3e8a2aede09bd5eb7e5c6121939badb326277a0465e35af06720e83a671f466",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/test_runs.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/test_runs.py",
+    "source_sha256": "601ae75be8171cf9a45b1cb7a36581691ab2cd33db58171be29d6c118a9d73a9",
+    "release_sha256": "0e00ec095e69dee2853591291c4dd266245252ed35d0e095f89cc6ad26febcb0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/v5_store.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/v5_store.py",
+    "source_sha256": "5803db4ab87aa13fcc6777b7acfa747bb2cb9dd7c6e7265259a791ed37da1d73",
+    "release_sha256": "9a91e2a47dcb06a176f756d97d9ab0bcb89376646999a5362461724477376fb2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "learner_model/v6_learning.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/learner_model/v6_learning.py",
+    "source_sha256": "a46b21fadad05e9909249e5d59a0799c403e7268361c6b4e4688dc598464de1e",
+    "release_sha256": "3e25f993cf21a5dcb440337dc702b564dbe1eed3b442999e1618f5e8fc2d37fa",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/FILTERING_FUNNEL.csv",
+    "source_path": "revision_round1/paper1_revision_20261211/FILTERING_FUNNEL.csv",
+    "source_sha256": "0e98fc53386284cd7f12f646c0ec1a0e469f9790cf19b4b029fa86f6024dae9a",
+    "release_sha256": "0e98fc53386284cd7f12f646c0ec1a0e469f9790cf19b4b029fa86f6024dae9a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/FILTERING_FUNNEL.md",
+    "source_path": "revision_round1/paper1_revision_20261211/FILTERING_FUNNEL.md",
+    "source_sha256": "653cc649c0674e921bc3943b58f985e900d3f870b6ac864b6dab9ae35fe5a8a4",
+    "release_sha256": "02884bdac7e7c4c87aa92ac29df5b02781cf3942ec7f339e756d502b3d22b9c2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/V1_1_CASE_COMPARISON.csv",
+    "source_path": "revision_round1/paper1_revision_20261211/V1_1_CASE_COMPARISON.csv",
+    "source_sha256": "b9d41b78ffafe9dfd834db5d8ecb0718f7594edd0fd1da8a886f2610be724ca2",
+    "release_sha256": "b9d41b78ffafe9dfd834db5d8ecb0718f7594edd0fd1da8a886f2610be724ca2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/V1_1_REGRESSION_REPORT.md",
+    "source_path": "revision_round1/paper1_revision_20261211/V1_1_REGRESSION_REPORT.md",
+    "source_sha256": "86c1929a2b9e148ba3f9e5b79e25cae87264f7af7b83b2e454d593f3a9e0bbd8",
+    "release_sha256": "121d5d2b24c0700cd1ad82ca7c054e386a17bb23ae47902963dea946b53b8cb9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/V1_1_REGRESSION_SUMMARY.json",
+    "source_path": "revision_round1/paper1_revision_20261211/V1_1_REGRESSION_SUMMARY.json",
+    "source_sha256": "e4db1d4639cbefe764e374472eca8010d6413af2c6ca385d2a8d2875e8e18f3c",
+    "release_sha256": "6c7c44168e36089ae27588e301f1a4de8ac7d4f135d71923744b69919ee0002b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/V1_1_REQUIREMENT_COVERAGE.csv",
+    "source_path": "revision_round1/paper1_revision_20261211/V1_1_REQUIREMENT_COVERAGE.csv",
+    "source_sha256": "bfc2fdddd1c5e6125b0d4edfec21f5d4de8333a1269188742b4703f29d31fc88",
+    "release_sha256": "bfc2fdddd1c5e6125b0d4edfec21f5d4de8333a1269188742b4703f29d31fc88",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "reports/kg_audit_recomputed.json",
+    "source_path": "revision_round1/paper1_revision_20261211/kg_audit_recomputed.json",
+    "source_sha256": "c1e42e61aea9a85a4d938984f748297632d53a136286e46b4b8332bedb152eeb",
+    "release_sha256": "0df892cd6b58c9e4f56d9a283d7322ed3ce3d7ac99fd5c579623187f638c3b40",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "requirements.txt",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/requirements.txt",
+    "source_sha256": "e868e2d0984eea98bd02f654f539cd0c4385b0202ad0a32188eefb85f8a59ba6",
+    "release_sha256": "e868e2d0984eea98bd02f654f539cd0c4385b0202ad0a32188eefb85f8a59ba6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "retrieval/engine.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/retrieval/engine.py",
+    "source_sha256": "1b17672b00c5d3f344bc395afd2bd236efd6bd846712dd06a57fe3e9b1f2d462",
+    "release_sha256": "fd2bd61b3b0d74702ad1e336d6198095d5bd958ce2f746779e8e054dffeee29e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/analyze_mcq_ratings.py",
+    "source_path": "scripts/analyze_mcq_ratings.py",
+    "source_sha256": "25355a1cdca1229c0f42d8eff77453a04d0c46653b999cbb9f4138c8a9a5920b",
+    "release_sha256": "911fcfc073b93e7800840b1cdb19892cd2eb7dccbf684b9676850de5be12bbde",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/bkt_threshold_study.py",
+    "source_path": "scripts/bkt_threshold_study.py",
+    "source_sha256": "d20229d900ee3f4e4bc251980ba9533ab1370b01da9a9317ccff54412b7e3a83",
+    "release_sha256": "0f7664ab880cce9b11b11624538c896726ead38845cfb3f986479e40c0035328",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/build_ecd_reference_specs.py",
+    "source_path": "scripts/build_ecd_reference_specs.py",
+    "source_sha256": "caf4a9872a74a8f7e16bdfeb23aff667c45d69fa14362b648a77393ddf9681b8",
+    "release_sha256": "f369bd3af8da2763139a929fbe3b10e53c1d0c58045871697b1c5c59282b10de",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/build_heldout_partition.py",
+    "source_path": "scripts/build_heldout_partition.py",
+    "source_sha256": "ad856668d34b330f8de1b754542711c2f54a0a83d43808c4cbf099ca1abc1a8a",
+    "release_sha256": "d7a1a90ea4de95e3aaa90a6e6429523f3f9c7962e2c3a558bd4215d1c17dd6fc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/check_evidence_parity.py",
+    "source_path": "scripts/check_evidence_parity.py",
+    "source_sha256": "fcd0e6f33f9ea8cff514e77c9691b3d46f05682edf659201d0249cd8dafd29f4",
+    "release_sha256": "9b6421101971929771da2107d57ccc3603c067a6ee7835be027b2d52f4607bcd",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/export_ecd_research_run.py",
+    "source_path": "scripts/export_ecd_research_run.py",
+    "source_sha256": "59c3feb2b453166cdcd7ac40cbae3d15bb8c539a372422ff06af5333d999579b",
+    "release_sha256": "0d08e40e68dcf0b220b5b08b7e4523e668ade881476c51d04daa3a2cb2c314d3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/gate_audit.py",
+    "source_path": "scripts/gate_audit.py",
+    "source_sha256": "f7dffbf0228bf78a557ea0852546ac1661143de96c0dab7b8d405453e9276e3c",
+    "release_sha256": "f264b74c0e8f5aae2dbba5133dcd42e30d7097ed55544037a2ffaba4afc456a3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/generate_cypher.py",
+    "source_path": "scripts/generate_cypher.py",
+    "source_sha256": "1a2b4cd82049e99de1f1c076f019771808454e15fe92d722745623cf367d10dc",
+    "release_sha256": "6f1a9be814ab8b468a9b245d7fc758cbdcaee2334d269699e7f837ec1a9f1bc4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/generate_layer_b_cypher.py",
+    "source_path": "scripts/generate_layer_b_cypher.py",
+    "source_sha256": "41d4ead23c70a53e219984d0b7a694a3c52959ef7975d1e4094aa7c003ee9b65",
+    "release_sha256": "b576ead9a8e9aaa1befc8a4b90c7edf4911f9c4355fbeaf462ef6666d3de96a0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/generate_structural_cypher.py",
+    "source_path": "scripts/generate_structural_cypher.py",
+    "source_sha256": "c95601ef472476873f08a7b28024d7d45b8fb3df67f24f7b4062d1910459e701",
+    "release_sha256": "7ce4dcf4e1640ed82d703445e0b6cfae93f482d1ec2e1d33d19b7ff485720ddc",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/load_graph.py",
+    "source_path": "scripts/load_graph.py",
+    "source_sha256": "b2867de1b38e23d4f76da304edf9182d95fc2ca8cac3a57520b9d0b29fc40fb4",
+    "release_sha256": "bd17079d625f628df589068764c3b46a4f16a988752581ac78284005d7d3e8c4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/load_layer_b.py",
+    "source_path": "scripts/load_layer_b.py",
+    "source_sha256": "68e681459f89a7f9782082c378838c50b9138fa6c42743fdab5ecbb91c55ce01",
+    "release_sha256": "41232c27c549628d55f51cb5a10bd2409fa451d79523513738e9ba503f4ca0c7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/recover_gate_rejections.py",
+    "source_path": "scripts/recover_gate_rejections.py",
+    "source_sha256": "a0aaecabf1405f8f44049c91f54fcfcdfd49d375a618d76c6b977b63be570b02",
+    "release_sha256": "ebf6e99b3ff0e6fc6bacad8ee0b4b9c4902e7e5d0b27843357e8b1ace93592ae",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/run_ecd_defect_test.py",
+    "source_path": "scripts/run_ecd_defect_test.py",
+    "source_sha256": "0d07d438128c117c9e6d372486b97e8702bf5026c43ff545662e5e035ce1b220",
+    "release_sha256": "91155791875cb31efac982041aaa42e3dc9e74fc7274aadce40299e0228813f3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/run_ecd_defect_test_v3.py",
+    "source_path": "scripts/run_ecd_defect_test_v3.py",
+    "source_sha256": "674e07274c78b24246f005d9dd401bb5c24340338a06aa1f34380f0546783e94",
+    "release_sha256": "d3ba58e79a4acd20ab3fc5b8bad8217c135684af4176d9809c706be1e472ba7c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/run_ecd_research_batch.py",
+    "source_path": "scripts/run_ecd_research_batch.py",
+    "source_sha256": "2bbb12a7aed0002ca7cecfc0d536661d412917bf3f9d7f30663970907180ca5e",
+    "release_sha256": "1a1189151a6ca28e11169529710ebcd66ea0d4836af8648d670e0d4b856e9b29",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/run_parser_bakeoff.py",
+    "source_path": "scripts/run_parser_bakeoff.py",
+    "source_sha256": "0327e17817e01dbb1cc081eb05391026de1a62c876eb7f4013d541e9e9d5e6c9",
+    "release_sha256": "d885a28eb07549af4a28bf0e45dd253c507a4638e7a724fe07f6141023d0140c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/run_pilot_pipeline.py",
+    "source_path": "scripts/run_pilot_pipeline.py",
+    "source_sha256": "fd0e8f9680d64e911679d76508b190631797cb39ceffbaf855c3995f3696ae36",
+    "release_sha256": "9888834ef8c248aa57e8161086c21c5d21ceb4a67276df91c4009868cec812e6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/select_bakeoff_pages.py",
+    "source_path": "scripts/select_bakeoff_pages.py",
+    "source_sha256": "cd3efaf67bdb60466757e267a25c501460414831857c07ee46a11624fa72ff9a",
+    "release_sha256": "a7bba0762f681531fe568a2ae28014e234a570a5fbb9b6d17c8ea7bd6d14d450",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "scripts/validate_assessment_foundation.py",
+    "source_path": "scripts/validate_assessment_foundation.py",
+    "source_sha256": "5cc9f01b19779a465f6e58955a1af7290cd4cea3a2f6a44aef02c45206c17dbd",
+    "release_sha256": "7a15bd47847a0f04d6485fa3dcc9fee737ba2cf10dfa05e80a5cfa31e5e0cb6f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_assessment_foundation.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_assessment_foundation.py",
+    "source_sha256": "8c0fbd3ec8b2c2c016a4098c5a01bcdf712aa0c17585383583b01104f5a6fac9",
+    "release_sha256": "0ef070ec0798cbe32cf6ff93a4acce178f08b74d395c79e88d0af2eada4a2241",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_assessment_review.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_assessment_review.py",
+    "source_sha256": "70272b9c4e56592de3be298b8040572f86ae008368373df082590431140949d5",
+    "release_sha256": "ba005b9406bedee747d5180736a11255835116c641e9ad63b7a22ab3efd5c382",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_asset_eval.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_asset_eval.py",
+    "source_sha256": "367c1f03a994ea002bb3827e57071d6db5e2956c58ce0ae20263226a31867afb",
+    "release_sha256": "599a091c3a40cc612a93b5c01b33ea1dc9e95626b62bb421979b0b095329d23f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_bkt.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_bkt.py",
+    "source_sha256": "ebbe8660b3e7befea27376a2a0abc0508982cd8048dbad98a0ef7eb497244130",
+    "release_sha256": "83460ec3ff2db68c046865adad1e67661060d1704c96b8180c1864b3ce220b81",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_bkt_threshold_study.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_bkt_threshold_study.py",
+    "source_sha256": "780bae03790755b0a8481e0737b31a5f7c142d927dbfb7d3880c436a66b3f51a",
+    "release_sha256": "8600bdae37971812021b813bbb45dc2bf0d3227da12af582b208517313423055",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_build_bank_review.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_build_bank_review.py",
+    "source_sha256": "3346a516b78454276ad408389667f462ace0e781d128871af2bae5d4e166978c",
+    "release_sha256": "2ac1d0b037abb2a76ca51503dff85ee1fc48f98decb44f57bd984e230fe224bf",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_dev2_tools.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_dev2_tools.py",
+    "source_sha256": "558531b5bf0e140cbfa48250935dffe3db4d4d706be2b61489c77f9fdd83074a",
+    "release_sha256": "e7e72fa319ab20ad285335cc7896697b5710a9362d13d0781ee8b6cc5d4dbb9d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_evidence.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_evidence.py",
+    "source_sha256": "1162126517d51d9fb74c1220be9bc9bea66d74552aade71802c90d4cc303badb",
+    "release_sha256": "fd6504a3570e773393a6b8b333555fab42d856eb3c629431d834c7edf09a14b6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_knowledge.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_knowledge.py",
+    "source_sha256": "ca4f2dbd4d469709ee2e08abc28967b747e822d9ec2bdf7a406cb6d1b6ce95e8",
+    "release_sha256": "5974a1337763512a592cb3088529b7db3980cf5ea6b179da2f05964a7fda2305",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_knowledge_v31.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_knowledge_v31.py",
+    "source_sha256": "07a983f5e7c8caf151d03081bb795b6196e7d86031ffb8838e34f61526444cca",
+    "release_sha256": "97c090d89abc0644d9e563bb4d60b63eb7a437d3677b6441944289f3e7334088",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_pipeline.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_pipeline.py",
+    "source_sha256": "1b638a1c676bad8787f8110af6ad62b29c8fd7975834af174cd4e7d85903f972",
+    "release_sha256": "bc8a48d45dac6b037ee20b9a43123d797f4a8ddd3281eb86ad5be862368ecee2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_revision.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_revision.py",
+    "source_sha256": "bba851c5438e58d2e929b28089c7ebf722ce6db4eb02a45ed6f14761f86ff05f",
+    "release_sha256": "6b0ce2acd8692c726c67e785204d064278269d7b41442cd5084cf1b288b4828e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_ecd_spec.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_ecd_spec.py",
+    "source_sha256": "cbf02d22f792dd1c640aeedb8281977151552f137a22750a1dbcdae2a57ef2fb",
+    "release_sha256": "68f6bdf663ef4dcdc5550d5f01ea4fb09ec7c2d230125f6962e9b1db619ed978",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_entry_pretest.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_entry_pretest.py",
+    "source_sha256": "e7ccc77f2b6149c3eeea75062546fbffc8f770ed5ab2e66adfea12025e451380",
+    "release_sha256": "ef076a2bd6bf06de8ae41ba92a1ec084915a8a71e6a0d3a86c399e06c8245e21",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_generate_bank_items.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_generate_bank_items.py",
+    "source_sha256": "fcf5a588dabbff125c43b9f36f73cf1f598ff2b143cd7b217e5fa9a117680ec3",
+    "release_sha256": "006310fffd583246d9a49160c6ce7a6dcb19a9758d6758112304d9efbb542bdf",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_local_demo_db.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_local_demo_db.py",
+    "source_sha256": "0ed34748f714e4cce703e7d90f22129d3b1104217c5c7cf1dc34695f352584b9",
+    "release_sha256": "850fcecf5c752149a1c4752ee58df04e515c27498166773e1293b549d89ceb8e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_mcq_generation_trace.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_mcq_generation_trace.py",
+    "source_sha256": "26422b9abcfe93ffacd96a79df1454a6ae1fd1718503c4332ae85cec5d27950d",
+    "release_sha256": "74d5873f5e9a195df97beae8f57be028721206853c1d005c7f131c5e084f5b41",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_mcq_rating_analysis.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_mcq_rating_analysis.py",
+    "source_sha256": "af2834d3fbecfb9affb2e9be422bb06b0fefe518c28fe393b0c463b8acdc8c78",
+    "release_sha256": "fd1a6b4d3e5cc2ee3901bd7ec81cbef561c06a05e64e527875ee7f85b3678dab",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_parallel_forms.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_parallel_forms.py",
+    "source_sha256": "72ce7f0871fd08ba4f7cdb78479e67e583c158666605e4d6eff1d3fa8d8ea1e8",
+    "release_sha256": "68097fdc0a414875ca72b568efeb1072adcdd7c6571a1de07960706a22efa0ff",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_participant_labels.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_participant_labels.py",
+    "source_sha256": "589a0d83f8752eed22622f601d6794b783d8846d1509fed0e5b1e9a3ecd0eb1c",
+    "release_sha256": "2fcf134fc64e55620a89756afe029df76bf934fd24f9cf2662ed1d2475937067",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_phase5g.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_phase5g.py",
+    "source_sha256": "4fba3ffa568aa2859ea5e8c123a4f6ee156424a5848e9561c9fb779a2edd39de",
+    "release_sha256": "50223ef7c8ab34e48fc3252ed5fcce9db7debcc155dd54758ee71f6e634794c7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_prepare_heldout_review.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_prepare_heldout_review.py",
+    "source_sha256": "156e1aa5887b85ad88cb9e694a0f1ba316611a8adf9a50674783c11a3e00b9e1",
+    "release_sha256": "99a2cf575a08eb284e56ee3ebe08933e217ce1410a18b4abc608c381c811dda0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_pretest_result_metadata.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_pretest_result_metadata.py",
+    "source_sha256": "0be9a087dfe1f08a51e5b73e38b076e4767386b6df2f9c77b20bb57653ee94f8",
+    "release_sha256": "840866830de0743ae504ce85cdf30e4c2c6bd708e41c5b4c14d5c5e8fde5a845",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_progress_check_order.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_progress_check_order.py",
+    "source_sha256": "3bbe7d75d8ba717048315fc337f8c5f9f6c81ae7d04a3093690f4904c55ba1fc",
+    "release_sha256": "946c3c6104862b13de37c9abebb6d97297795031bcda681099ff22bf0f9e8210",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_recommendation_timestamps.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_recommendation_timestamps.py",
+    "source_sha256": "04397deb12fb2fee9d513e2cde4142134f5071c90c6fa9aacef90445ab69bc4a",
+    "release_sha256": "58b5cf3022b5e26eeee33f8f52a2731d431f5c2fb5c648d4e34eec80c5196f2c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_release_bank.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_release_bank.py",
+    "source_sha256": "276bc63b43518b81adcf5aa5eea9709efbf0bb0edba16ee396b7f8c9dadb7375",
+    "release_sha256": "00abc051bfea2731fb1e5055e0a78c35e0ac48df5f89da2d31539fa53c2863e7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_retrieval_testset.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_retrieval_testset.py",
+    "source_sha256": "6240d49efbc50786488814970f95ca5916ca64a468717334360c2bae240b3702",
+    "release_sha256": "6cd374f53a71aecba84e13e59368c7f276773adad497989c11556dfc19780a62",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_sessions.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_sessions.py",
+    "source_sha256": "c590ad6cf957592a3bc7b7061521ecc9ead89b1b4f824199ae2dba5a9a1169c3",
+    "release_sha256": "c7ed0d1a2a9ca32cab9d0e1af66405839c3d2bd3e2ff7dc2535aa1f22f60b218",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_structured_ka.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_structured_ka.py",
+    "source_sha256": "7bb78ae731ce83251d6d3db67642bb41bc94e72c0be0925a456313abe792eed1",
+    "release_sha256": "18950b9fc520eeefbf58b791d4bb45ef31d4426ee6aeeb4fc99119b5cf864ea3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_student_ui_phase0.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_student_ui_phase0.py",
+    "source_sha256": "2c6af37ad8b2eaffcf2c450a01796d646fc37a7b7a5a33aaa2d9268222461771",
+    "release_sha256": "517aa2dc9532322d12b591e93ca2d3b6db6019049faf9a714e723556029b0b71",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_student_v6.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_student_v6.py",
+    "source_sha256": "81f35008c81a00900b15b952c9831e0125127a396bed0a7b56a2bd7c9d053110",
+    "release_sha256": "872d2114153e8086d908f08e2ced5e351f8043478a75a867f2798aec17d01b65",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_test_runs_timestamps.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_test_runs_timestamps.py",
+    "source_sha256": "1b209de2bb47e6804344f387a43893b0a6e10876e943c76d6db707758e204032",
+    "release_sha256": "5c4a34d34f7573e9893b3c1f4a6a557fa21d4c5fad9e124985d66542a09ec434",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_tutor_evidence_fixes.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_tutor_evidence_fixes.py",
+    "source_sha256": "0ce7d99c7fe3ef04841118ef79fbd9c43914c742d257870a0329faf22c86faf6",
+    "release_sha256": "10b2b1b1d690cbc81c952cf1636b6a3574bbd7f8d7b567b3357be634bd8d9496",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_unsure.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_unsure.py",
+    "source_sha256": "9e3f8a8ff1a797933c4cef33b3ec47ebeca5b1e2262a96c8cccf1e087cce82a5",
+    "release_sha256": "29f8dca432a7cf537df768322055ee6a40f69e2ab014823038247e3865bff589",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "tests/test_v6_tutor_agent.py",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/tests/test_v6_tutor_agent.py",
+    "source_sha256": "08e4dc5abad2e5d03cc57154852b9dcc313306d5620bbf6dd26dfedd543af1e4",
+    "release_sha256": "b1169b80916325149af7c602e9e803359aa229bdfc6a684acdfe4693c89f4eaa",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/index.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/index.html",
+    "source_sha256": "39bb9b1cc073e4ece906f23d378996e0b67a0ecbd073ba457ec17239edfd1aca",
+    "release_sha256": "39bb9b1cc073e4ece906f23d378996e0b67a0ecbd073ba457ec17239edfd1aca",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/package-lock.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/package-lock.json",
+    "source_sha256": "a7040d484c860e662b00d3f4bbe1606a9150b66efe37b655231097b397dc2319",
+    "release_sha256": "a7040d484c860e662b00d3f4bbe1606a9150b66efe37b655231097b397dc2319",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/package.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/package.json",
+    "source_sha256": "8e195cfc141e081634482076cbe4ba2fdfc2281a0ac8970b8d355af1781def1e",
+    "release_sha256": "8e195cfc141e081634482076cbe4ba2fdfc2281a0ac8970b8d355af1781def1e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/App.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/App.jsx",
+    "source_sha256": "d6ce99ee246e7eaf6ffb10fc329a85520e7b0a875c720169c840e24b3ae87c00",
+    "release_sha256": "d6ce99ee246e7eaf6ffb10fc329a85520e7b0a875c720169c840e24b3ae87c00",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AdminApp.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AdminApp.jsx",
+    "source_sha256": "a44046879186c6b96cb86d6e4eefb6ce35c203d2eeaa523e001a5a8e921fd24f",
+    "release_sha256": "a44046879186c6b96cb86d6e4eefb6ce35c203d2eeaa523e001a5a8e921fd24f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AdminAuthGate.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AdminAuthGate.jsx",
+    "source_sha256": "93fd2bdb2da5521adc873fb3de762d757bf32e10003db3f3bbb55c458302d3d5",
+    "release_sha256": "93fd2bdb2da5521adc873fb3de762d757bf32e10003db3f3bbb55c458302d3d5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AdminErrorBoundary.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AdminErrorBoundary.jsx",
+    "source_sha256": "5f5b1fe4296d4ad55dde22fed2a717536204db6451d9249e7573744013a684f7",
+    "release_sha256": "5f5b1fe4296d4ad55dde22fed2a717536204db6451d9249e7573744013a684f7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AgentActivityTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AgentActivityTab.jsx",
+    "source_sha256": "b215141d708e240e4f9267a4e96550ad0e745aa62e3720646dc217e7c223e4c1",
+    "release_sha256": "b215141d708e240e4f9267a4e96550ad0e745aa62e3720646dc217e7c223e4c1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AssessmentItemsTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AssessmentItemsTab.jsx",
+    "source_sha256": "4f3ff37121cd93bd40fc856ca7b9ea9d8dfaace3f0af32b361dc58223b9a3cb5",
+    "release_sha256": "4f3ff37121cd93bd40fc856ca7b9ea9d8dfaace3f0af32b361dc58223b9a3cb5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/AssetEvalTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/AssetEvalTab.jsx",
+    "source_sha256": "330ac48761656699c30e92a0b85a2ae11c6baa8a939ef544957c983ba7a5d11e",
+    "release_sha256": "330ac48761656699c30e92a0b85a2ae11c6baa8a939ef544957c983ba7a5d11e",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/ClassAccessTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/ClassAccessTab.jsx",
+    "source_sha256": "18fa7cc367078680c38713d97ee51bd7f78b3ce8cd2513057ece8a9dbf7b5f23",
+    "release_sha256": "18fa7cc367078680c38713d97ee51bd7f78b3ce8cd2513057ece8a9dbf7b5f23",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/EvalMetricsTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/EvalMetricsTab.jsx",
+    "source_sha256": "a684df9bd4a1c4804cacc1eaa0cd53229886d891742885718f7883d007e36ca2",
+    "release_sha256": "a684df9bd4a1c4804cacc1eaa0cd53229886d891742885718f7883d007e36ca2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/OverviewTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/OverviewTab.jsx",
+    "source_sha256": "9e430d11dbf8ee05023a9ff9e13358f9e9e3a8599608d6435cea3964bdab926c",
+    "release_sha256": "9e430d11dbf8ee05023a9ff9e13358f9e9e3a8599608d6435cea3964bdab926c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/ReviewTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/ReviewTab.jsx",
+    "source_sha256": "85a6cb918dad6ab531ebb2c49d7069e43b3d1292aa3c5734da7721a125122dcb",
+    "release_sha256": "85a6cb918dad6ab531ebb2c49d7069e43b3d1292aa3c5734da7721a125122dcb",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/StudentsTab.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/StudentsTab.jsx",
+    "source_sha256": "d1d79b6a007f8799e371fd0a54618168bfd2facafc9dba60371f520771510b44",
+    "release_sha256": "d1d79b6a007f8799e371fd0a54618168bfd2facafc9dba60371f520771510b44",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/activityLabels.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/activityLabels.js",
+    "source_sha256": "0d69f5e607ceec4aaab04609dca36b76e6cf4a97bba61faf3187cc8f9eacfd3c",
+    "release_sha256": "0d69f5e607ceec4aaab04609dca36b76e6cf4a97bba61faf3187cc8f9eacfd3c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/admin.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/admin.css",
+    "source_sha256": "8b89d33bd96d5b7a44375b4fc07656ddbd9b2d012a235c15e82bd68c05227f5b",
+    "release_sha256": "8b89d33bd96d5b7a44375b4fc07656ddbd9b2d012a235c15e82bd68c05227f5b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/api.js",
+    "source_sha256": "3af1dfc4b2de89d95100b852fac74b4d2fdd87b70ebfe2982d4d2f984ea05e8d",
+    "release_sha256": "3af1dfc4b2de89d95100b852fac74b4d2fdd87b70ebfe2982d4d2f984ea05e8d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/admin/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/admin/main.jsx",
+    "source_sha256": "01a9d753edbe5b37990315702239c3b6c7c512bf8d1876088747dfe9ca594a9a",
+    "release_sha256": "01a9d753edbe5b37990315702239c3b6c7c512bf8d1876088747dfe9ca594a9a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/api.js",
+    "source_sha256": "3694dca92bf98ee0aa318d744e89f79a3f8bef8b5b9e75317693db9464a1aca5",
+    "release_sha256": "3694dca92bf98ee0aa318d744e89f79a3f8bef8b5b9e75317693db9464a1aca5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/components/CitationsPanel.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/components/CitationsPanel.jsx",
+    "source_sha256": "ce7b81e36890aedf7d9ed08fb987ceb3dd32657af14e7e480b079e8d0d637d9a",
+    "release_sha256": "ce7b81e36890aedf7d9ed08fb987ceb3dd32657af14e7e480b079e8d0d637d9a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/components/NodeDetail.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/components/NodeDetail.jsx",
+    "source_sha256": "38184dc8242344caa651aacf92e6c35160e36c92fa2dead2d07f723ad1223159",
+    "release_sha256": "38184dc8242344caa651aacf92e6c35160e36c92fa2dead2d07f723ad1223159",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/components/SearchBar.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/components/SearchBar.jsx",
+    "source_sha256": "2ce61e5443b571ecc63716aed366df905f1c83840ec87a19efcf47e0290f9d28",
+    "release_sha256": "2ce61e5443b571ecc63716aed366df905f1c83840ec87a19efcf47e0290f9d28",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/components/StageStrip.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/components/StageStrip.jsx",
+    "source_sha256": "c54392375f05c5d6c70e9411a3cb2d1a29a6f1a8cb5a1fd9101cf44a8b9dd9d8",
+    "release_sha256": "c54392375f05c5d6c70e9411a3cb2d1a29a6f1a8cb5a1fd9101cf44a8b9dd9d8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/components/SubgraphPanel.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/components/SubgraphPanel.jsx",
+    "source_sha256": "450d7708fc37ca2a02920c7a787d1b796cdf627ceeb83feba5f2ead541ac61c9",
+    "release_sha256": "450d7708fc37ca2a02920c7a787d1b796cdf627ceeb83feba5f2ead541ac61c9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/main.jsx",
+    "source_sha256": "2d1c3a0ffc9b59625ef7bd0ae1861274406a459275b1ed83fb9641961043e923",
+    "release_sha256": "2d1c3a0ffc9b59625ef7bd0ae1861274406a459275b1ed83fb9641961043e923",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/shared/charts.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/shared/charts.css",
+    "source_sha256": "7fc34842144f43ad8e72302507e8d4c5b2636e1389af6183086b32cc8a6735c0",
+    "release_sha256": "7fc34842144f43ad8e72302507e8d4c5b2636e1389af6183086b32cc8a6735c0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/shared/charts.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/shared/charts.jsx",
+    "source_sha256": "7ff6424a529a9b25919dd624689f8dc3e58754b7b725655bb4478a8ddb5bfa1d",
+    "release_sha256": "7ff6424a529a9b25919dd624689f8dc3e58754b7b725655bb4478a8ddb5bfa1d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/shared/theme-tokens.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/shared/theme-tokens.css",
+    "source_sha256": "da246cadc2445c4b3d702506ded009285c9f3f99fc929aec3168442c1e3ae639",
+    "release_sha256": "da246cadc2445c4b3d702506ded009285c9f3f99fc929aec3168442c1e3ae639",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/shared/useTheme.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/shared/useTheme.js",
+    "source_sha256": "7f63a8e6e2a7eec42d96d0a815c28d4547f544d6e18db7c900261a7b74a425a9",
+    "release_sha256": "7f63a8e6e2a7eec42d96d0a815c28d4547f544d6e18db7c900261a7b74a425a9",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student/StudentApp.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student/StudentApp.jsx",
+    "source_sha256": "d780eeadbb4c3ee815f05b2fe97233e1304ae52989fecb0ceb2b58aa6382d5f5",
+    "release_sha256": "d780eeadbb4c3ee815f05b2fe97233e1304ae52989fecb0ceb2b58aa6382d5f5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student/api.js",
+    "source_sha256": "0c10897dea77d0c3a8287fe4277053c0a11fe457ae118553705d2f12d7406d57",
+    "release_sha256": "0c10897dea77d0c3a8287fe4277053c0a11fe457ae118553705d2f12d7406d57",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student/main.jsx",
+    "source_sha256": "1784bb5325fcc179da945c8bad58e66f175f22b800f74ee0e616d04b782085ae",
+    "release_sha256": "1784bb5325fcc179da945c8bad58e66f175f22b800f74ee0e616d04b782085ae",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student/student.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student/student.css",
+    "source_sha256": "97117091baccfd965422606995ad8eed59915df1be2a4911d695ee8532479ff8",
+    "release_sha256": "97117091baccfd965422606995ad8eed59915df1be2a4911d695ee8532479ff8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student2/ChatApp.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student2/ChatApp.jsx",
+    "source_sha256": "6d37972007954b4ef50db6f8571363265104ae5e91e30c05b923363f35d4e1d6",
+    "release_sha256": "6d37972007954b4ef50db6f8571363265104ae5e91e30c05b923363f35d4e1d6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student2/charts.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student2/charts.jsx",
+    "source_sha256": "2aadf0cc9df9e95ebbac809e38048ec7037205b83b21a579965c6f2eda724c99",
+    "release_sha256": "2aadf0cc9df9e95ebbac809e38048ec7037205b83b21a579965c6f2eda724c99",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student2/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student2/main.jsx",
+    "source_sha256": "441a2f42a9482358fcef8697a2fa2a6def3cdc5df9d25014ffb0682383170cea",
+    "release_sha256": "441a2f42a9482358fcef8697a2fa2a6def3cdc5df9d25014ffb0682383170cea",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student2/theme.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student2/theme.css",
+    "source_sha256": "e1998e051534e3f77ba38683d6e0319e2f74a1dda5e60a79af9a248fd3199499",
+    "release_sha256": "e1998e051534e3f77ba38683d6e0319e2f74a1dda5e60a79af9a248fd3199499",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/App.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/App.jsx",
+    "source_sha256": "06f34bd87e692cf108a17d62e00a74dc214362c07b7d9f6484e4ad9e89a893a7",
+    "release_sha256": "06f34bd87e692cf108a17d62e00a74dc214362c07b7d9f6484e4ad9e89a893a7",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/HomeView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/HomeView.jsx",
+    "source_sha256": "b67681d0c64ae2f7845e102ccabe85e8b5c7cf54505e284e89f158e999720d9b",
+    "release_sha256": "b67681d0c64ae2f7845e102ccabe85e8b5c7cf54505e284e89f158e999720d9b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/LessonView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/LessonView.jsx",
+    "source_sha256": "a27d8de882dacf1d80f944bcb56eb88732a301ebcc685f9dce14daf1bacd246f",
+    "release_sha256": "a27d8de882dacf1d80f944bcb56eb88732a301ebcc685f9dce14daf1bacd246f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/StatsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/StatsView.jsx",
+    "source_sha256": "2267cd5ba9e810810a19ec66c2352140328cce74519b1c06905686a0572995b3",
+    "release_sha256": "2267cd5ba9e810810a19ec66c2352140328cce74519b1c06905686a0572995b3",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/api.js",
+    "source_sha256": "bbd4f814711f23b9290af45b79634b591f9bac4781e4fd1acdd11e16f481627a",
+    "release_sha256": "bbd4f814711f23b9290af45b79634b591f9bac4781e4fd1acdd11e16f481627a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/main.jsx",
+    "source_sha256": "ee34ac8d5eac9bed9e7082320983fb5a38a692ee1b3d4d621f428db4174f738a",
+    "release_sha256": "ee34ac8d5eac9bed9e7082320983fb5a38a692ee1b3d4d621f428db4174f738a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student3/student3.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student3/student3.css",
+    "source_sha256": "e3f9823c78cafd9f3b72f3fea673e3e12a92b0af4e3af1a78bded1280fd28605",
+    "release_sha256": "e3f9823c78cafd9f3b72f3fea673e3e12a92b0af4e3af1a78bded1280fd28605",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/App.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/App.jsx",
+    "source_sha256": "79d2c3022baee89ce307ad4b4cfab25ad1a6d5c1046e7d5d09e66a9686805d77",
+    "release_sha256": "79d2c3022baee89ce307ad4b4cfab25ad1a6d5c1046e7d5d09e66a9686805d77",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/ChatView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/ChatView.jsx",
+    "source_sha256": "f22f5954ff77967be29b22637c906647ce2661e77e5d5c2eaff24a40bc3cb695",
+    "release_sha256": "f22f5954ff77967be29b22637c906647ce2661e77e5d5c2eaff24a40bc3cb695",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/ThinkingIndicator.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/ThinkingIndicator.jsx",
+    "source_sha256": "a814aa8da7694a46f72ee4a881738cc97446fa2643d29ba83a705c9cb1c606e1",
+    "release_sha256": "a814aa8da7694a46f72ee4a881738cc97446fa2643d29ba83a705c9cb1c606e1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/api.js",
+    "source_sha256": "f252f4549fc591a1bd10a8b83c0ae7ca4d32179b0f69a7019ff848c118872963",
+    "release_sha256": "f252f4549fc591a1bd10a8b83c0ae7ca4d32179b0f69a7019ff848c118872963",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/main.jsx",
+    "source_sha256": "6af3efccb707f96891e9e65d29fa5511a3f0438396792b76e36a28f0ba1f480c",
+    "release_sha256": "6af3efccb707f96891e9e65d29fa5511a3f0438396792b76e36a28f0ba1f480c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student4/student4.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student4/student4.css",
+    "source_sha256": "5254c63df3f1b6d3281afc3a5e49830583c564bdf133f899a00fa78c9fa69b66",
+    "release_sha256": "5254c63df3f1b6d3281afc3a5e49830583c564bdf133f899a00fa78c9fa69b66",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/App.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/App.jsx",
+    "source_sha256": "a683c075d61f315771182af1a678ac2e2fb8c1fd6e3ff29057e4ed36f4c1cff5",
+    "release_sha256": "a683c075d61f315771182af1a678ac2e2fb8c1fd6e3ff29057e4ed36f4c1cff5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/ConceptSidebar.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/ConceptSidebar.jsx",
+    "source_sha256": "2069b243e5d5b54f3bba5d83131ebed0d5e176bbba48ab9be9b5915047a8c2f2",
+    "release_sha256": "2069b243e5d5b54f3bba5d83131ebed0d5e176bbba48ab9be9b5915047a8c2f2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/EntryScreen.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/EntryScreen.jsx",
+    "source_sha256": "9567f7ceb2873030177f3f9c985327f5393cf10ba34cdcd13c46ac7cfe2ba081",
+    "release_sha256": "9567f7ceb2873030177f3f9c985327f5393cf10ba34cdcd13c46ac7cfe2ba081",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/ErrorBoundary.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/ErrorBoundary.jsx",
+    "source_sha256": "4396a445fc350fa7e808310ca6434bfcf8c49dbf47fa4125dce95dcee2611a03",
+    "release_sha256": "4396a445fc350fa7e808310ca6434bfcf8c49dbf47fa4125dce95dcee2611a03",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/FlashcardsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/FlashcardsView.jsx",
+    "source_sha256": "d5f0e2339ece287fc90d628fa6255657cc1fb56948a430584abef12d2520970b",
+    "release_sha256": "d5f0e2339ece287fc90d628fa6255657cc1fb56948a430584abef12d2520970b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/HistoryView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/HistoryView.jsx",
+    "source_sha256": "223a5d6af6ca6eb55658ad8772cceeee6feefbb5d18349e22dc6adb8f4ab3d1a",
+    "release_sha256": "223a5d6af6ca6eb55658ad8772cceeee6feefbb5d18349e22dc6adb8f4ab3d1a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/HomeView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/HomeView.jsx",
+    "source_sha256": "499580b609041bcc6f02c673c4e0d268f237389d36a3636ab78d61d110ca070d",
+    "release_sha256": "499580b609041bcc6f02c673c4e0d268f237389d36a3636ab78d61d110ca070d",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/LearnView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/LearnView.jsx",
+    "source_sha256": "d181995f73d7b3010f0b4764d497e2ec01a271f9801c7baca09c8727f6f4616f",
+    "release_sha256": "d181995f73d7b3010f0b4764d497e2ec01a271f9801c7baca09c8727f6f4616f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/PretestView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/PretestView.jsx",
+    "source_sha256": "19be405730d0db178b06074b4a7656493035993e8cee3bde848c2dc1a663b0ee",
+    "release_sha256": "19be405730d0db178b06074b4a7656493035993e8cee3bde848c2dc1a663b0ee",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/StatsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/StatsView.jsx",
+    "source_sha256": "3174197cc4047f56af2a8a4923c4b46899d10e7ff9bcf8851acf3598812cf94a",
+    "release_sha256": "3174197cc4047f56af2a8a4923c4b46899d10e7ff9bcf8851acf3598812cf94a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/StudyControls.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/StudyControls.jsx",
+    "source_sha256": "425ed8058289ef6cc98e41a827f7a15b21bb4b9c3a7a843e646a09c56e0b84ec",
+    "release_sha256": "425ed8058289ef6cc98e41a827f7a15b21bb4b9c3a7a843e646a09c56e0b84ec",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/StudyHeader.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/StudyHeader.jsx",
+    "source_sha256": "151e5ace1adfe3ed0d622feeff5de03ba692a6e642a9df0cc200ea454d850859",
+    "release_sha256": "151e5ace1adfe3ed0d622feeff5de03ba692a6e642a9df0cc200ea454d850859",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/TestView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/TestView.jsx",
+    "source_sha256": "79079c980cb8d38dbe893b51abba09e2657adf02cd62448b6108a379753d4a25",
+    "release_sha256": "79079c980cb8d38dbe893b51abba09e2657adf02cd62448b6108a379753d4a25",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/api.js",
+    "source_sha256": "f1fc4966fb20e541f8d349c40afa3f4368f66d44004f0ed10295fb3fc1847e68",
+    "release_sha256": "f1fc4966fb20e541f8d349c40afa3f4368f66d44004f0ed10295fb3fc1847e68",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/main.jsx",
+    "source_sha256": "0fa0de8ba4bb35cb22fe6848b2e7997e23679c202e084acd6809d481c8bc185f",
+    "release_sha256": "0fa0de8ba4bb35cb22fe6848b2e7997e23679c202e084acd6809d481c8bc185f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/student5.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/student5.css",
+    "source_sha256": "fe934a17b3e30629d666a676cdbf3f31be1e34e6646e33add5c7f40a566dd9c1",
+    "release_sha256": "fe934a17b3e30629d666a676cdbf3f31be1e34e6646e33add5c7f40a566dd9c1",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student5/student5h.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student5/student5h.css",
+    "source_sha256": "01700591454839777399e5570ccb66bf219b318bc540ae2e48c7d7a4dfc718d6",
+    "release_sha256": "01700591454839777399e5570ccb66bf219b318bc540ae2e48c7d7a4dfc718d6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/App.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/App.jsx",
+    "source_sha256": "8227bcd8f8f1f323dbfa027374d4cd431f182483bd6bac78b78926f01b5a6144",
+    "release_sha256": "8227bcd8f8f1f323dbfa027374d4cd431f182483bd6bac78b78926f01b5a6144",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/ConceptSidebar.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/ConceptSidebar.jsx",
+    "source_sha256": "6cd87996fe91d807854f926a0516865ca9398ea33980d29d47c1b3bb8a186400",
+    "release_sha256": "6cd87996fe91d807854f926a0516865ca9398ea33980d29d47c1b3bb8a186400",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/ConversationLearnView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/ConversationLearnView.jsx",
+    "source_sha256": "42fd05d9f2fa27e62c5da5749093ebe5d2f80f02c2bc5f8d23259b026c7ae3d4",
+    "release_sha256": "42fd05d9f2fa27e62c5da5749093ebe5d2f80f02c2bc5f8d23259b026c7ae3d4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/CoursePage.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/CoursePage.jsx",
+    "source_sha256": "9dd5574f80665e7018ab8b1dabebb6ebb35b3ce1d3343d567b32f53f3b0789d0",
+    "release_sha256": "9dd5574f80665e7018ab8b1dabebb6ebb35b3ce1d3343d567b32f53f3b0789d0",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/EntryScreen.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/EntryScreen.jsx",
+    "source_sha256": "4ec0205046633bd364db575853667b41933589af84cee3a73f5130983790990c",
+    "release_sha256": "4ec0205046633bd364db575853667b41933589af84cee3a73f5130983790990c",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/ErrorBoundary.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/ErrorBoundary.jsx",
+    "source_sha256": "4396a445fc350fa7e808310ca6434bfcf8c49dbf47fa4125dce95dcee2611a03",
+    "release_sha256": "4396a445fc350fa7e808310ca6434bfcf8c49dbf47fa4125dce95dcee2611a03",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/FlashcardsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/FlashcardsView.jsx",
+    "source_sha256": "d5f0e2339ece287fc90d628fa6255657cc1fb56948a430584abef12d2520970b",
+    "release_sha256": "d5f0e2339ece287fc90d628fa6255657cc1fb56948a430584abef12d2520970b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/HistoryView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/HistoryView.jsx",
+    "source_sha256": "fa68bd5518ae59122e3551638a520ef63e0c136b0d11a150aa2d65e6cf8924ce",
+    "release_sha256": "fa68bd5518ae59122e3551638a520ef63e0c136b0d11a150aa2d65e6cf8924ce",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/HomeView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/HomeView.jsx",
+    "source_sha256": "fa45982bf292d38cc06650c1435765a46aad6f14f12996a4efdb93ea22c23f67",
+    "release_sha256": "fa45982bf292d38cc06650c1435765a46aad6f14f12996a4efdb93ea22c23f67",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/JoinCodeScreen.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/JoinCodeScreen.jsx",
+    "source_sha256": "d186a52fcdacbe759d400424a5bc9c70665355d703e5f0f2d1bbcb69f76a42ae",
+    "release_sha256": "d186a52fcdacbe759d400424a5bc9c70665355d703e5f0f2d1bbcb69f76a42ae",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/LearnConceptPanel.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/LearnConceptPanel.jsx",
+    "source_sha256": "8d6e523cf6879d03fd7386a55fa5d294e6f0c295350ab2e0e4bd904625c2c6b8",
+    "release_sha256": "8d6e523cf6879d03fd7386a55fa5d294e6f0c295350ab2e0e4bd904625c2c6b8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/LearnTopBar.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/LearnTopBar.jsx",
+    "source_sha256": "2e12bf805ab50f046369dfa9340e7f62d141042f0552858d4ebb83061ada61af",
+    "release_sha256": "2e12bf805ab50f046369dfa9340e7f62d141042f0552858d4ebb83061ada61af",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/LearnView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/LearnView.jsx",
+    "source_sha256": "d181995f73d7b3010f0b4764d497e2ec01a271f9801c7baca09c8727f6f4616f",
+    "release_sha256": "d181995f73d7b3010f0b4764d497e2ec01a271f9801c7baca09c8727f6f4616f",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/PretestView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/PretestView.jsx",
+    "source_sha256": "cd8c80eec7e2268c898565fb0454df0817b2f74bf743c035435b43312b7fe3c8",
+    "release_sha256": "cd8c80eec7e2268c898565fb0454df0817b2f74bf743c035435b43312b7fe3c8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/RecommendationsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/RecommendationsView.jsx",
+    "source_sha256": "85c990bf109e48a2ae67c5d8e4d9e127e6b98f580a705ae7ef8096f6c745ff83",
+    "release_sha256": "85c990bf109e48a2ae67c5d8e4d9e127e6b98f580a705ae7ef8096f6c745ff83",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/RecoveryNameField.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/RecoveryNameField.jsx",
+    "source_sha256": "66915a5768ce2e51fff46edec596662404fcb87de4508b427901412b6172f0df",
+    "release_sha256": "66915a5768ce2e51fff46edec596662404fcb87de4508b427901412b6172f0df",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/RichTutorContent.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/RichTutorContent.jsx",
+    "source_sha256": "11637cb7c25766be1b6929ff5cff27bb076d6fe859faa1ccfe7840ebe8853ce5",
+    "release_sha256": "11637cb7c25766be1b6929ff5cff27bb076d6fe859faa1ccfe7840ebe8853ce5",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/StartingPointView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/StartingPointView.jsx",
+    "source_sha256": "a4d71a3e58109e437be7aaee5d39b923ced887fa617912699c78754e346ab989",
+    "release_sha256": "a4d71a3e58109e437be7aaee5d39b923ced887fa617912699c78754e346ab989",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/StatsView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/StatsView.jsx",
+    "source_sha256": "a520d1fab4e4bd5a69f8ac65472f7ed00d5294c18d510ebdaf7671531248d182",
+    "release_sha256": "a520d1fab4e4bd5a69f8ac65472f7ed00d5294c18d510ebdaf7671531248d182",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/StudyControls.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/StudyControls.jsx",
+    "source_sha256": "425ed8058289ef6cc98e41a827f7a15b21bb4b9c3a7a843e646a09c56e0b84ec",
+    "release_sha256": "425ed8058289ef6cc98e41a827f7a15b21bb4b9c3a7a843e646a09c56e0b84ec",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/StudyHeader.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/StudyHeader.jsx",
+    "source_sha256": "0116e9914931fd11bb01edc763b51a8dcb43fae8e47ec5e2bb8a13b356283d63",
+    "release_sha256": "0116e9914931fd11bb01edc763b51a8dcb43fae8e47ec5e2bb8a13b356283d63",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/TestView.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/TestView.jsx",
+    "source_sha256": "2064834cb8d9145cd4b9e1ebb5d36341ce1514c40503f08e563a20a3fb45bf85",
+    "release_sha256": "2064834cb8d9145cd4b9e1ebb5d36341ce1514c40503f08e563a20a3fb45bf85",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/api.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/api.js",
+    "source_sha256": "160ebf0cfaf8effd8931f400aa1b823eb2ca1dd6fd9baab3cc4672a6ddda96b4",
+    "release_sha256": "160ebf0cfaf8effd8931f400aa1b823eb2ca1dd6fd9baab3cc4672a6ddda96b4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/conceptStatus.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/conceptStatus.js",
+    "source_sha256": "bb5216590ff5fbb4a5285f954b08bef0f20c50106c6aca1e8ac5bc68cd11f2e4",
+    "release_sha256": "bb5216590ff5fbb4a5285f954b08bef0f20c50106c6aca1e8ac5bc68cd11f2e4",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/main.jsx",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/main.jsx",
+    "source_sha256": "feaed1d66b04bf8a4f51a238affa7eaac32e68f9a1b4b0bd2c8d602f6b61f09b",
+    "release_sha256": "feaed1d66b04bf8a4f51a238affa7eaac32e68f9a1b4b0bd2c8d602f6b61f09b",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/pretest-placement.json",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/pretest-placement.json",
+    "source_sha256": "f368e9fd202052f778451d3aafba9b72ff046c180027154140bb873bf339b22e",
+    "release_sha256": "c0f351b63ce14f22b4f7e461b5d14b834a35c46b10507b920dae318a612c73d6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/pretestPlacement.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/pretestPlacement.js",
+    "source_sha256": "f88cd5e86be5e600f49426e08e29d460d5e0c5ec4836e596c575e824912f26f6",
+    "release_sha256": "f88cd5e86be5e600f49426e08e29d460d5e0c5ec4836e596c575e824912f26f6",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/student5.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/student5.css",
+    "source_sha256": "d271b988bbc6b515fb86d56067cd34f298015afbf90168c3d236b43fe9b49463",
+    "release_sha256": "d271b988bbc6b515fb86d56067cd34f298015afbf90168c3d236b43fe9b49463",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/student5h.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/student5h.css",
+    "source_sha256": "0d0b40698ff26a371482a792c245f04fc4b5a8a7545b5c772b3f5847cef6279a",
+    "release_sha256": "0d0b40698ff26a371482a792c245f04fc4b5a8a7545b5c772b3f5847cef6279a",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/student6/student6.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/student6/student6.css",
+    "source_sha256": "0b52e54bd96b9bd7994be82d06024f0ee17d1e593df61032bd0f4cff4bcd0ee8",
+    "release_sha256": "0b52e54bd96b9bd7994be82d06024f0ee17d1e593df61032bd0f4cff4bcd0ee8",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/src/styles.css",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/src/styles.css",
+    "source_sha256": "6fe35a2608d2275172859d59b47357b1f535c303b1817999b38666f819222041",
+    "release_sha256": "6fe35a2608d2275172859d59b47357b1f535c303b1817999b38666f819222041",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "web/vite.config.js",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/vite.config.js",
+    "source_sha256": "2d787baec211d71e8ac54f1512d5ad30b2b0f5a896646b4595bc7d8cfd63c3a2",
+    "release_sha256": "2d787baec211d71e8ac54f1512d5ad30b2b0f5a896646b4595bc7d8cfd63c3a2",
+    "transform": "structured passage references; embedded source fragments; contact/deployment redaction; Python AST string transformation (comments omitted)"
+  },
+  {
+    "release_path": "review\\triage.py",
+    "source_path": "review\\triage.py",
+    "source_sha256": "13ce006f9bd24037788f5d71fe979f0bcd40295915dbde39ae51a400843370ca",
+    "release_sha256": "277663c58a17b1c6f0bc939266c3da9bd92a195f0a21123b9f9c1a37a6e39e53",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "review\\llm_prelabel.py",
+    "source_path": "review\\llm_prelabel.py",
+    "source_sha256": "93781774ed11a80da807dfb34a70d00e8039e16831b8098ffbe4881e9f83242f",
+    "release_sha256": "1353c0982889dbb0fa23d08ef605deba9ef023fd3d745232326a2785a426b5a6",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "review\\context.py",
+    "source_path": "review\\context.py",
+    "source_sha256": "eff962db464c2f5d6e7effdb87403360198791b0f5291aaa223842ba01d9da0e",
+    "release_sha256": "02f32dc419ffd9066e1c8af7847c920601172317b7c18d41b69c235fb0723931",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "review\\loader.py",
+    "source_path": "review\\loader.py",
+    "source_sha256": "3d0a79443e49df802cbce14439a83621acbccb8bf63ac91fe31bb07e6856aaab",
+    "release_sha256": "72fdd67fefdf2a22dab165c1470f7a40a31a4109d918c023f72476eb3dbff0f9",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "review\\service.py",
+    "source_path": "review\\service.py",
+    "source_sha256": "56329f8b8ef69644155f21c10bd66a78f0418a984c59a8b6ebae778fb4aee399",
+    "release_sha256": "c0e7d690b797ceb308959945c1ffcb9c39f2f94112cbc560e1be6af8a8fe9c29",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "review\\store.py",
+    "source_path": "review\\store.py",
+    "source_sha256": "6be4de77001aff4ec9e7c4d562c3250200866034df0d35ce6e1b6f049bfb0f75",
+    "release_sha256": "4121c6dd91258303989feca0105826ccfe4f315659caaaf04f879293c19c3ee7",
+    "transform": "AST string redaction; local API dependency"
+  },
+  {
+    "release_path": "data/validation_queue.jsonl",
+    "source_path": "data/validation_queue.jsonl",
+    "source_sha256": "e67fd1a6db60348ab10506a4cf1ef8085df00e55e6a2d461bf38a976386b5bca",
+    "release_sha256": "61950c2a0a907046b4914f86637837bd881ebd803fe0f54f1e455d79790e3af9",
+    "transform": "Structured passage reference redaction; held candidates, not human ratings"
+  },
+  {
+    "release_path": "data/generated_instructional_queue.jsonl",
+    "source_path": "data/generated_instructional_queue.jsonl",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transform": "Structured passage reference redaction; held candidates, not human ratings"
+  },
+  {
+    "release_path": "web/admin.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/admin.html",
+    "source_sha256": "f01016628d5390589dff5967c89ebaf9ab03a867520b5d45dfee17e522562bb2",
+    "release_sha256": "f01016628d5390589dff5967c89ebaf9ab03a867520b5d45dfee17e522562bb2",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student.html",
+    "source_sha256": "b1d780ee794ad2d9850e284a66e5440e8bf532da815a42d587ec0705fd26abd0",
+    "release_sha256": "b1d780ee794ad2d9850e284a66e5440e8bf532da815a42d587ec0705fd26abd0",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student2.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student2.html",
+    "source_sha256": "b74707fe925f68a74146b67355dea0e946723869099e5d5c963675d4f0fdd7a8",
+    "release_sha256": "b74707fe925f68a74146b67355dea0e946723869099e5d5c963675d4f0fdd7a8",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student3.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student3.html",
+    "source_sha256": "6d1ed27db5b45ee4daade6fedbfb3ca7d5abc124742e475a0f6595f54fd3cab5",
+    "release_sha256": "6d1ed27db5b45ee4daade6fedbfb3ca7d5abc124742e475a0f6595f54fd3cab5",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student4.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student4.html",
+    "source_sha256": "d39b56e0218e3f96c8d18fe4014d51417960cd898513b80802401e4c444b4ea2",
+    "release_sha256": "d39b56e0218e3f96c8d18fe4014d51417960cd898513b80802401e4c444b4ea2",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student5.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student5.html",
+    "source_sha256": "77503a9346f7430a8fc842cd99edc5cca0cffad2d2599f44bd5b51a26f35f569",
+    "release_sha256": "77503a9346f7430a8fc842cd99edc5cca0cffad2d2599f44bd5b51a26f35f569",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  },
+  {
+    "release_path": "web/student6.html",
+    "source_path": "revision_round1/paper1_revision_20261211/v1.1/web/student6.html",
+    "source_sha256": "c1ea39be9d9796f30901a77a75a2b6ad3b4c663157d3c8873a5f34a378800384",
+    "release_sha256": "c1ea39be9d9796f30901a77a75a2b6ad3b4c663157d3c8873a5f34a378800384",
+    "transform": "Text/contact/source redaction; web entrypoint"
+  }
+]

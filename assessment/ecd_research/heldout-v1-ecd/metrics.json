@@ -1,0 +1,76 @@
+{
+  "starts": 76,
+  "status_by_arm": {
+    "ecd | abstained": 43,
+    "ecd | recorded": 33
+  },
+  "status_by_arm_ka_stratum": {
+    "ecd | KA03 | expandable | abstained": 5,
+    "ecd | KA03 | expandable | recorded": 2,
+    "ecd | KA03 | rich | abstained": 6,
+    "ecd | KA03 | rich | recorded": 9,
+    "ecd | KA03 | sparse | abstained": 1,
+    "ecd | KA04 | expandable | abstained": 3,
+    "ecd | KA04 | expandable | recorded": 4,
+    "ecd | KA04 | rich | abstained": 6,
+    "ecd | KA04 | rich | recorded": 8,
+    "ecd | KA04 | sparse | abstained": 2,
+    "ecd | KA05 | expandable | abstained": 8,
+    "ecd | KA05 | expandable | recorded": 3,
+    "ecd | KA05 | rich | abstained": 9,
+    "ecd | KA05 | rich | recorded": 7,
+    "ecd | KA05 | sparse | abstained": 3
+  },
+  "acceptance_by_arm": {
+    "ecd | None": 43,
+    "ecd | ecd_auto_checked": 24,
+    "ecd | ecd_not_accepted": 9
+  },
+  "spec_rule_failures": {
+    "template": 24,
+    "V4": 1
+  },
+  "item_validation_failures": {
+    "The keyed option copies 6 or more consecutive words from the cited sentence while no distractor does (verbatim cue): paraphrase the key using the SAME cited sentence (E4, support_ref 3); do not switch to other evidence": 1,
+    "The keyed option copies 6 or more consecutive words from the cited sentence while no distractor does (verbatim cue): paraphrase the key using the SAME cited sentence (E1, support_ref 0); do not switch to other evidence": 1,
+    "The keyed option is conspicuously longer than the others": 1
+  },
+  "judge_decisions": {
+    "revise": 9,
+    "accept": 24
+  },
+  "judge_key_agreement": {
+    "True": 33
+  },
+  "first_attempt_outcomes": {
+    "spec:validated": 39,
+    "item:rejected": 3,
+    "judge:validated": 33,
+    "item:validated": 30
+  },
+  "usage_by_stage": {
+    "ecd:item": {
+      "calls": 36,
+      "input_tokens": 31265,
+      "output_tokens": 3480,
+      "cost_usd": 0.112964,
+      "median_latency_ms": 1359.5
+    },
+    "ecd:judge": {
+      "calls": 33,
+      "input_tokens": 65922,
+      "output_tokens": 9726,
+      "cost_usd": 0.028499,
+      "median_latency_ms": 1885.5
+    },
+    "ecd:spec": {
+      "calls": 63,
+      "input_tokens": 62403,
+      "output_tokens": 9051,
+      "cost_usd": 0.246518,
+      "median_latency_ms": 1619.0
+    }
+  },
+  "known_cost_usd": 0.387981,
+  "all_costs_complete": true
+}

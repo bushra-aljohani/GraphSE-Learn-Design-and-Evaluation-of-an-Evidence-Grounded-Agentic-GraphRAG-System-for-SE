@@ -1,0 +1,9 @@
+Criterion,n,Agreement,κ,95% CI,AC1
+Single best answer,21 (b),1.000,— (a),"[1.0, 1.0]",1.000
+Key correct,25,1.000,— (a),"[1.0, 1.0]",1.000
+Grounded in the evidence,25,1.000,— (a),"[1.0, 1.0]",1.000
+Tests the named concept,25,1.000,— (a),"[1.0, 1.0]",1.000
+Acceptance (computed),21 (b),1.000,— (a),"[1.0, 1.0]",1.000
+Step 1 answer,25,0.920,0.891,"[0.738, 1.0]",0.894
+Note: (a) κ undefined when ratings show no variation; AC1 reported.,,,,,
+Note: (b) n = 21 for single best answer and computed acceptance; 4 cells left blank by rater B.,,,,,

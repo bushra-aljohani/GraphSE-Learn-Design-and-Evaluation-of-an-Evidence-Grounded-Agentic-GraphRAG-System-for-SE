@@ -1,0 +1,49 @@
+/* PHASE 5c - shared CSS variable tokens for student v3 (student3.html) and
+admin v2 (admin.html). Light is the default; [data-theme="dark"] overrides.
+NOT imported by v1 (student.html) or v2 (student2.html) - those stay
+untouched with their own separate palettes, per the "keep v1/v2 untouched"
+instruction. v2 happens to use near-identical values already; this file is
+the one both v3 and admin v2 share so they can never drift from each other. */
+:root {
+  --bg: #f6f7f9;
+  --bg-panel: #ffffff;
+  --bg-subtle: #eef0f3;
+  --border: #dde1e6;
+  --text: #1a1d23;
+  --text-muted: #6b7280;
+  --accent: #4f6ef7;
+  --accent-contrast: #ffffff;
+  --success: #1a7f37;
+  --success-bg: #e6f4ea;
+  --warn: #9a6700;
+  --warn-bg: #fff6e0;
+  --danger: #cf222e;
+  --danger-bg: #ffebe9;
+  --chart-track: #e3e6ea;
+  --shadow: 0 1px 2px rgba(20, 20, 30, 0.06), 0 1px 8px rgba(20, 20, 30, 0.04);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1115;
+  --bg-panel: #14171c;
+  --bg-subtle: #1a1d23;
+  --border: #2c313a;
+  --text: #e6e8eb;
+  --text-muted: #9aa0a6;
+  --accent: #4f8ef7;
+  --accent-contrast: #ffffff;
+  --success: #3fb950;
+  --success-bg: #14261c;
+  --warn: #f5a623;
+  --warn-bg: #2a2414;
+  --danger: #e5534b;
+  --danger-bg: #261414;
+  --chart-track: #2c313a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 8px rgba(0, 0, 0, 0.2);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); }
+body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); }

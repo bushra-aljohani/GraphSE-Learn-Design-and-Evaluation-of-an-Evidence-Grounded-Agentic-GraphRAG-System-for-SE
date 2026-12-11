@@ -1,0 +1,852 @@
+[
+  {
+    "approval_line": 516,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0044",
+    "to_id": "CONCEPT::Concept::0047",
+    "source_chunk_id": "KA03_1.2",
+    "page": 84,
+    "span_sha256": "b22f64cabaf7e7a8aeb2ef9b34076cb3024b188b73ddd9beffc5a0e472cefac0"
+  },
+  {
+    "approval_line": 517,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0044",
+    "to_id": "CONCEPT::Concept::0267",
+    "source_chunk_id": "KA03_1.2",
+    "page": 84,
+    "span_sha256": "e746e28bb3e1ca6a3f009cf4bf56e4f5eb2997e9b44c94e81795408dd268e531"
+  },
+  {
+    "approval_line": 518,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0053",
+    "to_id": "CONCEPT::Concept::0054",
+    "source_chunk_id": "KA03_2.1",
+    "page": 88,
+    "span_sha256": "083b1371c8861a8d474b9fe93b5c0cbe3b1dfa7cb0a455f5601445931a1beedb"
+  },
+  {
+    "approval_line": 520,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0058",
+    "to_id": "CONCEPT::Technique::0501",
+    "source_chunk_id": "KA03_2.2",
+    "page": 88,
+    "span_sha256": "8305506dcf51c773e326f9bfa9f8f186999d59d350808207174f1b679583e38e"
+  },
+  {
+    "approval_line": 523,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Definition::0433",
+    "to_id": "CONCEPT::Concept::0073",
+    "source_chunk_id": "KA03_3.8",
+    "page": 89,
+    "span_sha256": "5ce8d74d45b62a12089876d1871cf985bdc6fec2a6822fe830f3c4bb5e3a00e8"
+  },
+  {
+    "approval_line": 524,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Artifact::0005",
+    "to_id": "CONCEPT::Artifact::0006",
+    "source_chunk_id": "KA03_4.6",
+    "page": 89,
+    "span_sha256": "b4a819e15a67728acf98f82daf729e44b2a5027b8266b79a4181273ffb125882"
+  },
+  {
+    "approval_line": 525,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0088",
+    "to_id": "CONCEPT::Concept::0086",
+    "source_chunk_id": "KA03_4.4",
+    "page": 92,
+    "span_sha256": "34516924f19d227e878da78c0529022c9f7a5c5ac8eb4e782faa3859a9aa1b49"
+  },
+  {
+    "approval_line": 526,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0090",
+    "to_id": "CONCEPT::Artifact::0008",
+    "source_chunk_id": "KA03_4.5",
+    "page": 92,
+    "span_sha256": "402e6c2df9ecc047c6f86f4f40a124b9f6acfd22a05385177ca255a286f4240d"
+  },
+  {
+    "approval_line": 527,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0094",
+    "to_id": "CONCEPT::Concept::0095",
+    "source_chunk_id": "KA03_5.2",
+    "page": 93,
+    "span_sha256": "38dcdb538425f6fcf4b999c3e29f2f3a0f2d82be28bf7f4cdb2fbc5e162747c0"
+  },
+  {
+    "approval_line": 528,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0105",
+    "to_id": "CONCEPT::Concept::0106",
+    "source_chunk_id": "KA03_5.6",
+    "page": 94,
+    "span_sha256": "c11ebbb9ea16904bc34f69afa5ec1e35e5e0e559f2d531d8e9a92e3f4cfdfab1"
+  },
+  {
+    "approval_line": 529,
+    "origin": "initial",
+    "type": "improves",
+    "from_id": "CONCEPT::Concept::0105",
+    "to_id": "CONCEPT::Principle::0486",
+    "source_chunk_id": "KA03_5.6",
+    "page": 94,
+    "span_sha256": "66b9c15e6dad5df62bd884e1e565b8b06091ccf6173c822f8d094cd1c9fbb2e7"
+  },
+  {
+    "approval_line": 530,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0108",
+    "to_id": "CONCEPT::Concept::0110",
+    "source_chunk_id": "KA03_5.7",
+    "page": 94,
+    "span_sha256": "11e15a1078273282763ee58c615d031a92b0400608cfa0bf2bf6eca12633a624"
+  },
+  {
+    "approval_line": 533,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0518",
+    "to_id": "CONCEPT::Concept::0123",
+    "source_chunk_id": "KA03_5.11",
+    "page": 95,
+    "span_sha256": "885e5fd6d4ce6357f7cb9130bbfeabc1041f3d25968a712a49f9a250c7d88f36"
+  },
+  {
+    "approval_line": 534,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0142",
+    "to_id": "CONCEPT::Concept::0141",
+    "source_chunk_id": "KA03_6.4",
+    "page": 96,
+    "span_sha256": "3c594a9a63507fd4f3841636cd08f92ee3ecb15c27cd0030c1c85ee986b9dedf"
+  },
+  {
+    "approval_line": 535,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Artifact::0010",
+    "to_id": "CONCEPT::Artifact::0011",
+    "source_chunk_id": "KA04_1.1",
+    "page": 100,
+    "span_sha256": "4c1800038e30d609db9ca1d558f33586a1cd003a23299af8b1553798c3684b9f"
+  },
+  {
+    "approval_line": 536,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0148",
+    "to_id": "CONCEPT::Concept::0153",
+    "source_chunk_id": "KA04_1.2",
+    "page": 102,
+    "span_sha256": "80e116bc3f1195041c0dd64865ff9c3d0484e642fee9e4316211fdeb326e3ae0"
+  },
+  {
+    "approval_line": 537,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0166",
+    "to_id": "CONCEPT::Concept::0148",
+    "source_chunk_id": "KA04_1.2",
+    "page": 102,
+    "span_sha256": "e6f00e67ef7d110fdf563932e58c84051f67ffd5ead5801d396871d5be9d210e"
+  },
+  {
+    "approval_line": 539,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0150",
+    "to_id": "CONCEPT::Concept::0155",
+    "source_chunk_id": "KA04_1.3",
+    "page": 102,
+    "span_sha256": "2cb771fef58c3a0db35c3e5c29090628bbc1a0d1ed14843f12228896d0d43590"
+  },
+  {
+    "approval_line": 541,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0156",
+    "to_id": "CONCEPT::Artifact::0014",
+    "source_chunk_id": "KA04_1.4",
+    "page": 102,
+    "span_sha256": "30148d3f2dfe3d3af8c17e8ee76f56035a48a406c80ffe09f8c9c62c62352a93"
+  },
+  {
+    "approval_line": 542,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0166",
+    "to_id": "CONCEPT::Concept::0047",
+    "source_chunk_id": "KA04_2.1",
+    "page": 102,
+    "span_sha256": "7bcbc4c7b3d54fad6f9bb0fe696f605e7f994a563616bbd8aad1ce042e681bc0"
+  },
+  {
+    "approval_line": 543,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0170",
+    "to_id": "CONCEPT::Concept::0172",
+    "source_chunk_id": "KA04_2.2",
+    "page": 103,
+    "span_sha256": "b7a87e341648ed3848511bc895d18a2b90c676ec97ab706db24cdd13b69ead13"
+  },
+  {
+    "approval_line": 544,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0170",
+    "to_id": "CONCEPT::Concept::0173",
+    "source_chunk_id": "KA04_2.2",
+    "page": 103,
+    "span_sha256": "a0f5e2ce4713e624ccf72d7b17a7f7528082ccbb06a46bf72ff32e9d141634a3"
+  },
+  {
+    "approval_line": 551,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0201",
+    "to_id": "CONCEPT::Technique::0557",
+    "source_chunk_id": "KA04_3.8",
+    "page": 107,
+    "span_sha256": "e3bae8e9f3136e86c550dd0e7103276cedb7a60fbb77acbbf41fc52cadbaa043"
+  },
+  {
+    "approval_line": 552,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0100",
+    "to_id": "CONCEPT::Concept::0209",
+    "source_chunk_id": "KA04_4.2",
+    "page": 108,
+    "span_sha256": "c88364f1a028853f10d8200e6003047b17634c07b10432c8ce088c27e11f31af"
+  },
+  {
+    "approval_line": 553,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0207",
+    "to_id": "CONCEPT::Concept::0209",
+    "source_chunk_id": "KA04_4.2",
+    "page": 108,
+    "span_sha256": "c88364f1a028853f10d8200e6003047b17634c07b10432c8ce088c27e11f31af"
+  },
+  {
+    "approval_line": 554,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0211",
+    "to_id": "CONCEPT::Concept::0212",
+    "source_chunk_id": "KA04_4.3",
+    "page": 108,
+    "span_sha256": "bac8ac5a06ed5695fb05b80641d15f91425701189abdc14e77b323d3631daed9"
+  },
+  {
+    "approval_line": 556,
+    "origin": "initial",
+    "type": "improves",
+    "from_id": "CONCEPT::Concept::0215",
+    "to_id": "CONCEPT::Concept::0047",
+    "source_chunk_id": "KA04_4.4",
+    "page": 109,
+    "span_sha256": "9c31618c28429e4ea267125dfc78628b41e6e160f4de2d395202471dc7a23c90"
+  },
+  {
+    "approval_line": 557,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0214",
+    "to_id": "CONCEPT::Concept::0216",
+    "source_chunk_id": "KA04_4.4",
+    "page": 109,
+    "span_sha256": "0a6b715ba4581361b81ae40ffb9b64e5226c290368d7ef019f8ca836f700ab60"
+  },
+  {
+    "approval_line": 626,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0218",
+    "to_id": "CONCEPT::Concept::0219",
+    "source_chunk_id": "topic::KA04::4",
+    "page": 109,
+    "span_sha256": "ff3b7fcdb1caa53d7ecf06dbc3648e50e59c4139f34c29e2743dde15fbcfb0dd"
+  },
+  {
+    "approval_line": 559,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0218",
+    "to_id": "CONCEPT::Concept::0068",
+    "source_chunk_id": "KA04_4.5",
+    "page": 109,
+    "span_sha256": "ff3b7fcdb1caa53d7ecf06dbc3648e50e59c4139f34c29e2743dde15fbcfb0dd"
+  },
+  {
+    "approval_line": 560,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0219",
+    "to_id": "CONCEPT::Concept::0068",
+    "source_chunk_id": "KA04_4.5",
+    "page": 109,
+    "span_sha256": "ff3b7fcdb1caa53d7ecf06dbc3648e50e59c4139f34c29e2743dde15fbcfb0dd"
+  },
+  {
+    "approval_line": 561,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0220",
+    "to_id": "CONCEPT::Concept::0223",
+    "source_chunk_id": "KA04_4.6",
+    "page": 109,
+    "span_sha256": "98a132a767bd36b3c5250caba03012f80e5d9a99202723941678b4078f1cd98e"
+  },
+  {
+    "approval_line": 562,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0223",
+    "to_id": "CONCEPT::Concept::0224",
+    "source_chunk_id": "KA04_4.6",
+    "page": 109,
+    "span_sha256": "9353e766c0526c10ad75712db6efb7c54a84400530c0aed878ae061dff5f71c3"
+  },
+  {
+    "approval_line": 563,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0230",
+    "to_id": "CONCEPT::Concept::0233",
+    "source_chunk_id": "KA04_4.10",
+    "page": 110,
+    "span_sha256": "dd95a164ee302e223dc10412dc3efb04f6213bc7d60b8cc348c96c25e1867426"
+  },
+  {
+    "approval_line": 565,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0241",
+    "to_id": "CONCEPT::Technique::0569",
+    "source_chunk_id": "KA04_4.12",
+    "page": 111,
+    "span_sha256": "bde8501ee8010482ba12b5b58a62d6ad0ca199e4aac33c51637b71dd77fbcbbb"
+  },
+  {
+    "approval_line": 566,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Definition::0447",
+    "to_id": "CONCEPT::Concept::0245",
+    "source_chunk_id": "KA04_4.15",
+    "page": 111,
+    "span_sha256": "d892e4c7098a26774ff3bbec4df3f00f9edb4a46bef2d3f36c1f45fa3690f379"
+  },
+  {
+    "approval_line": 567,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Definition::0447",
+    "to_id": "CONCEPT::Concept::0247",
+    "source_chunk_id": "KA04_4.15",
+    "page": 111,
+    "span_sha256": "46de99e4b048d6425b1695b5389a3ca9ac6404c8437dcc180380d8cfe0c634db"
+  },
+  {
+    "approval_line": 568,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0248",
+    "to_id": "CONCEPT::Concept::0249",
+    "source_chunk_id": "KA04_4.16",
+    "page": 112,
+    "span_sha256": "d102234fcf50942779b50c325af7c9f9482095b76ddd2b49c7d7ea9fb2dbc565"
+  },
+  {
+    "approval_line": 569,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0250",
+    "to_id": "CONCEPT::Concept::0166",
+    "source_chunk_id": "KA04_4.17",
+    "page": 112,
+    "span_sha256": "14030322d7f3c57af8ba12bae85972c74bd7794a4a4ffd5f2bca8a49c5748e5e"
+  },
+  {
+    "approval_line": 570,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0252",
+    "to_id": "CONCEPT::Concept::0251",
+    "source_chunk_id": "KA04_5.1",
+    "page": 112,
+    "span_sha256": "b5a1501f7f84736f5eaeec9db181a00b4a3ea15438986a03c78e96e104009240"
+  },
+  {
+    "approval_line": 571,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0253",
+    "to_id": "CONCEPT::Concept::0252",
+    "source_chunk_id": "KA04_5.1",
+    "page": 112,
+    "span_sha256": "1866b4746b2419cd96a991f114c504379c7c770e879c5c71a0fd40c173887cac"
+  },
+  {
+    "approval_line": 630,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0256",
+    "to_id": "CONCEPT::Concept::0257",
+    "source_chunk_id": "topic::KA04::5",
+    "page": 112,
+    "span_sha256": "7c341c6a972e82b19105d2ea760a6a6841e0d5152972ca2302f27445df15f376"
+  },
+  {
+    "approval_line": 574,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0262",
+    "to_id": "CONCEPT::Concept::0261",
+    "source_chunk_id": "KA04_5.4__part_02",
+    "page": 114,
+    "span_sha256": "4592536508647d5de6086234b4471c024994e332426aa5f87b057b2e29f9f05d"
+  },
+  {
+    "approval_line": 578,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0285",
+    "to_id": "CONCEPT::Technique::0592",
+    "source_chunk_id": "KA05_1.2.8",
+    "page": 121,
+    "span_sha256": "3ee27e4c14e157b24ad6b0acd73f4d5670a4ce9f3f0b425129fe6a0f7cb55181"
+  },
+  {
+    "approval_line": 583,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0319",
+    "to_id": "CONCEPT::Technique::0603",
+    "source_chunk_id": "KA05_2.2.7",
+    "page": 124,
+    "span_sha256": "c2d5d0ba7a10c768c2e44d5e93007a011562f3c5fdc849c523e071a3f202322d"
+  },
+  {
+    "approval_line": 584,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0319",
+    "to_id": "CONCEPT::Technique::0605",
+    "source_chunk_id": "KA05_2.2.7",
+    "page": 124,
+    "span_sha256": "0e44cad2926f9c7f3e1f388ee218cf8ccd51cc6c6cd8957b202c0f40424ee4e6"
+  },
+  {
+    "approval_line": 585,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0319",
+    "to_id": "CONCEPT::Technique::0609",
+    "source_chunk_id": "KA05_2.2.7",
+    "page": 124,
+    "span_sha256": "116ad3b0e854afb797e4f7a439c72432b778d4dcc6a1e844a58d773b1a442e9c"
+  },
+  {
+    "approval_line": 589,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0615",
+    "to_id": "CONCEPT::Concept::0104",
+    "source_chunk_id": "KA05_2.2.12",
+    "page": 126,
+    "span_sha256": "a2a5af0e6085f0b6a090f5f01d76cac9bec110b6e1e6c93052824d9c5c45cd50"
+  },
+  {
+    "approval_line": 590,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0624",
+    "to_id": "CONCEPT::Technique::0628",
+    "source_chunk_id": "KA05_3.1.4",
+    "page": 127,
+    "span_sha256": "fd21c313e1c72b82d30a60a57c7481d569a35d4df428236da9c1b9987a5d9ece"
+  },
+  {
+    "approval_line": 594,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0340",
+    "to_id": "CONCEPT::Technique::0645",
+    "source_chunk_id": "KA05_3.2.2",
+    "page": 129,
+    "span_sha256": "5e9d5711ddc7fa42a588c8675d30b47ef2ce6db1d5570ece8720e003a1a99b37"
+  },
+  {
+    "approval_line": 595,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0341",
+    "to_id": "CONCEPT::Concept::0342",
+    "source_chunk_id": "KA05_3.2.3",
+    "page": 129,
+    "span_sha256": "c969d9aae9e64f1efc08faedaee903657f87c40fbb06762f12f98bfbcf8ae95d"
+  },
+  {
+    "approval_line": 596,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0346",
+    "to_id": "CONCEPT::Concept::0347",
+    "source_chunk_id": "KA05_3.3.2",
+    "page": 130,
+    "span_sha256": "2f718f241b7185c895b2e34ee781260aa853091c45575be03d6d5f2625739196"
+  },
+  {
+    "approval_line": 597,
+    "origin": "initial",
+    "type": "improves",
+    "from_id": "CONCEPT::Technique::0655",
+    "to_id": "CONCEPT::Concept::0050",
+    "source_chunk_id": "KA05_3.5.1",
+    "page": 131,
+    "span_sha256": "d5def6629a9a8ae59374fa75468dc79a038cb06ff05046bf64ed97b967f35d44"
+  },
+  {
+    "approval_line": 598,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0668",
+    "to_id": "CONCEPT::Technique::0670",
+    "source_chunk_id": "KA05_3.8",
+    "page": 132,
+    "span_sha256": "1f5c73496c950e9d7dd5a8396ad71401191300250c73d3bea9bddaec9d689f8f"
+  },
+  {
+    "approval_line": 601,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0381",
+    "to_id": "CONCEPT::Concept::0382",
+    "source_chunk_id": "KA05_4.1.5",
+    "page": 133,
+    "span_sha256": "98123d2aaa140234761ae72ceb3a8111efe39fa7a6a2593c22aadb6a0fd873e9"
+  },
+  {
+    "approval_line": 602,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0381",
+    "to_id": "CONCEPT::Concept::0383",
+    "source_chunk_id": "KA05_4.1.5",
+    "page": 133,
+    "span_sha256": "98123d2aaa140234761ae72ceb3a8111efe39fa7a6a2593c22aadb6a0fd873e9"
+  },
+  {
+    "approval_line": 604,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0392",
+    "to_id": "CONCEPT::Concept::0315",
+    "source_chunk_id": "KA05_5.1.1",
+    "page": 135,
+    "span_sha256": "8154d99b9493ac3d688c38a67a32bf9dcca6241ee828e3d919cec27e14ce03fb"
+  },
+  {
+    "approval_line": 605,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0678",
+    "to_id": "CONCEPT::Concept::0394",
+    "source_chunk_id": "KA05_5.1.2",
+    "page": 135,
+    "span_sha256": "8e4ca2e0f97c88dd2fe7c950ddcb2c7b18c3dc1cd842ab4189414392d6d8587c"
+  },
+  {
+    "approval_line": 606,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0393",
+    "to_id": "CONCEPT::Concept::0394",
+    "source_chunk_id": "KA05_5.1.2",
+    "page": 135,
+    "span_sha256": "2df28da71c30a74fa4f36731b6b520fccf42674994fca47b2d00ea801fccd480"
+  },
+  {
+    "approval_line": 608,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0402",
+    "to_id": "CONCEPT::Concept::0052",
+    "source_chunk_id": "KA05_5.1.9",
+    "page": 136,
+    "span_sha256": "9eb5b64dfc8a2eee0ff7f207e529ca9f45c5ee47d678e26125c8ba5fa05d2e41"
+  },
+  {
+    "approval_line": 609,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0402",
+    "to_id": "CONCEPT::Concept::0403",
+    "source_chunk_id": "KA05_5.1.9",
+    "page": 136,
+    "span_sha256": "30a2891347e23092e4e29cc09837f8b4a585dc40a4a8be89fa0fd25331f9c9fa"
+  },
+  {
+    "approval_line": 611,
+    "origin": "initial",
+    "type": "improves",
+    "from_id": "CONCEPT::Artifact::0035",
+    "to_id": "CONCEPT::Concept::0402",
+    "source_chunk_id": "KA05_5.1.9",
+    "page": 136,
+    "span_sha256": "649b9ea2bae7623c0fdeeda1629e1da3fca6c11710071ee0a0e005026986ce4c"
+  },
+  {
+    "approval_line": 612,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0405",
+    "to_id": "CONCEPT::Technique::0685",
+    "source_chunk_id": "KA05_5.2.1",
+    "page": 137,
+    "span_sha256": "732501e5f28048fe29248b3884a6302960d5aeb67c24a0618d3291b2e2a766d6"
+  },
+  {
+    "approval_line": 613,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0690",
+    "to_id": "CONCEPT::Concept::0407",
+    "source_chunk_id": "KA05_5.2.2",
+    "page": 137,
+    "span_sha256": "1e7cbd1c56ef3b5e210d900ff23e2a361845e92a76dd6c8ca79a53349f34322a"
+  },
+  {
+    "approval_line": 617,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0714",
+    "to_id": "CONCEPT::Technique::0715",
+    "source_chunk_id": "KA05_7.2",
+    "page": 143,
+    "span_sha256": "2838c25468aab8c7bacad54ce54aef871fc42e05f16741cb991f5917dda8a00a"
+  },
+  {
+    "approval_line": 619,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0040",
+    "to_id": "CONCEPT::Concept::0041",
+    "source_chunk_id": "topic::KA03::1",
+    "page": 84,
+    "span_sha256": "0823452d64d2e1742b0c164c7d0a32f2b6a07f44d71e827752e750a75943c2dd"
+  },
+  {
+    "approval_line": 620,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0077",
+    "to_id": "CONCEPT::Concept::0079",
+    "source_chunk_id": "topic::KA03::4",
+    "page": 89,
+    "span_sha256": "b5665365cbf67651dfe3f7de084477a282ad3878bbe334a6d309c006743e6665"
+  },
+  {
+    "approval_line": 621,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0079",
+    "to_id": "CONCEPT::Concept::0080",
+    "source_chunk_id": "topic::KA03::4",
+    "page": 90,
+    "span_sha256": "a1c49624d6f4269cdfc83ed5df020c5786cc99353f3122cd16310e4f1c4d3851"
+  },
+  {
+    "approval_line": 622,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0092",
+    "to_id": "CONCEPT::Concept::0093",
+    "source_chunk_id": "topic::KA03::5",
+    "page": 93,
+    "span_sha256": "b4877de7aa59ba5dbc1e537cd36425f54bf65698a8d55756077cc7405e917ace"
+  },
+  {
+    "approval_line": 623,
+    "origin": "topic_level",
+    "type": "improves",
+    "from_id": "CONCEPT::Principle::0486",
+    "to_id": "CONCEPT::Concept::0106",
+    "source_chunk_id": "topic::KA03::5",
+    "page": 94,
+    "span_sha256": "66b9c15e6dad5df62bd884e1e565b8b06091ccf6173c822f8d094cd1c9fbb2e7"
+  },
+  {
+    "approval_line": 624,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Artifact::0010",
+    "to_id": "CONCEPT::Artifact::0011",
+    "source_chunk_id": "topic::KA04::1",
+    "page": 100,
+    "span_sha256": "e78517d0ba3c3036809fc41155993bc4727c3e524def1211e3f191450c2d26d6"
+  },
+  {
+    "approval_line": 625,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0195",
+    "to_id": "CONCEPT::Concept::0196",
+    "source_chunk_id": "topic::KA04::3",
+    "page": 105,
+    "span_sha256": "2b5e0fced238e7f3cc6d3bbb916c77ed132c91c69d944a0ab366d28c5003e19d"
+  },
+  {
+    "approval_line": 627,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Artifact::0024",
+    "to_id": "CONCEPT::Concept::0196",
+    "source_chunk_id": "topic::KA04::5",
+    "page": 113,
+    "span_sha256": "a75bd9ae4229faa4cf28fdb181d676a2a4d36eb86540c5edad30d16026d57b46"
+  },
+  {
+    "approval_line": 628,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0251",
+    "to_id": "CONCEPT::Concept::0252",
+    "source_chunk_id": "topic::KA04::5",
+    "page": 112,
+    "span_sha256": "bf8fa5de97e032be541c8f9d1564bc08bafdebd2faf5ec3950dfa40d06f78a12"
+  },
+  {
+    "approval_line": 629,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0254",
+    "to_id": "CONCEPT::Concept::0255",
+    "source_chunk_id": "topic::KA04::5",
+    "page": 112,
+    "span_sha256": "aec457e7ada6c36ebdc17bdc522779f41ee49efd54664b35c7ca6dff7dc2e290"
+  },
+  {
+    "approval_line": 631,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0243",
+    "to_id": "CONCEPT::Concept::0258",
+    "source_chunk_id": "topic::KA04::5",
+    "page": 113,
+    "span_sha256": "0a77295ce81467256eec352ab1627c48b659ea3f3715dcd9bfd0c6432e91cafe"
+  },
+  {
+    "approval_line": 632,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0196",
+    "to_id": "CONCEPT::Concept::0300",
+    "source_chunk_id": "topic::KA05::2",
+    "page": 122,
+    "span_sha256": "93ec8677581b1c5c9b68bcfc9a8d896a40c3614175f3abb584163f506c55c9e7"
+  },
+  {
+    "approval_line": 633,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0305",
+    "to_id": "CONCEPT::Concept::0303",
+    "source_chunk_id": "topic::KA05::2",
+    "page": 123,
+    "span_sha256": "34e964e7f9108760454181ffce83883eeefc515da773339c671bd5c4db811a71"
+  },
+  {
+    "approval_line": 634,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0386",
+    "to_id": "CONCEPT::Technique::0634",
+    "source_chunk_id": "topic::KA05::3",
+    "page": 130,
+    "span_sha256": "fff22a6655d594923b121f6bf4d9a4529876a5d20d4e5d336b2b4d2b6bac0ac9"
+  },
+  {
+    "approval_line": 635,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0393",
+    "to_id": "CONCEPT::Concept::0394",
+    "source_chunk_id": "topic::KA05::5",
+    "page": 135,
+    "span_sha256": "ed06c0077d971814cd21e9ac46381d0dbc397500b43419ed6409f152f2828fb7"
+  },
+  {
+    "approval_line": 636,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0427",
+    "to_id": "CONCEPT::Technique::0708",
+    "source_chunk_id": "topic::KA05::7",
+    "page": 142,
+    "span_sha256": "fe44799ff2bdaefe40c11b5df2e664e9f492072a3bc60dc028c73a4a6ecebf9c"
+  },
+  {
+    "approval_line": 637,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Concept::0427",
+    "to_id": "CONCEPT::Technique::0711",
+    "source_chunk_id": "topic::KA05::7",
+    "page": 142,
+    "span_sha256": "776bbd8c6006bd104ac43ac55020a945cd8449cb1e24cd5b35f4fe40a0884160"
+  },
+  {
+    "approval_line": 638,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0714",
+    "to_id": "CONCEPT::Technique::0715",
+    "source_chunk_id": "topic::KA05::7",
+    "page": 143,
+    "span_sha256": "0957c0cfc571efcc735200a0684b73f9283169358e92055a776925e452d5972f"
+  },
+  {
+    "approval_line": 639,
+    "origin": "topic_level",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0714",
+    "to_id": "CONCEPT::Technique::0708",
+    "source_chunk_id": "topic::KA05::7",
+    "page": 142,
+    "span_sha256": "fe44799ff2bdaefe40c11b5df2e664e9f492072a3bc60dc028c73a4a6ecebf9c"
+  },
+  {
+    "approval_line": 642,
+    "origin": "initial",
+    "type": "related_to",
+    "from_id": "CONCEPT::Technique::0717",
+    "to_id": "CONCEPT::Technique::0622",
+    "source_chunk_id": "KA05_3.1.2",
+    "page": 127,
+    "span_sha256": "187098f25d7fb483e297a18e57f4d5d9524910f1016159d694e44f1f4d49eaac"
+  }
+]

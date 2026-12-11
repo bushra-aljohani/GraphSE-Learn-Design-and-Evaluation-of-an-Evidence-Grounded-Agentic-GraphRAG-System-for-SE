@@ -1,0 +1,803 @@
+{
+  "cases": [
+    {
+      "base_prompt_id": "TUT-KA03-1-01",
+      "case_id": "TUT-KA03-1-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-01",
+      "case_id": "TUT-KA03-1-01-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-02",
+      "case_id": "TUT-KA03-1-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-02",
+      "case_id": "TUT-KA03-1-02-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-03",
+      "case_id": "TUT-KA03-1-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-03",
+      "case_id": "TUT-KA03-1-03-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-04",
+      "case_id": "TUT-KA03-1-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-1-04",
+      "case_id": "TUT-KA03-1-04-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-01",
+      "case_id": "TUT-KA03-2-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-01",
+      "case_id": "TUT-KA03-2-01-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-02",
+      "case_id": "TUT-KA03-2-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-02",
+      "case_id": "TUT-KA03-2-02-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-03",
+      "case_id": "TUT-KA03-2-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-03",
+      "case_id": "TUT-KA03-2-03-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-04",
+      "case_id": "TUT-KA03-2-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-2-04",
+      "case_id": "TUT-KA03-2-04-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-01",
+      "case_id": "TUT-KA03-3-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-01",
+      "case_id": "TUT-KA03-3-01-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-02",
+      "case_id": "TUT-KA03-3-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-02",
+      "case_id": "TUT-KA03-3-02-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-03",
+      "case_id": "TUT-KA03-3-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-03",
+      "case_id": "TUT-KA03-3-03-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-04",
+      "case_id": "TUT-KA03-3-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-3-04",
+      "case_id": "TUT-KA03-3-04-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-01",
+      "case_id": "TUT-KA03-4-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-01",
+      "case_id": "TUT-KA03-4-01-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-02",
+      "case_id": "TUT-KA03-4-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-02",
+      "case_id": "TUT-KA03-4-02-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-03",
+      "case_id": "TUT-KA03-4-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-03",
+      "case_id": "TUT-KA03-4-03-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-04",
+      "case_id": "TUT-KA03-4-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA03-4-04",
+      "case_id": "TUT-KA03-4-04-ES",
+      "condition": "ES",
+      "ka": "KA03",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-01",
+      "case_id": "TUT-KA04-1-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-01",
+      "case_id": "TUT-KA04-1-01-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-02",
+      "case_id": "TUT-KA04-1-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-02",
+      "case_id": "TUT-KA04-1-02-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-03",
+      "case_id": "TUT-KA04-1-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-03",
+      "case_id": "TUT-KA04-1-03-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-04",
+      "case_id": "TUT-KA04-1-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-1-04",
+      "case_id": "TUT-KA04-1-04-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-01",
+      "case_id": "TUT-KA04-2-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-01",
+      "case_id": "TUT-KA04-2-01-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-02",
+      "case_id": "TUT-KA04-2-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-02",
+      "case_id": "TUT-KA04-2-02-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-03",
+      "case_id": "TUT-KA04-2-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-03",
+      "case_id": "TUT-KA04-2-03-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-04",
+      "case_id": "TUT-KA04-2-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-2-04",
+      "case_id": "TUT-KA04-2-04-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-01",
+      "case_id": "TUT-KA04-3-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-01",
+      "case_id": "TUT-KA04-3-01-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-02",
+      "case_id": "TUT-KA04-3-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-02",
+      "case_id": "TUT-KA04-3-02-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-03",
+      "case_id": "TUT-KA04-3-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-03",
+      "case_id": "TUT-KA04-3-03-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-04",
+      "case_id": "TUT-KA04-3-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-3-04",
+      "case_id": "TUT-KA04-3-04-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-01",
+      "case_id": "TUT-KA04-4-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-01",
+      "case_id": "TUT-KA04-4-01-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-02",
+      "case_id": "TUT-KA04-4-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-02",
+      "case_id": "TUT-KA04-4-02-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-03",
+      "case_id": "TUT-KA04-4-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-03",
+      "case_id": "TUT-KA04-4-03-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-04",
+      "case_id": "TUT-KA04-4-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA04-4-04",
+      "case_id": "TUT-KA04-4-04-ES",
+      "condition": "ES",
+      "ka": "KA04",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-01",
+      "case_id": "TUT-KA05-1-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-01",
+      "case_id": "TUT-KA05-1-01-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-02",
+      "case_id": "TUT-KA05-1-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-02",
+      "case_id": "TUT-KA05-1-02-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-03",
+      "case_id": "TUT-KA05-1-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-03",
+      "case_id": "TUT-KA05-1-03-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-04",
+      "case_id": "TUT-KA05-1-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-1-04",
+      "case_id": "TUT-KA05-1-04-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "explanation_simplification"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-01",
+      "case_id": "TUT-KA05-2-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-01",
+      "case_id": "TUT-KA05-2-01-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-02",
+      "case_id": "TUT-KA05-2-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-02",
+      "case_id": "TUT-KA05-2-02-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-03",
+      "case_id": "TUT-KA05-2-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-03",
+      "case_id": "TUT-KA05-2-03-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-04",
+      "case_id": "TUT-KA05-2-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-2-04",
+      "case_id": "TUT-KA05-2-04-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "worked_example"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-01",
+      "case_id": "TUT-KA05-3-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-01",
+      "case_id": "TUT-KA05-3-01-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-02",
+      "case_id": "TUT-KA05-3-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-02",
+      "case_id": "TUT-KA05-3-02-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-03",
+      "case_id": "TUT-KA05-3-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-03",
+      "case_id": "TUT-KA05-3-03-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-04",
+      "case_id": "TUT-KA05-3-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-3-04",
+      "case_id": "TUT-KA05-3-04-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "comparison"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-01",
+      "case_id": "TUT-KA05-4-01-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-01",
+      "case_id": "TUT-KA05-4-01-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-02",
+      "case_id": "TUT-KA05-4-02-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-02",
+      "case_id": "TUT-KA05-4-02-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "foundation",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-03",
+      "case_id": "TUT-KA05-4-03-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-03",
+      "case_id": "TUT-KA05-4-03-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "developing",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-04",
+      "case_id": "TUT-KA05-4-04-EPLUS",
+      "condition": "E+",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    },
+    {
+      "base_prompt_id": "TUT-KA05-4-04",
+      "case_id": "TUT-KA05-4-04-ES",
+      "condition": "ES",
+      "ka": "KA05",
+      "learner_level": "advanced",
+      "request_family": "misconception_remediation"
+    }
+  ],
+  "conditions": [
+    "E+",
+    "ES"
+  ],
+  "excluded_condition": {
+    "condition": "E0",
+    "reason": "deterministic insufficient-evidence guard; no LLM judgment"
+  },
+  "planned_judges": [
+    {
+      "exact_model_id": null,
+      "family": "DeepSeek",
+      "provider": "direct",
+      "substitution": "requires approval"
+    },
+    {
+      "exact_model_id": null,
+      "family": "Gemini",
+      "provider": "direct Google",
+      "substitution": "requires approval"
+    },
+    {
+      "exact_model_id": null,
+      "family": "Claude",
+      "provider": "direct Anthropic",
+      "substitution": "requires approval"
+    }
+  ],
+  "planned_verdicts": 288,
+  "schema_version": "tutor-eval-judge-manifest-1.0.0",
+  "status": "frozen_before_generation"
+}

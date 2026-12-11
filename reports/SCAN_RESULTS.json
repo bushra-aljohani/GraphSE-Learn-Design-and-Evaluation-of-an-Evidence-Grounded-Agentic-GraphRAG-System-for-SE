@@ -1,0 +1,15 @@
+{
+  "files_scanned": 431,
+  "bytes_scanned": 18088272,
+  "source_text_hits": 0,
+  "secret_hits": 0,
+  "personal_data_hits": 0,
+  "exclusion_hits": 0,
+  "hits": {
+    "source_text": [],
+    "secret": [],
+    "personal_data": [],
+    "exclusions": []
+  },
+  "scope": "Public working-tree files excluding .git, _build, caches and this generated report. JSON/CSV content fields and Python string literals scanned independently to avoid matches spanning unrelated fields. Required concept/section/ID/hash/reference metadata is excluded from passage detection. Known credential formats, contact/deployment patterns and explicit rating IDs are checked separately. A scoped reproducible scan, not a universal absence proof."
+}

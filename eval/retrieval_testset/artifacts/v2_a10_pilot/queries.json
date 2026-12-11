@@ -1,0 +1,1640 @@
+[
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0504"
+    ],
+    "content_word_overlap": 0.14285714285714285,
+    "generator_call_id": "cd032204-4869-4ce6-8609-b1e325c463f8",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "1074f0b15ac256fe317185d49850f3a77907f0581faacc046226134455d88210",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Design for Concurrency"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA03",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "10c22bcf4c768b515be4e94bcafc71bf3e8fb5f70b2584bcc8c7533217f2e7f9"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "30dd3d482df19f8668d05f35c04b21a32f956a9dfed124629d39435dda967e32",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What does the concept of designing for simultaneous execution involve in software development?",
+    "query_id": "V2-KA03-T1-003",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "cce3ffea91b5ab15b9328f339c7ab60f4d61315e1df04cf4955db37f1a3d7e80",
+    "source_names": [
+      "Design for Concurrency"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA03_3.1",
+      "section": "Software Design > 3. Software Design Qualities > 3.1. Concurrency",
+      "page": 88,
+      "sha256": "4efacd53191ee3e5f422ed1927f76fcafaef54f973e20dae7aae96ea2b8fb7a5"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "a2c6facf8fe844ddf2f0707a934c544a6001e30d71741607c9f8c320319b90f9",
+        "concept_id": "CONCEPT::Technique::0504",
+        "pdf_page_end": 88,
+        "pdf_page_start": 88,
+        "section": "Software Design > 3. Software Design Qualities > 3.1. Concurrency",
+        "sentence_id": "E1",
+        "sentence_sha256": "4efacd53191ee3e5f422ed1927f76fcafaef54f973e20dae7aae96ea2b8fb7a5",
+        "source_chunk_id": "KA03_3.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0056"
+    ],
+    "content_word_overlap": 0.2857142857142857,
+    "generator_call_id": "22c2c268-d0fd-43c8-9b3d-ff0a87c7e236",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "9c2a78f8a4ba21a3ed05e0dacb2256bce1987373fb56858fb65bca5c927b9659",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Data Persistence"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA03",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "5a2ed2c07dafe59df50208dcfb849ae9d15779c0a9ce312b80662c8fd8ebd53f",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What does the concept of maintaining and storing data within a system entail?",
+    "query_id": "V2-KA03-T1-006",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "40bb47afbf8d7792bcfc686397cd2d1f8b3d719fa41ee935b728d0310c269d76",
+    "source_names": [
+      "Data Persistence",
+      "Data persistence"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA03_3.3",
+      "section": "Software Design > 3. Software Design Qualities > 3.3. Data Persistence",
+      "page": 89,
+      "sha256": "a867f0e133f2ee4f1d986745aa28319b4e053a936deaf97f32bbdb30dc3616f0"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "a635ccc302e537063e0d8fa005164f146e61b10cca58b22292c24ed0957ff173",
+        "concept_id": "CONCEPT::Concept::0056",
+        "pdf_page_end": 89,
+        "pdf_page_start": 89,
+        "section": "Software Design > 3. Software Design Qualities > 3.3. Data Persistence",
+        "sentence_id": "E1",
+        "sentence_sha256": "a867f0e133f2ee4f1d986745aa28319b4e053a936deaf97f32bbdb30dc3616f0",
+        "source_chunk_id": "KA03_3.3",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Principle::0473"
+    ],
+    "content_word_overlap": 0.5,
+    "generator_call_id": "5a5cabbb-56de-48c2-af9d-37bbd53107d3",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "63eca0811b93960b22cfd60a198a70428268a1b58d17ed274adf2de72e53093d",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Modularization"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA03",
+    "longest_verbatim_run": 2,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.4",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+      "page": 85,
+      "sha256": "5e8637d074f621b2acbc61bf1323b87572eb64edbe5d791faff36bdbd4a7d38a"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "23fcb054594f223631e0219f9a04addf8290f7d93787458e89738184f58fc149",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the role of breaking down large software into smaller components?",
+    "query_id": "V2-KA03-T2-004",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "e71780c89a82a93e9d321740c1d2273e9e98f61a377b12e4dc08eb5a6acd303d",
+    "source_names": [
+      "Modularization"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA03_1.4",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+      "page": 85,
+      "sha256": "a3dc7aa87eee055d39d1be61e8110c221baec26b0e3bfe468cbec652629480e1"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "164d62536580dfb0708426487ffc9b84e9d5da3798b1815eaece025e6b4dc98c",
+        "concept_id": "CONCEPT::Principle::0473",
+        "pdf_page_end": 86,
+        "pdf_page_start": 86,
+        "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+        "sentence_id": "E1",
+        "sentence_sha256": "a3dc7aa87eee055d39d1be61e8110c221baec26b0e3bfe468cbec652629480e1",
+        "source_chunk_id": "KA03_1.4",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Principle::0480"
+    ],
+    "content_word_overlap": 0.5714285714285714,
+    "generator_call_id": "a081fc3f-8484-407c-a968-3bca63446b01",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "d45865c15ce75b26039e780926c6566e852a9698ea794ad4a97d8a3283ae6f31",
+    "generator_prompt_version": "retrieval-query-v1.2.1-retry-v1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Verifiability"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA03",
+    "longest_verbatim_run": 4,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.4",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+      "page": 85,
+      "sha256": "796a82e758c2904344e00ff98a4707098b155ace44f6b10f1aefb4da99b68d11"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "c6e123f570da6979c141e0af827bb7b4e19570abc47e2d125a3e107d6a6049e0",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the purpose of ensuring that a design can be checked against its requirements and constraints?",
+    "query_id": "V2-KA03-T2-015",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "5fb771f4a0d7a8825253896607f70a99a65a075e3f5787b768e15bbd695aedad",
+    "source_names": [
+      "Verifiability"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA03_1.4",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+      "page": 85,
+      "sha256": "8c3805e0cc3eea17e0d5a499952176b4b43c853c259668d754a5111bf5624c84"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "5b8db64e47532bcbb3afa03b533743f68bf7c090fee0a35ffc70ffc9bc543c00",
+        "concept_id": "CONCEPT::Principle::0480",
+        "pdf_page_end": 86,
+        "pdf_page_start": 86,
+        "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+        "sentence_id": "E1",
+        "sentence_sha256": "8c3805e0cc3eea17e0d5a499952176b4b43c853c259668d754a5111bf5624c84",
+        "source_chunk_id": "KA03_1.4",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0083"
+    ],
+    "content_word_overlap": 0.0,
+    "generator_call_id": "a2fc9525-ba62-4435-ac5d-6a8044c707be",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "b2c61123b5a540db53d4a07befd9c7b3645d6b706330b61efbddc64031c39d28",
+    "generator_prompt_version": "retrieval-query-v1.2.1-retry-v1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Class and object diagrams"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA03",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "873878d98a75489047ea6c1d7c3243eceb8be2b6fae56b34720b6d044b70240b",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "How do visual representations of categories and instances show their connections?",
+    "query_id": "V2-KA03-T4-011",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "6fbf1087150f7a2a95b0b9f4b468f352584c02441a4fa779105c9c9525628d73",
+    "source_names": [
+      "Class and object diagrams"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA03_4.1",
+      "section": "Software Design > 4. Recording Software Designs > 4.1. Model-Based Design",
+      "page": 90,
+      "sha256": "8b90cd221918a2be3771b74c61d168dcddb28758827c35f09ad68b1c453de2d1"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "af59f9652f20a760a7bc3bb8df5d3a137356703f108c4d7232a07ab1316adc4c",
+        "concept_id": "CONCEPT::Concept::0083",
+        "pdf_page_end": 91,
+        "pdf_page_start": 91,
+        "section": "Software Design > 4. Recording Software Designs > 4.2. Structural Design Descriptions",
+        "sentence_id": "E1",
+        "sentence_sha256": "8b90cd221918a2be3771b74c61d168dcddb28758827c35f09ad68b1c453de2d1",
+        "source_chunk_id": "KA03_4.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0196"
+    ],
+    "content_word_overlap": 0.4,
+    "generator_call_id": "ed49f5b6-adb6-44b1-8c86-95dd540cfe47",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "5e86ed3cf880f37b4aa9f2e3e0aaa9f815df0acb65fdb95e0707e437b7bd1641",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Unit Testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 2,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.4",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.4. Software Design Principles",
+      "page": 85,
+      "sha256": "b5b8fa1ad51c96003ce702c9a45ecb0db83d287c5f8d13f3ab7c59cb807f2cc6"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "35f28d9483453241bcd395bb8ae7e522fe13209e6c847272bdff79333b4b152e",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the purpose of testing individual components in isolation?",
+    "query_id": "V2-KA04-T1-008",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "10beaec3845af0fcc66adab0b3ad25a5aabe48deced63e3a8d6320ea8efe6352",
+    "source_names": [
+      "Unit Testing",
+      "unit testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_2.1.1",
+      "section": "Software Testing > 2. Test Levels > 2.1. The Target of the Test > 2.1.1. Unit Testing",
+      "page": 122,
+      "sha256": "fa5c28e04985e09f4bcab3e1a367b6122085c479c5a273bcfd729532837ebee2"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "eed360778d0b51c53522469ea2115de67fdd8b57956ad1b049de4ead3f79ec28",
+        "concept_id": "CONCEPT::Concept::0196",
+        "pdf_page_end": 122,
+        "pdf_page_start": 122,
+        "section": "Software Testing > 2. Test Levels > 2.1. The Target of the Test > 2.1.1. Unit Testing",
+        "sentence_id": "E8",
+        "sentence_sha256": "fa5c28e04985e09f4bcab3e1a367b6122085c479c5a273bcfd729532837ebee2",
+        "source_chunk_id": "KA05_2.1.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0168"
+    ],
+    "content_word_overlap": 0.5714285714285714,
+    "generator_call_id": "0fd30244-b57b-4962-bb34-f26b78f74f7d",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "3ad61039afe774444ed5158d6a5746d40019b9eeb4181dc56f34f54cfec7cae0",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "deployment pipeline"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 4,
+    "longest_verbatim_text": {
+      "chunk_id": "KA04_2.1",
+      "section": "Software Construction > 2. Managing Construction > 2.1. Construction in Life Cycle Models",
+      "page": 102,
+      "sha256": "19285e4ec72f426149823f02c73fb185b7f128c22d18b94a4d06321de51e1310"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "ab9e6a21cd2dee09a7fb11a11fafa9ea807cc700f8bd20808c769132d7cb614d",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the definition of a release process that automates testing and deployment activities?",
+    "query_id": "V2-KA04-T1-019",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "b33e160d00e35d4679a8c2a71b710fbc38d872fecc82c4e1e00ae7a80c98fe5b",
+    "source_names": [
+      "deployment pipeline"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_2.1",
+      "section": "Software Construction > 2. Managing Construction > 2.1. Construction in Life Cycle Models",
+      "page": 102,
+      "sha256": "7988d14dee6b9c8e12ee1a1d3f98e6b31b99774b2ff78915af0b8bd01f47aa2a"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "6b3c1b8d78b5de96151824a146adb9881149738f3134dadd97d21129d14c8308",
+        "concept_id": "CONCEPT::Concept::0168",
+        "pdf_page_end": 103,
+        "pdf_page_start": 103,
+        "section": "Software Construction > [PASSAGE:d7e44412d973dc2ccb1e2dad5309c0b90dda8447808ba7debdf5fb2188ea3182]",
+        "sentence_id": "E3",
+        "sentence_sha256": "7988d14dee6b9c8e12ee1a1d3f98e6b31b99774b2ff78915af0b8bd01f47aa2a",
+        "source_chunk_id": "KA04_2.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0228"
+    ],
+    "content_word_overlap": 0.2857142857142857,
+    "generator_call_id": "b3b50d61-2eda-40d7-aa5b-05a77d3992b7",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "1a6c25256bcae13c169e021d5235e065f59acad30ccd6a0bdbccdec0f079e633",
+    "generator_prompt_version": "retrieval-query-v1.2.1-retry-v1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Runtime Configuration"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.2",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.2. Context of Software Design",
+      "page": 84,
+      "sha256": "1310ca2c8932dbd118668bd97442558a3e1f546b5e15c69699dfbd6024f548d8"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "ddf889ed519a5f97a12d3c887412f5ddac00e986ecc26bde013d515425967f6c",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What does the process of adjusting settings during program execution entail?",
+    "query_id": "V2-KA04-T1-023",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "2b9773b6c6b83d0286cb3cbe751984891238ae560ed51c579101a8c947b7274a",
+    "source_names": [
+      "Runtime Configuration"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_4.8",
+      "section": "Software Construction > 4. Construction Technologies > 4.8. Runtime Configuration and Internationalization",
+      "page": 110,
+      "sha256": "77c0c4f798b0a02990745ed82c923dc8fa9509c102ea31a455b43f983fe3657d"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "8bfef1d4d9b18ffeb13b42bd8508f7326f52e237c4dcf3332c79854f133f16cc",
+        "concept_id": "CONCEPT::Concept::0228",
+        "pdf_page_end": 110,
+        "pdf_page_start": 110,
+        "section": "Software Construction > 4. Construction Technologies > 4.8. Runtime Configuration and Internationalization",
+        "sentence_id": "E2",
+        "sentence_sha256": "77c0c4f798b0a02990745ed82c923dc8fa9509c102ea31a455b43f983fe3657d",
+        "source_chunk_id": "KA04_4.8",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0231"
+    ],
+    "content_word_overlap": 0.5555555555555556,
+    "generator_call_id": "89022e5c-d187-4ae5-b32a-a64803f4199b",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "beeb1bccd9973bf321d89564a93176a672c858e887092d823ab2cba4689e0e8f",
+    "generator_prompt_version": "retrieval-query-v1.2.1-retry-v1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "semaphore"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 3,
+    "longest_verbatim_text": {
+      "chunk_id": "KA04_4.10",
+      "section": "Software Construction > 4. Construction Technologies > 4.10. Concurrency Primitives",
+      "page": 110,
+      "sha256": "784400a53c15454bbb6b6c45c07a332e366bf0a5828ab5d9f9668e7ae78ea755"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "01ce1abfcd467062a3fdc7e03dd796b46bc249a0fe3573ec51e4d97ec204a037",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "How does a protected variable help manage access to shared resources in concurrent programming?",
+    "query_id": "V2-KA04-T2-001",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "06135dc98c700b921582bd53f768bc972a6c66627056bcbf401fda3f30d19b56",
+    "source_names": [
+      "semaphore"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_4.10",
+      "section": "Software Construction > 4. Construction Technologies > 4.10. Concurrency Primitives",
+      "page": 110,
+      "sha256": "ea5831ae9f86d6fb25b21043064e17d321e214f9ad919d7ab78cc3b2996f3a94"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "06bce326243b7bc0e7d0d8ee8677b75578ed05f70bd63d95413c63b7a6ee4bee",
+        "concept_id": "CONCEPT::Concept::0231",
+        "pdf_page_end": 110,
+        "pdf_page_start": 110,
+        "section": "Software Construction > 4. Construction Technologies > 4.10. Concurrency Primitives",
+        "sentence_id": "E1",
+        "sentence_sha256": "ea5831ae9f86d6fb25b21043064e17d321e214f9ad919d7ab78cc3b2996f3a94",
+        "source_chunk_id": "KA04_4.10",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0248"
+    ],
+    "content_word_overlap": 0.16666666666666666,
+    "generator_call_id": "9dbb71b5-7f0f-46d1-a323-2c8c2faab684",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "72701b40b458c83200bbe8afd4c3961218285b768d95a79a68e1c1e15a1f9078",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Test-First Programming"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.2",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.2. Context of Software Design",
+      "page": 84,
+      "sha256": "ab2620f9b7154d9f9dc1b3c2d949d85d595fe77f45411b3dbe6e5b47da564177"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "29084154ad55584e6835d04ae68a83a74d39a52dda30637e91fe5ac8d74a7264",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is an advantage of programming that prioritizes testing before development?",
+    "query_id": "V2-KA04-T2-007",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "ce0d2c7d0f97dff375dd4dd022b3652e6b6e724a40e44692e280d8d3dbafb367",
+    "source_names": [
+      "Test-First Programming"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_4.16",
+      "section": "Software Construction > 4. Construction Technologies > 4.16. Test-First Programming",
+      "page": 112,
+      "sha256": "5a005290c4cee528d467a2d6301ec9a0f386ddeddec8b20efb6c325970c03518"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "3dd12372e12763b416560d9441179e40a89b061ffb9a48022fec174a96c1690c",
+        "concept_id": "CONCEPT::Concept::0248",
+        "pdf_page_end": 112,
+        "pdf_page_start": 112,
+        "section": "Software Construction > 4. Construction Technologies > 4.16. Test-First Programming",
+        "sentence_id": "E5",
+        "sentence_sha256": "5a005290c4cee528d467a2d6301ec9a0f386ddeddec8b20efb6c325970c03518",
+        "source_chunk_id": "KA04_4.16",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0220"
+    ],
+    "content_word_overlap": 0.14285714285714285,
+    "generator_call_id": "f9a2b3cc-c098-496c-80e5-af963f99a356",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "20f7343f3cecdffb6071c5ec43ceb635a8e0fa4779bb1ae47f6a0781e2b10f99",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Executable Models"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "fa51fd49abf67705d6a35d18218c115ff5633aec1f9ebfdc9d5d4956416f57f6"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "c16e156b5948015844e2b1756de5321dc9039d970325dda85c76dc77d6db3556",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is one purpose of creating runnable representations in software development?",
+    "query_id": "V2-KA04-T2-024",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "2d8b567b56feda9b957ae2aa319b4a047aca5a4310a2422f4e28a47f1c82427a",
+    "source_names": [
+      "Executable Models"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_4.6",
+      "section": "Software Construction > 4. Construction Technologies > 4.6. Executable Models",
+      "page": 109,
+      "sha256": "262ed1014bee91c74ed34a90eed4817ff61eb2327304c120b55f4ddd1ef78b1c"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "be8813da72bf036f27005b71887bab19cf19790da21d8589f92a96dcbbccd401",
+        "concept_id": "CONCEPT::Concept::0220",
+        "pdf_page_end": 109,
+        "pdf_page_start": 109,
+        "section": "Software Construction > 4. Construction Technologies > 4.6. Executable Models",
+        "sentence_id": "E4",
+        "sentence_sha256": "262ed1014bee91c74ed34a90eed4817ff61eb2327304c120b55f4ddd1ef78b1c",
+        "source_chunk_id": "KA04_4.6",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0229"
+    ],
+    "content_word_overlap": 0.42857142857142855,
+    "generator_call_id": "bcb98cf5-adbd-4f31-a38b-6ae015ef5ab8",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "018f48ce0795b64e91eef7cec8c42cef476b472e44a5a6f957c0315612f5b09c",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Internationalization"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 3,
+    "longest_verbatim_text": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "91b1ca71bcda3db680891780414287e896e60fba9dafe15edf4ccc42b20d7b01"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "4698b1a6e6f61fcc5dd160e72dc1db0fc57a01be4c788acc2388230fd2e9a987",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What does the process of preparing software to support various regions involve?",
+    "query_id": "V2-KA04-T4-004",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "1c42ee7a15c965804dfd74b8239fec716550396c8541a1850dc127468a6a402d",
+    "source_names": [
+      "Internationalization"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA04_4.8",
+      "section": "Software Construction > 4. Construction Technologies > 4.8. Runtime Configuration and Internationalization",
+      "page": 110,
+      "sha256": "03f38016aa4a909d4b64e7bb2f031727397f7bd0ba7a8856395de13447b786c8"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "d9705f2f2be91091c0ff12051b1b3596fe348c08eb6cadaca091bcf71eb0a4e4",
+        "concept_id": "CONCEPT::Concept::0229",
+        "pdf_page_end": 110,
+        "pdf_page_start": 110,
+        "section": "Software Construction > 4. Construction Technologies > 4.8. Runtime Configuration and Internationalization",
+        "sentence_id": "E1",
+        "sentence_sha256": "03f38016aa4a909d4b64e7bb2f031727397f7bd0ba7a8856395de13447b786c8",
+        "source_chunk_id": "KA04_4.8",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0197"
+    ],
+    "content_word_overlap": 0.25,
+    "generator_call_id": "77e7677e-9642-473f-9025-577c778e642a",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "04b699bfe04139750a083fd2ca08c0eed46a46cb8cebfe937f69613258d48be6",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Integration Testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA04",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "8919dea94bb3ef308df47db8c0a52fe0b99445492b2b8992ac34373093cd5d01",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What are some common strategies used in combining and testing software components?",
+    "query_id": "V2-KA04-T4-013",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "34f5030cf6a377cc0ac07049ab396fafdf26d10e923a5a8f46c02ed15fc02204",
+    "source_names": [
+      "Integration Testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_2.1.2",
+      "section": "Software Testing > 2. Test Levels > 2.1. The Target of the Test > 2.1.2. Integration Testing",
+      "page": 123,
+      "sha256": "e0c2f75b19f626f358b4ef13058244c2d2cac548841f3018b568d03e1980d412"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "352b3d0b5536cf606e2ac338a5ee8e6d0b362c85e8109445b7b45970dde896ae",
+        "concept_id": "CONCEPT::Concept::0197",
+        "pdf_page_end": 123,
+        "pdf_page_start": 123,
+        "section": "Software Testing > 2. Test Levels > 2.1. The Target of the Test > 2.1.2. Integration Testing",
+        "sentence_id": "E4",
+        "sentence_sha256": "e0c2f75b19f626f358b4ef13058244c2d2cac548841f3018b568d03e1980d412",
+        "source_chunk_id": "KA05_2.1.2",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0326"
+    ],
+    "content_word_overlap": 0.6666666666666666,
+    "generator_call_id": "308ed33e-9948-4aec-9bdb-c79c60d3032a",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "e2b8a6efe62146dedc2a84f7d618cf7c94271cfafcbe3e1581883976b765994f",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Equivalence Partitioning"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 4,
+    "longest_verbatim_text": {
+      "chunk_id": "KA05_3.1.1",
+      "section": "Software Testing > 3. Test Techniques > 3.1. Specification-Based Techniques > 3.1.1. Equivalence Partitioning",
+      "page": 126,
+      "sha256": "aea1648258463d859462441d03c27d1c3ee1935298ef2a37157d2adc071934eb"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "7ce6efb32c4c50d8566e3d313830b77f3cc9277816d4493a049969f661e30e4b",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the process of dividing the input domain into subsets based on a specific criterion?",
+    "query_id": "V2-KA05-T1-017",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "5a5a6c1a96e9a239165e449df08d0e22aabc021e3b485eb3e587ae42761c5def",
+    "source_names": [
+      "Equivalence Partitioning"
+    ],
+    "source_sentence": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "5b3eca10f665e019aba19f815db1dbf7120c6b4d8bb41a8cf4dc280adf63588f"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "abcd4712d8f15e548d7d06924ad67d766bcf6258541fdcdd2671ab7278aec44a",
+        "concept_id": "CONCEPT::Concept::0326",
+        "pdf_page_end": 127,
+        "pdf_page_start": 126,
+        "section": "Software Testing > 3. Test Techniques > 3.1. Specification-Based Techniques > 3.1.1. Equivalence Partitioning",
+        "sentence_id": "E1",
+        "sentence_sha256": "5b3eca10f665e019aba19f815db1dbf7120c6b4d8bb41a8cf4dc280adf63588f",
+        "source_chunk_id": "KA05_3.1.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0651"
+    ],
+    "content_word_overlap": 0.2,
+    "generator_call_id": "7b6d6a39-d12e-4f66-9a76-c55bbb7fc356",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "365d4cec872182c901c79edcefb6905836f0ec0169966aec39032431e044baf4",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Quick testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "582967534d0f909d196b97f9e6921342777aea87b46fa52df165389db1fb8ccf"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "8e3fef4804c8b5633041e7ad5588e64d11937fbb67e88944d97b4bbed5de353f",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the definition of rapid examination in software testing?",
+    "query_id": "V2-KA05-T1-019",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "dac5a7c2432731f5199599584cef20dac8da3132f3a017d52a0c213cd5f5f0fd",
+    "source_names": [
+      "Quick testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_3.3.3",
+      "section": "Software Testing > 3. Test Techniques > 3.3. Experience-Based Techniques > 3.3.3. Further Experience-Based Techniques",
+      "page": 130,
+      "sha256": "020d5e4200e9c359794632339bcd5a76c6b7f7e7c75309e4c13c37b147ea3e72"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "2d46544089f514cebc638afdf8e2ab5397131ad268afb9005d1fe308b8fb27a2",
+        "concept_id": "CONCEPT::Technique::0651",
+        "pdf_page_end": 130,
+        "pdf_page_start": 130,
+        "section": "Software Testing > 3. Test Techniques > 3.3. Experience-Based Techniques > 3.3.3. Further Experience-Based Techniques",
+        "sentence_id": "E1",
+        "sentence_sha256": "020d5e4200e9c359794632339bcd5a76c6b7f7e7c75309e4c13c37b147ea3e72",
+        "source_chunk_id": "KA05_3.3.3",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0288"
+    ],
+    "content_word_overlap": 0.45454545454545453,
+    "generator_call_id": "1d46ebf7-78f8-4934-b019-86d22383c1ce",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "61652b4d61273b044953ae01091fffb98788f08ea13d5dea2b0f5e5469e80b22",
+    "generator_prompt_version": "retrieval-query-v1.2.1-retry-v1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Scalability"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 4,
+    "longest_verbatim_text": {
+      "chunk_id": "KA05_1.2.12",
+      "section": "Software Testing > 1. Software Testing Fundamentals > 1.2. Key Issues > 1.2.12. Scalability",
+      "page": 121,
+      "sha256": "bff23c615032dde47711d327ec61c27d8dae8a8aa809ad6a22704d18bf6daeee"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "e9a1e861aa76fe95ee91a9dfb2973b79ffcfd35f891369f5234da41d8b362af9",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "How is the ability to handle growth related to the complexity of systems like distributed networks and mobile clouds?",
+    "query_id": "V2-KA05-T1-038",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "09b65ae089b4ef8c32a330bcd8e49720e15babe38decd8642824c1ccbdd31e37",
+    "source_names": [
+      "Scalability"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_1.2.12",
+      "section": "Software Testing > 1. Software Testing Fundamentals > 1.2. Key Issues > 1.2.12. Scalability",
+      "page": 121,
+      "sha256": "f4a93a60c1fc76166fdbd4c36fdda37e2ceb4da5f35e8a85ecda3672c62b1536"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "d64c05942cae2f32850202898c1d661c57ac43960a0143d4e4a7a4288b525276",
+        "concept_id": "CONCEPT::Concept::0288",
+        "pdf_page_end": 121,
+        "pdf_page_start": 121,
+        "section": "Software Testing > 1. Software Testing Fundamentals > 1.2. Key Issues > 1.2.12. Scalability",
+        "sentence_id": "E2",
+        "sentence_sha256": "f4a93a60c1fc76166fdbd4c36fdda37e2ceb4da5f35e8a85ecda3672c62b1536",
+        "source_chunk_id": "KA05_1.2.12",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T1",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0605"
+    ],
+    "content_word_overlap": 0.5,
+    "generator_call_id": "77c93a61-fe06-4529-946d-51dbe7b53df2",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "bb1091023b0260036251611cec37a6c68ee7b08ea339880d4447ed04a32fbb3f",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Volume Testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 3,
+    "longest_verbatim_text": {
+      "chunk_id": "KA05_2.2.7",
+      "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.7. Non-functional Testing",
+      "page": 124,
+      "sha256": "3e6beeee97a2c3fad8c9c9e45c308357e824cf3c4c383bf4ff0a06a780845658"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "1de18403ca274f9050627bb74dbba00fa6ae8ee71bbba4b3368788a52dc66ff1",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the goal of evaluating a system's internal storage limits and data exchange capabilities?",
+    "query_id": "V2-KA05-T2-004",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "6c0ab7e042a37e2fa43df4dde5ae7375e4548f8b29dd8c77f71de000cdebc20a",
+    "source_names": [
+      "Volume Testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_2.2.7",
+      "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.7. Non-functional Testing",
+      "page": 124,
+      "sha256": "8db16f89df2229ee73fe6fde27fce568bca5c7b7cd8a7f5bdc2c9648dafd173e"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "5b2b48ba5a036a05eeae34b763a69b27a41d709fa86bca12ee58ab982d35a86a",
+        "concept_id": "CONCEPT::Technique::0605",
+        "pdf_page_end": 125,
+        "pdf_page_start": 125,
+        "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.7. Non-functional Testing",
+        "sentence_id": "E1",
+        "sentence_sha256": "8db16f89df2229ee73fe6fde27fce568bca5c7b7cd8a7f5bdc2c9648dafd173e",
+        "source_chunk_id": "KA05_2.2.7",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0610"
+    ],
+    "content_word_overlap": 0.4,
+    "generator_call_id": "a2b49786-bb0f-49b4-9d0c-86c32565b2c5",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "522310626cbe9874029bb0b46f745d902b0f5dd47f9558c478b4f8981ec6f525",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Elasticity Testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "ba78973ddcf98d4e5369f5e722d681d94f5106895e5d6cf6fa3ca8240fabdc14"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "3ddca2867bc0551f8bafb63f5b81aa96d33a38af3f414a12b8eb016757f416ea",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What are some goals of testing for flexibility in systems?",
+    "query_id": "V2-KA05-T2-010",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "1c22cc5b898cf07fffb7f9eaaedcc23d2eaef59cf72c2fd3466d134788345125",
+    "source_names": [
+      "Elasticity Testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_2.2.7",
+      "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.7. Non-functional Testing",
+      "page": 124,
+      "sha256": "b8acdb53e0aa2f8577518810c2ba7f26a5c0097f841a8fb3c3fdea1b55fb93e8"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "faad567e49baf04bbfb0e7cf67da5e4fbd287afb244f032f8450915d7267d274",
+        "concept_id": "CONCEPT::Technique::0610",
+        "pdf_page_end": 125,
+        "pdf_page_start": 125,
+        "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.7. Non-functional Testing",
+        "sentence_id": "E2",
+        "sentence_sha256": "b8acdb53e0aa2f8577518810c2ba7f26a5c0097f841a8fb3c3fdea1b55fb93e8",
+        "source_chunk_id": "KA05_2.2.7",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0384"
+    ],
+    "content_word_overlap": 0.18181818181818182,
+    "generator_call_id": "b1a3f8f1-da54-476d-b099-ecf918cde2a6",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "3bf7c95c98040e08ceb7f5678d73f10642367a6ca5569cff338a18772fec0ae3",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Fault Injection"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_6.5",
+      "section": "Software Design > 6. Software Design Quality Analysis and Evaluation > 6.5. Verification, Validation, and Certification",
+      "page": 96,
+      "sha256": "6db7d803e74f1ffa7d8f5adc0bf95b3e15bf4c8373fffadf546227cc6c6742cb"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "5e611191b3c79632913010575976ea9f0f9c80052799bce8875dedaa60daf987",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the process of deliberately introducing errors into a system under test before conducting tests?",
+    "query_id": "V2-KA05-T2-015",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "143bf977f94612b071c772f0992d709af22c65863daca4425ce67cee64747302",
+    "source_names": [
+      "Fault Injection"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_4.2.1",
+      "section": "Software Testing > 4. Test-Related Measures > 4.2. Evaluation of the Tests Performed > 4.2.1. Fault Injection",
+      "page": 134,
+      "sha256": "cca6662d39dcbac014c0e57a17bd5e3233f8e65f57d6185aa9339ee5df2511d3"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "8fab610582376cc870e1600d84fbc95eea6f89aec98ef94d5c131a1a45001f54",
+        "concept_id": "CONCEPT::Concept::0384",
+        "pdf_page_end": 134,
+        "pdf_page_start": 134,
+        "section": "Software Testing > 4. Test-Related Measures > [PASSAGE:fabf1abeac125c4a3eb9d0632ec9052390e03362089f09746269cb7b88a71661]",
+        "sentence_id": "E1",
+        "sentence_sha256": "cca6662d39dcbac014c0e57a17bd5e3233f8e65f57d6185aa9339ee5df2511d3",
+        "source_chunk_id": "KA05_4.2.1",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0647"
+    ],
+    "content_word_overlap": 0.375,
+    "generator_call_id": "02ff71a8-d82e-4028-b83e-e12675439dc2",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "101a073010f7490c46f448f453eace97b2e7197f82af1976954a8d7136718340",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Ad Hoc testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 2,
+    "longest_verbatim_text": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "3a0ac13815cd7dba7a2c9cd0a25e0fc151279c7ddc6034c5cb29b255efd57123"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "8a115f3ca64c883f0e8a1d8bfd1778c058a01e21496c413b4f1f69a4a0756bd0",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is a characteristic of informal testing methods that rely on the engineer's expertise?",
+    "query_id": "V2-KA05-T2-026",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "d25283f50170f2d7509bc9d853981b1651553b6d9a52888d1eb926f455d3cb8e",
+    "source_names": [
+      "Ad Hoc testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_3.3.3",
+      "section": "Software Testing > 3. Test Techniques > 3.3. Experience-Based Techniques > 3.3.3. Further Experience-Based Techniques",
+      "page": 130,
+      "sha256": "f957392740637874cbfb518b89eee2012c0c3c1ff6198a0a03fa3bcbaed7c121"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "d9a137caf43798bc409f7c8ab41023fdc80f6402af0e0e25742f85e014bb1b4c",
+        "concept_id": "CONCEPT::Technique::0647",
+        "pdf_page_end": 130,
+        "pdf_page_start": 130,
+        "section": "Software Testing > 3. Test Techniques > 3.3. Experience-Based Techniques > 3.3.3. Further Experience-Based Techniques",
+        "sentence_id": "E1",
+        "sentence_sha256": "f957392740637874cbfb518b89eee2012c0c3c1ff6198a0a03fa3bcbaed7c121",
+        "source_chunk_id": "KA05_3.3.3",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0375"
+    ],
+    "content_word_overlap": 0.6,
+    "generator_call_id": "e9ced178-c7d5-42c0-b1e7-01dfa5fd240b",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "4d565b347abaa0452328de73122507c86a0e8cde72a7f549a16d43e31acd6aad",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Statistical Estimate"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 3,
+    "longest_verbatim_text": {
+      "chunk_id": "KA05_4.1.4",
+      "section": "Software Testing > 4. Test-Related Measures > 4.1. Evaluation of the SUT > 4.1.4. Life Test, Reliability Evaluation",
+      "page": 133,
+      "sha256": "baa2ecdbe36be83df05ad6ae4b57ff31ea99d2689bb3d0f95347b08f6eee1eb5"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "ba2c92d935c5764eb469997fc386a7ffa8cf159bdb5d72f95e9a9e91654b9a61",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is a use of a statistical evaluation of software reliability?",
+    "query_id": "V2-KA05-T2-031",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "65f36f775202a587530a8b2d6a675af0df2a6ca295544f147a0c34be1afbe20c",
+    "source_names": [
+      "Statistical Estimate"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_4.1.4",
+      "section": "Software Testing > 4. Test-Related Measures > 4.1. Evaluation of the SUT > 4.1.4. Life Test, Reliability Evaluation",
+      "page": 133,
+      "sha256": "b1b8db625b96c6a33717d1b79930f46c776ec91449bcdff5e4c89ed181ee3c21"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "99a20f248bef1f27b782d3ae2485038ebbf9e41801a9860ea2e37113ace335be",
+        "concept_id": "CONCEPT::Concept::0375",
+        "pdf_page_end": 133,
+        "pdf_page_start": 133,
+        "section": "Software Testing > 4. Test-Related Measures > 4.1. Evaluation of the SUT > 4.1.4. Life Test, Reliability Evaluation",
+        "sentence_id": "E1",
+        "sentence_sha256": "b1b8db625b96c6a33717d1b79930f46c776ec91449bcdff5e4c89ed181ee3c21",
+        "source_chunk_id": "KA05_4.1.4",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T2",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Technique::0622"
+    ],
+    "content_word_overlap": 0.5714285714285714,
+    "generator_call_id": "b3e12233-f99b-4b2a-8e4b-dc368e370e39",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "2820cdfa8a8b5f603ea4e670b33f1e99cdbe650eaf422b2c8dbf22987bda3da6",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "robustness testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_4.6",
+      "section": "Software Design > 4. Recording Software Designs > 4.6. Design Rationale",
+      "page": 89,
+      "sha256": "32381523e63197c929b67f793a8098bed0ae3a6fa902634fdbcc6fa4567f3346"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "70688146426bed153c42d1632cccaaca60ec3602d2c37480c7731a233f92e161",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the purpose of testing a program with inputs outside its expected range?",
+    "query_id": "V2-KA05-T4-022",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "7c1344aecf7a3f5e7dfbb6906f4c6e5b5c967c34c1e91a3ffc4e6288b9080e7b",
+    "source_names": [
+      "robustness testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_3.1.2",
+      "section": "Software Testing > 3. Test Techniques > 3.1. Specification-Based Techniques > 3.1.2. Bounday Value Analysis",
+      "page": 127,
+      "sha256": "cc43b46d07e4147a21411dafbc0fcb14ede702dc5a3b97734721e377b7e52442"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "130efe45d74b45a0a8f4636c0a65f04bd0cfd778c142787c57e1bdadddd3ef25",
+        "concept_id": "CONCEPT::Technique::0622",
+        "pdf_page_end": 127,
+        "pdf_page_start": 127,
+        "section": "Software Testing > 3. Test Techniques > 3.1. Specification-Based Techniques > 3.1.2. Bounday Value Analysis",
+        "sentence_id": "E2",
+        "sentence_sha256": "cc43b46d07e4147a21411dafbc0fcb14ede702dc5a3b97734721e377b7e52442",
+        "source_chunk_id": "KA05_3.1.2",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0404"
+    ],
+    "content_word_overlap": 0.5454545454545454,
+    "generator_call_id": "6aa4e6fd-bb35-4350-be71-9ceae7f2e701",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "fc906948d6f47c5809e6e58dc924aba294d663f8b865ae3e5c815234b60dfe06",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Regression Testing"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 3,
+    "longest_verbatim_text": {
+      "chunk_id": "KA05_2.2.5",
+      "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.5. Regression Testing",
+      "page": 124,
+      "sha256": "7e63de49fd5861a52ad46f62564b80da7856d5312197ce4e92a55d11ca99356b"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "7da28291a0755fbdfb47c359e8742032392579978eb2409d9a6419665a1e44ee",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the purpose of selective retesting in software to ensure modifications haven't caused unintended effects?",
+    "query_id": "V2-KA05-T4-025",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "c66e20d8f5d5f3eab6f2c8fe5c1767dbe45ebcd9b7d355bbb677adec94612b25",
+    "source_names": [
+      "Regression Testing",
+      "regression testing"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_2.2.5",
+      "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.5. Regression Testing",
+      "page": 124,
+      "sha256": "8b8323ca154108e410d19f0c12bb09addeb76e1b7ee709e735bd4c675d56eff0"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "edcd17242316ef26f4527bd8be2adbc1741db64cc47b1ed1b9db94443beed5e9",
+        "concept_id": "CONCEPT::Concept::0404",
+        "pdf_page_end": 124,
+        "pdf_page_start": 124,
+        "section": "Software Testing > 2. Test Levels > 2.2. Objectives of Testing > 2.2.5. Regression Testing",
+        "sentence_id": "E1",
+        "sentence_sha256": "8b8323ca154108e410d19f0c12bb09addeb76e1b7ee709e735bd4c675d56eff0",
+        "source_chunk_id": "KA05_2.2.5",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "high"
+  },
+  {
+    "concept_ids": [
+      "CONCEPT::Concept::0286"
+    ],
+    "content_word_overlap": 0.25,
+    "generator_call_id": "e4011356-b7b5-4a0a-87a8-ba96405d3ed4",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "1d434f39caf0e8d052181446dcc66162d8f2641a8651ed6174530adde0c31141",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Infeasible Paths"
+    ],
+    "in_scope": true,
+    "in_sentence_aliases": [],
+    "ka": "KA05",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "9f584196e7fe6de85d3898bc0b11c78b1d0a1d49530ee5eaf7c26c3939cf043d"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "eb8bd0c6078f71539825e9b23500e05d12c3934baf3b9b24be08436023ebac3c",
+    "oos_subject": null,
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "How can identifying paths that cannot be executed help in minimizing security risks?",
+    "query_id": "V2-KA05-T4-042",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "324f9d25a5eaf593f79d1fe591263397e509b7618988cc2615752f9d8aa64848",
+    "source_names": [
+      "Infeasible Paths"
+    ],
+    "source_sentence": {
+      "chunk_id": "KA05_1.2.9",
+      "section": "Software Testing > 1. Software Testing Fundamentals > 1.2. Key Issues > 1.2.9. The Problem of Infeasible Paths",
+      "page": 121,
+      "sha256": "32d55a9e4c240b2e3efc1dc92e90ef6c81403de09091ef8b5331bff1de0168f5"
+    },
+    "sources": [
+      {
+        "bundle_sha256": "543bb3a9e7ee816c015bbdfd447772d114ffff7332d1e5e53e750ff56b1352b4",
+        "concept_id": "CONCEPT::Concept::0286",
+        "pdf_page_end": 121,
+        "pdf_page_start": 121,
+        "section": "Software Testing > 1. Software Testing Fundamentals > 1.2. Key Issues > [PASSAGE:e42602719333fbfcfa9f52e5d5ff2972b315f8202dda89322a55f4e6f9e0bc61]",
+        "sentence_id": "E4",
+        "sentence_sha256": "32d55a9e4c240b2e3efc1dc92e90ef6c81403de09091ef8b5331bff1de0168f5",
+        "source_chunk_id": "KA05_1.2.9",
+        "source_snapshot": {
+          "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+          "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "T4",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "OOS::KA01::6.1"
+    ],
+    "content_word_overlap": 0.16666666666666666,
+    "generator_call_id": "343ca1d0-c848-4605-a666-ca80074f6db2",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "8a783267c986cf45678654edc0eb8f2987dc643d4dd04aeb6e6bf0d4fab3a004",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Requirements Scrubbing"
+    ],
+    "in_scope": false,
+    "in_sentence_aliases": [],
+    "ka": "KA01",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "28391d3bc64ec15cbb090426b04aa6b7649c3cc85f11230bb0105e02d15e3624"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "f130123a0a689b1b38002126d9fbf43fe372403fc8af87cb500bfa7b5342249b",
+    "oos_subject": "Requirements scrubbing",
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What is the process of removing unnecessary requirements in a project called?",
+    "query_id": "V2-OOS-KA01-01",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "d461b91004319d474fc6f11b1d201943125bab056dabfddf1e78263a440942f6",
+    "source_names": [
+      "Requirements Scrubbing"
+    ],
+    "source_sentence": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "0c58682141a8ff8726f34ebfabc663f76a7bf75c7b8eae7c85910d5e71fe65b6"
+    },
+    "sources": [
+      {
+        "concept_id": "OOS::KA01::6.1",
+        "extraction_offset": 53885,
+        "normalization": "join line-wrap hyphens; collapse whitespace",
+        "pdf_page_end": 58,
+        "pdf_page_start": 58,
+        "section": "Software Requirements > 6. Requirements Management Activities > 6.1. Requirements Scrubbing",
+        "sentence_id": "KA01::6.1:58:53885",
+        "sentence_sha256": "0c58682141a8ff8726f34ebfabc663f76a7bf75c7b8eae7c85910d5e71fe65b6",
+        "source_ka": "KA01",
+        "source_ka_name": "Software Requirements",
+        "source_kind": "layer_a_pdf_sentence",
+        "source_snapshot": {
+          "extractor": "pymupdf-two-columns-v1",
+          "pdf_sha256": "0c9db4da0b2425c58cf778b99131eb31bb6c188e98b67163a549a1366d96e511",
+          "pymupdf_version": "1.28.2",
+          "structure_sha256": "8c1ec1e6b6e99ef180fdb2122024492321c708e4fcdbd778ed38e2b291b389c5"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "OOS",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "OOS::KA13::5.2"
+    ],
+    "content_word_overlap": 0.2222222222222222,
+    "generator_call_id": "342a5423-44c0-4e14-9b03-c7a25d77eb34",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "5bcf702c9bebf4b85a9ba8a2610b7ef5223af6ffbb92415f95d436ed7fa005f9",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Penetration Testing Tools"
+    ],
+    "in_scope": false,
+    "in_sentence_aliases": [],
+    "ka": "KA13",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "8044aae1f86875d993f20d7fe3815306b640d6e039c4512cd7a2f8453207b4cd"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "93ee2ff0926495ffdc41deba4e411c0376f3a7f33f4b1901d450a05826b5675d",
+    "oos_subject": "Penetration Testing Tools",
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "How do tools designed to test system defenses reveal potential security weaknesses?",
+    "query_id": "V2-OOS-KA13-01",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "c7c795f2c162ee7835317b230ba0c98d5e140a1b0005af5b68b48a9d9f304c4b",
+    "source_names": [
+      "Penetration Testing Tools"
+    ],
+    "source_sentence": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "c5bf62f0644cb0dbc5f22ef4f728851e477e97b041faf164829a984b7be8720b"
+    },
+    "sources": [
+      {
+        "concept_id": "OOS::KA13::5.2",
+        "extraction_offset": 17506,
+        "normalization": "join line-wrap hyphens; collapse whitespace",
+        "pdf_page_end": 269,
+        "pdf_page_start": 269,
+        "section": "Software Security > 5. Software Security Tools > 5.2. Penetration Testing Tools",
+        "sentence_id": "KA13::5.2:269:17506",
+        "sentence_sha256": "c5bf62f0644cb0dbc5f22ef4f728851e477e97b041faf164829a984b7be8720b",
+        "source_ka": "KA13",
+        "source_ka_name": "Software Security",
+        "source_kind": "layer_a_pdf_sentence",
+        "source_snapshot": {
+          "extractor": "pymupdf-two-columns-v1",
+          "pdf_sha256": "0c9db4da0b2425c58cf778b99131eb31bb6c188e98b67163a549a1366d96e511",
+          "pymupdf_version": "1.28.2",
+          "structure_sha256": "8c1ec1e6b6e99ef180fdb2122024492321c708e4fcdbd778ed38e2b291b389c5"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "OOS",
+    "overlap_half": "low"
+  },
+  {
+    "concept_ids": [
+      "OOS::KA14::1.9"
+    ],
+    "content_word_overlap": 0.0,
+    "generator_call_id": "9178cb54-c94f-457a-9558-b7dc65c3689c",
+    "generator_model": "gpt-4o-2024-08-06",
+    "generator_prompt_sha256": "d969ddf68ac12ab1c6605c97fb7e564784f2bdcc72bb0f3fa618894fb9871883",
+    "generator_prompt_version": "retrieval-query-v1.2.1",
+    "generator_protocol_version": "retrieval-query-v1.2.1",
+    "gold_names": [
+      "Trade-Off Analysis"
+    ],
+    "in_scope": false,
+    "in_sentence_aliases": [],
+    "ka": "KA14",
+    "longest_verbatim_run": 1,
+    "longest_verbatim_text": {
+      "chunk_id": "KA03_1.1",
+      "section": "Software Design > 1. Software Design Fundamentals > 1.1. Design Thinking",
+      "page": 84,
+      "sha256": "6201111b83a0cb5b0922cb37cc442b9a40e24e3b1ce100a4bb204f4c63fd2ac0"
+    },
+    "mock": false,
+    "normalized_sentence_sha256": "e625bdd4ea12ce0a26c10ef348f82006d86e04a5626f3fea38d47ce0a58f10c8",
+    "oos_subject": "Trade-Off Analysis",
+    "plan_sha256": "38a841805da909efd097c80e68a6c56a4aa080bbc2d0f0c81d0304b284b5c2a1",
+    "query": "What challenges are involved in evaluating the balance between expenses and risks in decision-making?",
+    "query_id": "V2-OOS-KA14-02",
+    "replacement_gate_version": "retrieval-replacement-gates-v1.2.1",
+    "source_id": "4195968b1aa04703b27c9fcc94124dc1a6c7168204e8b506706f7d930f2b7bce",
+    "source_names": [
+      "Trade-Off Analysis"
+    ],
+    "source_sentence": {
+      "chunk_id": "unresolved",
+      "section": "not recorded",
+      "page": null,
+      "sha256": "54acc8ef22bfb50a8bebe11891e895ab1ac8596ac82904485352ad55bcaf2be9"
+    },
+    "sources": [
+      {
+        "concept_id": "OOS::KA14::1.9",
+        "extraction_offset": 29237,
+        "normalization": "join line-wrap hyphens; collapse whitespace",
+        "pdf_page_end": 282,
+        "pdf_page_start": 282,
+        "section": "Software Engineering Professional Practice > 1. Professionalism > 1.9. Trade-Off Analysis",
+        "sentence_id": "KA14::1.9:282:29237",
+        "sentence_sha256": "54acc8ef22bfb50a8bebe11891e895ab1ac8596ac82904485352ad55bcaf2be9",
+        "source_ka": "KA14",
+        "source_ka_name": "Software Engineering Professional Practice",
+        "source_kind": "layer_a_pdf_sentence",
+        "source_snapshot": {
+          "extractor": "pymupdf-two-columns-v1",
+          "pdf_sha256": "0c9db4da0b2425c58cf778b99131eb31bb6c188e98b67163a549a1366d96e511",
+          "pymupdf_version": "1.28.2",
+          "structure_sha256": "8c1ec1e6b6e99ef180fdb2122024492321c708e4fcdbd778ed38e2b291b389c5"
+        }
+      }
+    ],
+    "split": "heldout",
+    "type": "OOS",
+    "overlap_half": "low"
+  }
+]

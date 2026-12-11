@@ -1,0 +1,38 @@
+{
+  "version": "ecd-judge-rubric-v1",
+  "basis": "Extends item_review_rubric.json v1.0 (same six item criteria and scale) with the specification checks approved in the generalized ECD architecture (claim support, claim fit, assumption legitimacy). Advisory only.",
+  "criteria": {
+    "source_grounding": "Every premise and the keyed answer are supported by the cited SWEBOK evidence sentences.",
+    "concept_alignment": "The item measures the intended concept rather than adjacent knowledge.",
+    "single_best_answer": "Exactly one option is unambiguously best.",
+    "distractor_quality": "Incorrect options are plausible misconceptions and demonstrably wrong.",
+    "clarity": "The stem is concise, grammatical, and free of avoidable ambiguity.",
+    "answer_cues": "Wording, length, and grammar do not reveal the keyed option.",
+    "claim_supported": "The specification's claim is supported by the evidence sentences it cites; it does not over-infer from them.",
+    "item_measures_claim": "Answering the item correctly requires the claim's action under its given conditions.",
+    "assumptions_legitimate": "Every scenario assumption is a scenario fact; none introduces a software engineering rule the evidence does not state."
+  },
+  "decision_values": [
+    "accept",
+    "revise",
+    "reject"
+  ],
+  "difficulty_values": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "defect_targets": [
+    "specification",
+    "item",
+    "evidence"
+  ],
+  "ordinal_scale": {
+    "1": "fails",
+    "2": "major problem",
+    "3": "borderline",
+    "4": "good",
+    "5": "strong"
+  },
+  "auto_check_rule": "Passed only when the decision is accept, the judge's independent answer equals the key, and no criterion scores below 3. A pass is an automatic screening result, never human acceptance."
+}

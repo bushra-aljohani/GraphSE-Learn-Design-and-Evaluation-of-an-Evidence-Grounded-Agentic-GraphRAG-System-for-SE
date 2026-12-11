@@ -1,0 +1,41 @@
+{
+  "version": "ecd-judge-rubric-v2",
+  "basis": "Revision of ecd-judge-rubric-v1 approved after the G6 development run (17 October 2026). Same nine criteria, scale, decisions and withheld key. Clarifies scenario facts versus unsupported technical rules and adds an explicit contradictory-assumption flag for human review. Calibrated on development data only. Advisory only.",
+  "criteria": {
+    "source_grounding": "Every premise and the keyed answer are supported by the cited SWEBOK evidence sentences, together with the scenario facts the stem states.",
+    "concept_alignment": "The item measures the intended concept rather than adjacent knowledge.",
+    "single_best_answer": "Exactly one option is unambiguously best.",
+    "distractor_quality": "Incorrect options are plausible misconceptions and demonstrably wrong.",
+    "clarity": "The stem is concise, grammatical, and free of avoidable ambiguity.",
+    "answer_cues": "Wording, length, and grammar do not reveal the keyed option.",
+    "claim_supported": "The cited sentences state the definition, principle or fact that the claim asks the learner to apply. Applying a stated definition or principle to a concrete scenario described by scenario facts is NOT over-inference. Over-inference is a claim that relies on a rule, property or consequence the cited sentences do not state.",
+    "item_measures_claim": "Answering the item correctly requires the claim's action under its given conditions.",
+    "assumptions_legitimate": "Scenario facts describe the particular situation (what exists, what calls or uses what, which inputs are given, what changed) and may define a term locally for the task. They are legitimate. An assumption is illegitimate when it states a general software engineering rule, standard, best practice or consequence that the evidence does not state."
+  },
+  "flags": {
+    "assumptions_contradictory": "True when two scenario facts, or a scenario fact and the given information or stem, cannot all hold at once. Tracked explicitly for human review."
+  },
+  "decision_values": [
+    "accept",
+    "revise",
+    "reject"
+  ],
+  "difficulty_values": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "defect_targets": [
+    "specification",
+    "item",
+    "evidence"
+  ],
+  "ordinal_scale": {
+    "1": "fails",
+    "2": "major problem",
+    "3": "borderline",
+    "4": "good",
+    "5": "strong"
+  },
+  "auto_check_rule": "Passed only when the decision is accept, the judge's independent answer equals the key, no criterion scores below 3, and assumptions are not flagged as contradictory. A pass is an automatic screening result, never human acceptance."
+}

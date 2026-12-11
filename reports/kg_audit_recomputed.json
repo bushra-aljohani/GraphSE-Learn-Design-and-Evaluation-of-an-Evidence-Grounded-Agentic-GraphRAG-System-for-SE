@@ -1,0 +1,226 @@
+{
+  "audit_version": "a1-knowledge-integrity-v1",
+  "scope": "offline frozen-record integrity audit",
+  "layer_a": {
+    "knowledge_areas": 18,
+    "topics": 118,
+    "subtopics_depth_2": 470,
+    "subtopics_depth_3": 139,
+    "sources": 83,
+    "references": 636,
+    "cross_references": 110,
+    "unique_ids": true
+  },
+  "chunks": {
+    "rows": 162,
+    "unique_chunk_ids": 162,
+    "knowledge_areas": {
+      "KA03": 36,
+      "KA04": 39,
+      "KA05": 87
+    },
+    "nonempty_text": 162,
+    "unknown_structural_leaf_ids": []
+  },
+  "extraction_and_gate": {
+    "raw_rows": 1259,
+    "raw_by_kind": {
+      "node": 857,
+      "relation": 402
+    },
+    "raw_by_type": {
+      "Artifact": 45,
+      "Concept": 468,
+      "Definition": 40,
+      "Principle": 33,
+      "Technique": 271,
+      "assessed_by": 2,
+      "contrasts_with": 6,
+      "improves": 29,
+      "prerequisite_of": 26,
+      "related_to": 339
+    },
+    "schema_conformant_rows": 1259,
+    "schema_nonconformant_rows": 0,
+    "schema_violation_counts": {},
+    "passed_rows": 1047,
+    "passed_by_kind": {
+      "node": 781,
+      "relation": 266
+    },
+    "rejected_rows": 212,
+    "rejected_by_kind": {
+      "node": 76,
+      "relation": 136
+    },
+    "recorded_partition_complete": true,
+    "recorded_partition_overlap_rows": 0,
+    "replay_matches_passed": true,
+    "replay_matches_rejected": true,
+    "replay_rejection_reasons": {
+      "from_endpoint_not_gate_passed": 8,
+      "page_out_of_range": 2,
+      "span_not_verbatim": 177,
+      "to_endpoint_not_gate_passed": 25
+    }
+  },
+  "canonicalization": {
+    "gate_passed_node_rows": 781,
+    "canonical_node_rows": 718,
+    "within_type_merges": 63,
+    "canonical_node_ids_unique": true,
+    "canonical_node_types": {
+      "Artifact": 39,
+      "Concept": 393,
+      "Definition": 37,
+      "Principle": 29,
+      "Technique": 220
+    },
+    "canonical_provenance_spans": 781,
+    "canonical_bad_provenance_spans": 0,
+    "canonical_relation_rows": 265,
+    "canonical_relation_types": {
+      "assessed_by": 2,
+      "contrasts_with": 3,
+      "improves": 19,
+      "prerequisite_of": 20,
+      "related_to": 221
+    }
+  },
+  "automated_judge": {
+    "node_provenance_verdicts": 781,
+    "node_passed_spans": 584,
+    "node_rejected_spans": 197,
+    "nodes_retaining_at_least_one_passed_span": 553,
+    "relation_verdicts": 266,
+    "relation_passed": 115,
+    "relation_rejected": 151,
+    "total_verdicts": 1047,
+    "automated_not_human": true
+  },
+  "routing": {
+    "approved_node_rows": 516,
+    "approved_node_types": {
+      "Artifact": 27,
+      "Concept": 327,
+      "Definition": 5,
+      "Principle": 18,
+      "Technique": 139
+    },
+    "approved_provenance_spans": 573,
+    "approved_bad_provenance_spans": 0,
+    "cross_type_node_reduction": 37,
+    "approved_semantic_relation_rows": 126,
+    "approved_semantic_relation_types": {
+      "improves": 8,
+      "related_to": 118
+    },
+    "loadable_semantic_rows": 87,
+    "dangling_semantic_rows": 39,
+    "dangling_unique_endpoint_ids": 36,
+    "duplicate_load_merge_rows": 2,
+    "final_semantic_edges": 85,
+    "final_semantic_by_type": {
+      "improves": 5,
+      "related_to": 80
+    }
+  },
+  "human_review_queue": {
+    "rows": 390,
+    "by_type": {
+      "assessed_by": 4,
+      "contrasts_with": 134,
+      "prerequisite_of": 252
+    },
+    "by_support_status": {
+      "EXPLICIT": 16,
+      "INFERRED_CANDIDATE": 374
+    },
+    "explicit_rows": 16,
+    "inferred_candidate_rows": 374,
+    "generated_instructional_rows": 0
+  },
+  "structural_relations": {
+    "rows": 2733,
+    "by_type": {
+      "CO_LOCATED": 1194,
+      "SEQUENCE_PRECEDES": 1539
+    },
+    "unique_keys": 2733,
+    "duplicate_rows": 0,
+    "dangling_endpoint_rows": 0,
+    "unknown_basis_leaf_rows": 0
+  },
+  "final_local_graph": {
+    "nodes": 516,
+    "provenance_spans": 573,
+    "semantic_edges": 85,
+    "semantic_by_type": {
+      "improves": 5,
+      "related_to": 80
+    },
+    "structural_edges": 2733,
+    "structural_by_type": {
+      "CO_LOCATED": 1194,
+      "SEQUENCE_PRECEDES": 1539
+    },
+    "all_layer_b_edges": 2818,
+    "scope": "reproducible local generated graph; live Neo4j not queried"
+  },
+  "review_evidence": {
+    "exports": {
+      "reviewer_1": {
+        "rows": 369,
+        "completed_verdicts": 0
+      },
+      "reviewer_2": {
+        "rows": 370,
+        "completed_verdicts": 0
+      }
+    },
+    "review_result_rows": 42,
+    "review_result_by_reviewer": {
+      "reviewer_1": 22,
+      "reviewer_2": 20
+    },
+    "review_result_by_verdict": {
+      "accept": 21,
+      "reject": 21
+    },
+    "records_have_simulated_flag": false,
+    "interpretation": "PROJECT_STATUS.md identifies these records as a simulated end-to-end tool check; they are not expert validation."
+  },
+  "checks": {
+    "layer_a_ids_unique": true,
+    "chunk_ids_unique": true,
+    "all_chunk_text_nonempty": true,
+    "chunk_leaf_ids_resolve": true,
+    "gate_partition_complete": true,
+    "all_raw_records_conform_to_schema": true,
+    "gate_partition_disjoint": true,
+    "gate_replay_exact": true,
+    "canonical_ids_unique": true,
+    "canonical_provenance_valid": true,
+    "approved_provenance_valid": true,
+    "all_approved_relation_endpoints_resolve": false,
+    "approved_relation_merge_keys_unique": false,
+    "structural_endpoints_resolve": true,
+    "structural_keys_unique": true,
+    "structural_basis_resolves": true,
+    "review_records_self_identify_simulation": false
+  },
+  "check_totals": {
+    "passed": 14,
+    "failed": 3
+  },
+  "claims_supported": [
+    "complete deterministic provenance-gate replay over all 1,259 extracted records",
+    "complete endpoint and duplicate audit of the local Layer-B graph artifacts",
+    "separate counts for text-supported semantic and document-structural relations"
+  ],
+  "claims_not_supported": [
+    "semantic correctness of the 390 relations awaiting human review",
+    "expert validation of the existing simulated review records",
+    "identity of the live Neo4j graph with the local generated artifacts"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source_unchanged": true,
+  "changed_sources": [],
+  "network_and_path_violations": [],
+  "counts": {
+    "passed": 32,
+    "failed": 3,
+    "harness_error": 0
+  },
+  "actual_external_model_calls": 0,
+  "actual_external_cost_usd": 0,
+  "note": "SDK usage and cost ledger inside cases are synthetic fixture telemetry, not paid usage."
+}

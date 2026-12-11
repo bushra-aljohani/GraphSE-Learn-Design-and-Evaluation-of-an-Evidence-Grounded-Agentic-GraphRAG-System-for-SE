@@ -1,0 +1,14 @@
+component,calls,input_tokens,output_tokens,cost_usd,cost_missing_calls,median_latency_ms,latency_recorded_calls,models,source
+Extraction - initial,141,386591,75712,1.723597,0,,0,gpt-4o-2024-08-06,data/cost_ledger.csv; step=extract
+Extraction - topic additions,19,76345,8878,0.279645,0,,0,gpt-4o-2024-08-06,data/cost_ledger.csv; step=extract_topic_relations
+Evidence Judge - initial plus recovery,1047,180451,31380,0.083254,0,,0,deepseek-chat,"data/cost_ledger.csv; step=judge,recover_gate_rejections.judge"
+Evidence Judge - topic additions,82,15313,2751,0.007161,0,,0,deepseek-chat,data/cost_ledger.csv; step=judge_topic_relations
+Tutor evaluation T1,126,176014,25684,0.696878,0,2428.55,126,gpt-4o-2024-08-06,eval/system_validation/a4_tutor/artifacts/t1/trace.jsonl; event=attempt_logged
+Judge panel T2,288,305005,55053,0.1251166,0,1576.791,288,anthropic/claude-haiku-5.5; deepseek-flash; google/gemini-2.5-flash,eval/system_validation/a4_tutor/artifacts/t2_run_20261027/trace.jsonl; event=response_received
+T2 - claude,96,134108,29325,0.0280733,0,2100.424,96,anthropic/claude-haiku-5.5,T2 trace; per-family breakdown (included in T2 total)
+T2 - deepseek,96,85068,14266,0.0426396,0,1570.963,96,deepseek-flash,T2 trace; per-family breakdown (included in T2 total)
+T2 - gemini,96,85829,11462,0.0544037,0,1135.078,96,google/gemini-2.5-flash,T2 trace; per-family breakdown (included in T2 total)
+MCQ generation - ECD/item,37,32299,3583,0.116579,0,1359.5,37,gpt-4o-2024-08-06,"assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=item"
+Item judge - ECD/judge,34,68110,9985,0.029375,0,1888.5,34,deepseek-flash,"assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=judge"
+MCQ generation - ECD/spec,64,63536,9211,0.25095,0,1619.15,64,gpt-4o-2024-08-06,"assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=spec"
+MCQ generation - direct/item,77,18151,7997,0.125349,0,1370.7,77,gpt-4o-2024-08-06,"assessment/ecd_research/{heldout-v1-ecd-smoke,heldout-v1-ecd,heldout-v1-legacy-smoke,heldout-v1-legacy}/export.json; attempts stage=item"

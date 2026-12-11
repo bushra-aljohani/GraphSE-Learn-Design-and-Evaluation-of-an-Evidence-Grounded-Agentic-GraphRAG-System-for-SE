@@ -1,0 +1,29 @@
+{
+  "arms": [
+    "legacy"
+  ],
+  "budget_stopped": false,
+  "charged_usd": 0.123779,
+  "concepts": 76,
+  "cost_basis": "token usage reported by the providers x the local pricing table; not a provider invoice",
+  "finished_at": "2026-10-18T05:49:16Z",
+  "max_usd": 0.89843,
+  "note": "Research outputs only; never served to students, never written to the question bank.",
+  "reported_tokens": {
+    "item": {
+      "calls": 76,
+      "input_tokens": 17915,
+      "output_tokens": 7899,
+      "unknown_usage_calls": 0
+    }
+  },
+  "run_id": "heldout-v1-legacy",
+  "source_snapshot": {
+    "chunks_sha256": "3cae2d48dc444bdf09f541460bbe7b108639a6d55681160503cf59f808e28522",
+    "graph_sha256": "2d4a4ff22613fe78ead4a81fef78466a07ad86cd6a6a50588b46a7fa651c0e5b"
+  },
+  "status_counts": {
+    "legacy_baseline:recorded": 76
+  },
+  "stop_reason": null
+}

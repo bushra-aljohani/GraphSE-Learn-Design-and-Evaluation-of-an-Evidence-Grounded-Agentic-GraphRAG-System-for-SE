@@ -1,0 +1,6 @@
+Measure,Count,n,Proportion,95% CI
+"Accepted, all ECD items",11,11,1.000,"[0.741, 1.0]"
+"Accepted, judge-passed ECD items",11,11,1.000,"[0.741, 1.0]"
+Judge sensitivity,11,11,1.000,"[0.741, 1.0]"
+Judge specificity,0,0,not estimable,—
+Judge precision,11,11,1.000,"[0.741, 1.0]"

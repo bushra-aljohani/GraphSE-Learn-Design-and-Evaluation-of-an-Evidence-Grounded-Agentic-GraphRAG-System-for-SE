@@ -1,0 +1,19 @@
+.chart-svg { width: 100%; height: auto; }
+.chart-gridline { stroke: var(--border); stroke-width: 1; }
+.chart-axis-label { font-size: 9px; fill: var(--text-muted); }
+.chart-bar-value { font-size: 11px; fill: var(--text); font-weight: 600; }
+.chart-empty { color: var(--text-muted); font-size: 12px; text-align: center; padding: 20px 0; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.chart-legend-item { font-size: 11px; color: var(--text-muted); display: inline-flex; align-items: center; gap: 4px; }
+.chart-legend-swatch { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+.progress-ring-wrap { text-align: center; }
+.progress-ring-text { font-size: 16px; font-weight: 700; fill: var(--text); }
+.progress-ring-label { margin-top: 4px; }
+
+.hbar-list { display: flex; flex-direction: column; gap: 8px; }
+.hbar-row { display: grid; grid-template-columns: 1fr 3fr auto; gap: 8px; align-items: center; font-size: 12px; }
+.hbar-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hbar-track { background: var(--chart-track); border-radius: 4px; height: 10px; overflow: hidden; }
+.hbar-fill { height: 100%; border-radius: 4px; }
+.hbar-value { text-align: right; min-width: 28px; }

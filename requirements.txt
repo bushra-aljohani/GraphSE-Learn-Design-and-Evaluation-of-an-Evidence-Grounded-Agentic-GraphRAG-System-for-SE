@@ -1,0 +1,46 @@
+# GraphSE-Learn dependencies, grouped by phase.
+# Phase 1 (SWEBOK structural graph) only needs the "ingestion / graph load" group.
+# Everything else is listed now so later phases don't require a fresh setup pass.
+
+# --- Ingestion / graph load (Phase 1 - required now) -----------------------
+pymupdf>=1.24
+neo4j>=5.20
+python-dotenv>=1.0
+
+# --- Layer-B extraction (LLM) -----------------------------------------------
+# openai>=1.40 client is also used for DeepSeek (OpenAI-compatible API,
+# different base_url) since DeepSeek is our judge (different model family
+# than the OpenAI extractor).
+anthropic>=0.34
+openai>=1.40
+requests>=2.32
+landingai-ade>=1.0
+llama-cloud>=0.1
+
+# --- Agents / orchestration --------------------------------------------------
+langgraph>=0.2
+langchain-core>=0.3
+
+# --- Learner model ------------------------------------------------------------
+pyBKT>=1.4
+numpy>=1.26
+pandas>=2.2
+
+# --- Student data / auth -------------------------------------------------------
+supabase>=2.6
+psycopg2-binary>=2.9   # direct Postgres connection for production persistence (see docs/deployment/access-model.md)
+passlib[argon2]>=1.7   # study-code hashing
+itsdangerous>=2.2      # signed session cookies
+google-auth>=2.34      # verifies admin Google Sign-In ID tokens (see auth/admin_google.py)
+segno==1.6.6           # class-session QR codes (PNG); pinned exactly (ECD deployment step 2)
+
+# --- API / web -------------------------------------------------------------------
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.8
+
+# --- Eval / cost logging ------------------------------------------------------
+tiktoken>=0.7
+
+# --- Tests -----------------------------------------------------------------------
+pytest>=8.2
